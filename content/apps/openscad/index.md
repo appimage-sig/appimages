@@ -18,5 +18,5 @@ donations = "https://github.com/sponsors/openscad"
 translations = "https://wiki.documentfoundation.org/Language"
 bugtracker = "https://github.com/openscad/openscad/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/openscad/index.md"
-install_x86_64="https://files.openscad.org/rc/OpenSCAD-2026.11-RC0-x86_64.AppImage"
+install_x86_64 = "https://files.openscad.org/rc/OpenSCAD-2026.11-RC0-x86_64.AppImage"
 +++

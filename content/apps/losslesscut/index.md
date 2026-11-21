@@ -19,5 +19,5 @@ translations = "https://hosted.weblate.org/projects/losslesscut/losslesscut"
 bugtracker = "https://github.com/mifi/lossless-cut/issues"
 screenshots = "https://static.mifi.no/media/InHeghy_4DwVeujK/2000.jpg"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/lossless-cut/index.md"
-install_x86_64="https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-linux-x86_64.AppImage"
+install_x86_64 = "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-linux-x86_64.AppImage"
 +++

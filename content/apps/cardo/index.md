@@ -26,5 +26,5 @@ screenshots = "">
 
 Cardo is a podcast client for desktop
 
-install_x86_64=""
+install_x86_64 = ""
 +++

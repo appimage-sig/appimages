@@ -16,5 +16,5 @@ homepage = "https://lite-xl.com"
 repository = "https://github.com/lite-xl/lite-xl"
 bugtracker = "https://github.com/lite-xl/lite-xl/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/lite-xl/index.md"
-install_x86_64="https://github.com/lite-xl/lite-xl/releases/download/v2.1.8/LiteXL-v2.1.8-addons-x86_64.AppImage"
+install_x86_64 = "https://github.com/lite-xl/lite-xl/releases/download/v2.1.8/LiteXL-v2.1.8-addons-x86_64.AppImage"
 +++

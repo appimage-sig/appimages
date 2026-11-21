@@ -18,5 +18,5 @@ donations = "https://www.patreon.com/jazagaya"
 translations = "https://github.com/azagaya/laigter/blob/master/CONTRIBUTING.md#contributing-with-translation"
 bugtracker = "https://github.com/azagaya/laigter/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/laigter/index.md"
-install_x86_64="https://github.com/azagaya/laigter/releases/download/UNKNOWN%402026-08-07_1786113264/Laigter-x86_64.AppImage"
+install_x86_64 = "https://github.com/azagaya/laigter/releases/download/UNKNOWN%402026-08-07_1786113264/Laigter-x86_64.AppImage"
 +++

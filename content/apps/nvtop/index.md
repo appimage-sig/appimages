@@ -15,5 +15,5 @@ license = ["GPL-3.0"]
 repository = "https://github.com/Syllo/nvtop"
 bugtracker = "https://github.com/Syllo/nvtop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/nvtop/index.md"
-install_x86_64="https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-x86_64.AppImage"
+install_x86_64 = "https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-x86_64.AppImage"
 +++

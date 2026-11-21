@@ -18,5 +18,5 @@ repository = "https://github.com/mltframework/shotcut"
 translations = "https://explore.transifex.com/ddennedy/shotcut"
 bugtracker = "https://github.com/mltframework/shotcut/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/shotcut/index.md"
-install_x86_64="https://github.com/mltframework/shotcut/releases/download/v26.9.27/shotcut-linux-x86_64-26.10.3.AppImage"
+install_x86_64 = "https://github.com/mltframework/shotcut/releases/download/v26.9.27/shotcut-linux-x86_64-26.10.3.AppImage"
 +++

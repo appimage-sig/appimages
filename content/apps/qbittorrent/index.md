@@ -15,6 +15,6 @@ license = ["GPL-2.0"]
 repository = "https://github.com/c0re100/qBittorrent-Enhanced-Edition"
 bugtracker = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/qBittorrent/index.md"
-install_x86_64="https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.2.4.10/qBittorrent-Enhanced-Edition-x86_64.AppImage"
-install_arm64="https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.2.4.10/qBittorrent-Enhanced-Edition-aarch64.AppImage"
+install_x86_64 = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.2.4.10/qBittorrent-Enhanced-Edition-x86_64.AppImage"
+install_arm64 = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.2.4.10/qBittorrent-Enhanced-Edition-aarch64.AppImage"
 +++

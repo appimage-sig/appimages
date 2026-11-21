@@ -19,5 +19,5 @@ screenshots = "https://cdn.kde.org/screenshots/krita/splash.png"
 translations = "https://l10n.kde.org"
 bugtracker = "https://bugs.kde.org/enter_bug.cgi"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/krita/index.md"
-install_x86_64="https://download.kde.org/unstable/krita/6.0.0-beta1/krita-6.0.0-beta1-x86_64.AppImage"
+install_x86_64 = "https://download.kde.org/unstable/krita/6.0.0-beta1/krita-6.0.0-beta1-x86_64.AppImage"
 +++

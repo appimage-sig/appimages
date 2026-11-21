@@ -18,5 +18,5 @@ repository = "https://github.com/jurplel/qView"
 translations = "https://hosted.weblate.org/projects/qview/qview"
 bugtracker = "https://github.com/jurplel/qView/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/qview/index.md"
-install_x86_64="https://github.com/jurplel/qView/releases/download/7.1/qView-7.1-x86_64.AppImage"
+install_x86_64 = "https://github.com/jurplel/qView/releases/download/7.1/qView-7.1-x86_64.AppImage"
 +++

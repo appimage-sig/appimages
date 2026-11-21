@@ -17,5 +17,5 @@ homepage = "https://moonlight-stream.org"
 repository = "https://github.com/moonlight-stream/moonlight-qt"
 bugtracker = "https://github.com/moonlight-stream/moonlight-qt/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/moonlight-qt/index.md"
-install_x86_64="https://github.com/moonlight-stream/moonlight-qt/releases/download/v6.2.0/Moonlight-6.2.0-x86_64.AppImage"
+install_x86_64 = "https://github.com/moonlight-stream/moonlight-qt/releases/download/v6.2.0/Moonlight-6.2.0-x86_64.AppImage"
 +++

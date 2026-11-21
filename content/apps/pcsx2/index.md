@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/PCSX2"
 translations = "https://crowdin.com/project/pcsx2-emulator"
 bugtracker = "https://github.com/PCSX2/pcsx2/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/pcsx2/index.md"
-install_x86_64="https://github.com/PCSX2/pcsx2/releases/download/v2.9.180/pcsx2-v2.9.180-linux-appimage-x64-Qt.AppImage"
+install_x86_64 = "https://github.com/PCSX2/pcsx2/releases/download/v2.9.180/pcsx2-v2.9.180-linux-appimage-x64-Qt.AppImage"
 +++

@@ -18,5 +18,5 @@ donations = "https://www.openshot.org/donate"
 translations = "https://translations.launchpad.net/openshot/2.0/+translations"
 bugtracker = "https://github.com/OpenShot/openshot-qt/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/openshot/index.md"
-install_x86_64="https://github.com/OpenShot/openshot-qt/releases/download/v4.1.1/OpenShot-v4.1.1-x86_64.AppImage"
+install_x86_64 = "https://github.com/OpenShot/openshot-qt/releases/download/v4.1.1/OpenShot-v4.1.1-x86_64.AppImage"
 +++

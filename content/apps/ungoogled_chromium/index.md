@@ -15,6 +15,6 @@ homepage = "https://ungoogled-software.github.io"
 repository = "https://github.com/ungoogled-software/ungoogled-chromium"
 bugtracker = "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/ungoogled-chromium/index.md"
-install_x86_64="https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/156.0.8078.79-1/ungoogled-chromium-156.0.8078.79-1-x86_64.AppImage"
-install_arm64="https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/156.0.8078.79-1/ungoogled-chromium-156.0.8078.79-1-arm64.AppImage"
+install_x86_64 = "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/156.0.8078.79-1/ungoogled-chromium-156.0.8078.79-1-x86_64.AppImage"
+install_arm64 = "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/156.0.8078.79-1/ungoogled-chromium-156.0.8078.79-1-arm64.AppImage"
 +++

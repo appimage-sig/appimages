@@ -18,5 +18,5 @@ repository = "https://github.com/nextcloud/desktop"
 translations = "https://explore.transifex.com/nextcloud/nextcloud"
 bugtracker = "https://github.com/nextcloud/desktop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/nextcloud/index.md"
-install_x86_64="https://github.com/nextcloud-releases/desktop/releases/download/v35.0.3/Nextcloud-35.0.3-x86_64.AppImage"
+install_x86_64 = "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.3/Nextcloud-35.0.3-x86_64.AppImage"
 +++

@@ -18,5 +18,5 @@ repository = "https://github.com/story-apps/starc"
 translations = "https://explore.transifex.com/story-apps/starc"
 bugtracker = "https://github.com/story-apps/starc/issues/"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/starc/index.md"
-install_x86_64="https://github.com/story-apps/starc/releases/download/v0.8.4/starc-setup-qt5.AppImage"
+install_x86_64 = "https://github.com/story-apps/starc/releases/download/v0.8.4/starc-setup-qt5.AppImage"
 +++

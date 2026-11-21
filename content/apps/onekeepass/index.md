@@ -17,6 +17,6 @@ homepage = "https://onekeepass.github.io"
 repository = "https://github.com/OneKeePass/desktop"
 bugtracker = "https://github.com/OneKeePass/desktop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/onekeepass/index.md"
-install_x86_64="https://github.com/OneKeePass/desktop/releases/download/v0.27.0/OneKeePass_0.27.0_Linux_x86_64.AppImage"
+install_x86_64 = "https://github.com/OneKeePass/desktop/releases/download/v0.27.0/OneKeePass_0.27.0_Linux_x86_64.AppImage"
 install_arm64 = "https://github.com/OneKeePass/desktop/releases/download/v0.27.0/OneKeePass_0.27.0_Linux_aarch64.AppImage"
 +++

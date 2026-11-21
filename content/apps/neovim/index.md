@@ -16,6 +16,6 @@ repository = "https://github.com/neovim/neovim"
 donations = "https://github.com/sponsors/neovim"
 bugtracker = "https://github.com/neovim/neovim/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/neovim/index.md"
-install_x86_64="https://github.com/neovim/neovim/releases/download/v0.12.4/nvim-linux-x86_64.appimage"
-install_arm64="https://github.com/neovim/neovim/releases/download/v0.12.4/nvim-linux-arm64.appimage"
+install_x86_64 = "https://github.com/neovim/neovim/releases/download/v0.12.4/nvim-linux-x86_64.appimage"
+install_arm64 = "https://github.com/neovim/neovim/releases/download/v0.12.4/nvim-linux-arm64.appimage"
 +++

@@ -16,5 +16,5 @@ repository = "https://github.com/ppy/osu"
 donations = "https://github.com/sponsors/ppy"
 bugtracker = "https://github.com/ppy/osu/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/osu/index.md"
-install_x86_64="https://github.com/ppy/osu/releases/latest/download/osu.AppImage"
+install_x86_64 = "https://github.com/ppy/osu/releases/latest/download/osu.AppImage"
 +++

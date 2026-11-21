@@ -17,6 +17,6 @@ repository = "https://github.com/ONLYOFFICE/DesktopEditors"
 translations = "https://helpcenter.onlyoffice.com/guides/become-translator.aspx"
 bugtracker = "https://github.com/ONLYOFFICE/DesktopEditors/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/onlyoffice/index.md"
-install_x86_64="https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors-x86_64.AppImage"
-install_arm64="https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors-arm64.AppImage"
+install_x86_64 = "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors-x86_64.AppImage"
+install_arm64 = "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors-arm64.AppImage"
 +++

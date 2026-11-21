@@ -17,5 +17,5 @@ donations = "https://github.com/sponsors/LizardByte"
 translations = "https://translate.lizardbyte.dev"
 bugtracker = "https://github.com/LizardByte/Sunshine/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/sunshine/index.md"
-install_x86_64="https://github.com/LizardByte/Sunshine/releases/download/v2026.914.233613/Sunshine_2026.914.233613_aarch64.AppImage"
+install_x86_64 = "https://github.com/LizardByte/Sunshine/releases/download/v2026.914.233613/Sunshine_2026.914.233613_aarch64.AppImage"
 +++

@@ -17,5 +17,5 @@ repository = "https://github.com/wez/wezterm"
 donations = "https://patreon.com/WezFurlong"
 bugtracker = "https://github.com/wez/wezterm/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps//index.md"
-install_x86_64="https://github.com/wez/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage"
+install_x86_64 = "https://github.com/wez/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage"
 +++

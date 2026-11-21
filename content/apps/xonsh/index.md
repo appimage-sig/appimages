@@ -16,5 +16,5 @@ repository = "https://github.com/xonsh/xonsh"
 donations = "https://github.com/sponsors/xonsh"
 bugtracker = "https://github.com/xonsh/xonsh/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/xonsh/index.md"
-install_x86_64="https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage"
+install_x86_64 = "https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage"
 +++

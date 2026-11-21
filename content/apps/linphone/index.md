@@ -17,5 +17,5 @@ repository = "https://gitlab.linphone.org/BC/public/linphone-desktop"
 translations = "https://weblate.linphone.org/projects/linphone/linphone-desktop-6-1/"
 bugtracker = "https://gitlab.linphone.org/BC/public/linphone-desktop/-/work_items/"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/linphone/index.md"
-install_x86_64="https://download.linphone.org/releases/linux/app/Linphone-6.2.4-x86_64.AppImage"
+install_x86_64 = "https://download.linphone.org/releases/linux/app/Linphone-6.2.4-x86_64.AppImage"
 +++

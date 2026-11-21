@@ -17,5 +17,5 @@ repository = "https://github.com/vifm/vifm"
 donations = "https://github.com/sponsors/vifm"
 bugtracker = "https://github.com/vifm/vifm/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/vifm/index.md"
-install_x86_64="https://github.com/vifm/vifm/releases/download/v0.14.5/vifm-v0.14.5-x86_64.AppImage"
+install_x86_64 = "https://github.com/vifm/vifm/releases/download/v0.14.5/vifm-v0.14.5-x86_64.AppImage"
 +++

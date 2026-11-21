@@ -16,5 +16,5 @@ repository = "https://github.com/wavebox/waveboxapp"
 bugtracker = "https://github.com/wavebox/waveboxapp/issues"
 screenshots = "https://raw.githubusercontent.com/wavebox/waveboxapp/refs/heads/master/images/hero.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/wavebox/index.md"
-install_x86_64="https://download.wavebox.app/stable/linux/appimage/Wavebox_157.3.32-2_x86_64.AppImage"
+install_x86_64 = "https://download.wavebox.app/stable/linux/appimage/Wavebox_157.3.32-2_x86_64.AppImage"
 +++

@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/opengisch"
 translations = "https://explore.transifex.com/opengisch/qfield-for-qgis"
 bugtracker = "https://github.com/opengisch/QField/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/qfield/index.md"
-install_x86_64="https://github.com/opengisch/QField/releases/download/v4.3.8/qfield-v4.3.8-linux-x64.AppImage"
+install_x86_64 = "https://github.com/opengisch/QField/releases/download/v4.3.8/qfield-v4.3.8-linux-x64.AppImage"
 +++

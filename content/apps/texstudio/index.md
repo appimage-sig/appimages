@@ -18,6 +18,6 @@ screenshots = "https://raw.githubusercontent.com/texstudio-org/texstudio/master/
 translations = "https://explore.transifex.com/texstudio/texstudio/"
 bugtracker = "https://github.com/texstudio-org/texstudio/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/texstudio/index.md"
-install_x86_64="https://github.com/texstudio-org/texstudio/releases/download/4.9.9/texstudio-4.9.9-x86_64.AppImage"
+install_x86_64 = "https://github.com/texstudio-org/texstudio/releases/download/4.9.9/texstudio-4.9.9-x86_64.AppImage"
 
 +++

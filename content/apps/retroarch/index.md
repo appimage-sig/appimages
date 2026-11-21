@@ -18,5 +18,5 @@ donations = "https://github.com/sponsors/libretro"
 translations = "https://crowdin.com/project/retroarch"
 bugtracker = "https://github.com/libretro/RetroArch/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/retroarch/index.md"
-install_x86_64="https://buildbot.libretro.com/nightly/linux/x86_64/RetroArch_Qt.7z"
+install_x86_64 = "https://buildbot.libretro.com/nightly/linux/x86_64/RetroArch_Qt.7z"
 +++

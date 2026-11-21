@@ -17,6 +17,6 @@ repository = "https://github.com/jgraph/drawio-desktop"
 bugtracker = "https://github.com/jgraph/drawio-desktop/issues"
 screenshots = "https://raw.githubusercontent.com/jgraph/drawio-desktop/master/screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/drawio/index.md"
-install_x86_64="https://github.com/jgraph/drawio-desktop/releases/download/v32.6.10/drawio-x86_64-32.6.10.AppImage"
-install_arm64="https://github.com/jgraph/drawio-desktop/releases/download/v32.6.10/drawio-arm64-32.6.10.AppImage"
+install_x86_64 = "https://github.com/jgraph/drawio-desktop/releases/download/v32.6.10/drawio-x86_64-32.6.10.AppImage"
+install_arm64 = "https://github.com/jgraph/drawio-desktop/releases/download/v32.6.10/drawio-arm64-32.6.10.AppImage"
 +++

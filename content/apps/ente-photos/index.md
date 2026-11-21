@@ -18,6 +18,6 @@ translations = "https://crowdin.com/project/ente-photos-web"
 bugtracker = "https://github.com/ente-io/ente/issues"
 screenshots = "https://raw.githubusercontent.com/ente-io/ente/main/.github/assets/photos.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/ente-photos/index.md"
-install_x86_64="https://github.com/ente/photos-desktop/releases/download/v1.7.31/ente-1.7.31-x86_64.AppImage"
-install_arm64="https://github.com/ente/photos-desktop/releases/download/v1.7.31/ente-1.7.31-arm64.AppImage"
+install_x86_64 = "https://github.com/ente/photos-desktop/releases/download/v1.7.31/ente-1.7.31-x86_64.AppImage"
+install_arm64 = "https://github.com/ente/photos-desktop/releases/download/v1.7.31/ente-1.7.31-arm64.AppImage"
 +++

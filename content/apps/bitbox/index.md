@@ -18,5 +18,5 @@ bugtracker = "https://github.com/BitBoxSwiss/bitbox-wallet-app/issues"
 screenshots = "https://raw.githubusercontent.com/BitBoxSwiss/bitbox-wallet-app/refs/heads/master/docs/assets/app-screen.png"
 translations = "https://github.com/BitBoxSwiss/bitbox-wallet-app/blob/master/docs/i18n.md"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/bitbox/index.md"
-install_x86_64="https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/download/v4.53.0/BitBox-4.53.0-x86_64.AppImage"
+install_x86_64 = "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/download/v4.53.0/BitBox-4.53.0-x86_64.AppImage"
 +++

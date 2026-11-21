@@ -19,5 +19,5 @@ translations = "https://tuta.com/blog/tutanota-translation-project"
 bugtracker = "https://github.com/tutao/tutanota/issues"
 screenshots = "https://raw.githubusercontent.com/flathub/com.tutanota.Tutanota/master/screenshot_mail.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/tutanota/index.md"
-install_x86_64="https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-362.261023.2/tutanota-desktop-linux.AppImage"
+install_x86_64 = "https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-362.261023.2/tutanota-desktop-linux.AppImage"
 +++

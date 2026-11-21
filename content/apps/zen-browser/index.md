@@ -18,6 +18,6 @@ donations = "https://patreon.com/zen_browser"
 translations = "https://crowdin.com/project/zen-browser"
 bugtracker = "https://github.com/zen-browser/desktop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/zen-browser/index.md"
-install_x86_64="https://github.com/zen-browser/desktop/releases/download/1.24.2b/zen-x86_64.AppImage"
-install_arm64="https://github.com/zen-browser/desktop/releases/download/1.24.2b/zen-aarch64.AppImage"
+install_x86_64 = "https://github.com/zen-browser/desktop/releases/download/1.24.2b/zen-x86_64.AppImage"
+install_arm64 = "https://github.com/zen-browser/desktop/releases/download/1.24.2b/zen-aarch64.AppImage"
 +++

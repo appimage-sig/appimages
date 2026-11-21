@@ -18,5 +18,5 @@ donations = "https://github.com/sponsors/johannesjo"
 translations = "https://fink.inlang.com/github.com/johannesjo/super-productivity"
 bugtracker = "https://github.com/johannesjo/super-productivity/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/super-productivity/index.md"
-install_x86_64="https://github.com/super-productivity/super-productivity/releases/download/v20.0.0/superProductivity-x86_64.AppImage"
+install_x86_64 = "https://github.com/super-productivity/super-productivity/releases/download/v20.0.0/superProductivity-x86_64.AppImage"
 +++

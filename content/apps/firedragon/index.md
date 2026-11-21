@@ -15,6 +15,6 @@ screenshots = "https://gitlab.com/garuda-linux/firedragon/settings/-/raw/master/
 homepage = "https://firedragon.garudalinux.org"
 repository = "https://github.com/dr460nf1r3/firedragon-browser"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/firedragon/index.md"
-install_x86_64="https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.12.1/downloads/firedragon.appimage-x64.AppImage"
-install_arm64="https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.12.1/downloads/firedragon.appimage-arm64.AppImage"
+install_x86_64 = "https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.12.1/downloads/firedragon.appimage-x64.AppImage"
+install_arm64 = "https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.12.1/downloads/firedragon.appimage-arm64.AppImage"
 +++

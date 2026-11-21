@@ -18,6 +18,6 @@ repository = "https://github.com/CyberTimon/RapidRAW"
 donations = "https://ko-fi.com/cybertimon"
 bugtracker = "https://github.com/CyberTimon/RapidRAW/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/rapidrAW/index.md"
-install_x86_64="https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.9/03_RapidRAW_v1.6.9_ubuntu-22.04_amd64.AppImage"
-install_arm64="https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.9/03_RapidRAW_v1.6.9_ubuntu-22.04-arm_aarch64.AppImage"
+install_x86_64 = "https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.9/03_RapidRAW_v1.6.9_ubuntu-22.04_amd64.AppImage"
+install_arm64 = "https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.9/03_RapidRAW_v1.6.9_ubuntu-22.04-arm_aarch64.AppImage"
 +++

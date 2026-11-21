@@ -14,5 +14,5 @@ license = ["MIT"]
 repository = "https://github.com/mgord9518/aisap"
 bugtracker = "https://github.com/mgord9518/aisap/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/aisap/index.md"
-install_x86_64="https://github.com/mgord9518/aisap/releases/download/continuous/aisap-0.10.5-alpha-x86_64.AppImage"
+install_x86_64 = "https://github.com/mgord9518/aisap/releases/download/continuous/aisap-0.10.5-alpha-x86_64.AppImage"
 +++
