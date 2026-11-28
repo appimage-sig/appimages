@@ -1,4 +1,4 @@
-{% component content_blocks(data, pages=[], paginator=false) %}
+{% component content_blocks(data, pages=[], paginator=null) %}
 {% for block in data %}
     {% if block.block == "blog-card" %}
     {{<blog_card data={block} />}}
@@ -13,7 +13,7 @@
     {% elif block.block == "page-image" %}
     {{<page_image image={block.image} image_alt={block.image_alt} />}}
     {% elif block.block == "pagination" %}
-    {{<pagination data={block} paginator={paginator} />}}
+    {{<pagination paginator={paginator} />}}
     {% elif block.block == "posts-list" %}
     {{<posts_list data={block} pages={pages} paginator={paginator} />}}
     {% elif block.block == "tags-list" %}

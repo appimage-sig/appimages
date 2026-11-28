@@ -1,7 +1,7 @@
 +++
 title = "Apps"
 sort_by = "date"
-paginate_by = 12
+paginate_by = 9
 [[extra.content_blocks]]
 block = "posts-list"
 show_posts = true

@@ -19,7 +19,7 @@
           <div class="main-nav__box">
 
             <div class="nav__icon-close">
-              <i class="ion ion-md-close"></i>
+                <ion-icon name="close-outline"></ion-icon>
             </div>
 
             <div class="nav__title">Menu</div>
@@ -31,8 +31,7 @@
 
               {% if item.submenu %}
               <li class="nav__item dropdown">
-                <span class="nav__link dropdown-toggle">{{ item.title }} <i
-                    class="ion ion-ios-arrow-down arrow-down"></i></span>
+                  <span class="nav__link dropdown-toggle">{{ item.title }} <ion-icon name="chevron-down-outline" class="arrow-down"></ion-icon></span>
                 <div class="dropdown-menu">
                   {% for subitem in item.submenu %}
                   {% set url = subitem.url | replace(from='$BASE_URL', to=config.base_url) %}
@@ -56,7 +55,9 @@
         </nav>
 
         <div class="nav-button">
-          <i class="nav__icon nav__icon-menu ion ion-md-menu"></i>
+          <div class="nav__icon nav__icon-menu" aria-label="Open menu">
+            <ion-icon name="menu-outline"></ion-icon>
+          </div>
         </div>
         {% endif %}
 

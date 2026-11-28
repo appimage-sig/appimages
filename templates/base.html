@@ -14,12 +14,10 @@
         {% block main %}
         {% if section is defined and section.extra.content_blocks is defined %}
             {% if paginator is defined %}
-                {% set pages_list = paginator.pages %}
+                {{<content_blocks data={section.extra.content_blocks} pages={paginator.pages} paginator={paginator} />}}
             {% else %}
-                {% set pages_list = section.pages %}
+                {{<content_blocks data={section.extra.content_blocks} pages={section.pages} />}}
             {% endif %}
-
-            {{<content_blocks data={section.extra.content_blocks} pages={pages_list} />}}
         {% endif %}
         {% endblock %}
     </main>
