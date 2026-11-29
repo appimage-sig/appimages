@@ -18,6 +18,6 @@ repository = "https://github.com/fontforge/fontforge"
 donations = "https://fontforge.org/en-US/donate"
 translations = "https://crowdin.com/project/fontforge"
 bugtracker = "https://github.com/fontforge/fontforge/issues"
-metadata = "ttps://raw.githubusercontent.com/fontforge/fontforge/refs/heads/master/desktop/org.fontforge.FontForge.appdata.xml.in"
+metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/fontforge/index.md"
 install_x86_64 = "https://github.com/fontforge/fontforge/releases/download/20251009/FontForge-2025-10-09-Linux-x86_64.AppImage"
 +++
