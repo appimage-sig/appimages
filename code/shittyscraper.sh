@@ -88,7 +88,7 @@ parse_github_url() {
 }
 
 escape_sed() {
-    printf '%s' "$1" | sed 's/[\/&]/\\&/g'
+    printf '%s' "$1" | sed 's/[\\|&]/\\&/g'
 }
 
 match_architecture() {
@@ -166,11 +166,7 @@ main() {
             continue
         fi
 
-        github_repo=$(grep -oE 'https?://(www\.)?github\.com/[^/[:space:]>)]*/[^/[:space:]>)]*/releases/download' "$index_file" | sed 's|/releases/download$||' | head -1)
-
-        if [ -z "$github_repo" ]; then
-            github_repo=$(grep -oE 'https?://(www\.)?github\.com/[^/[:space:]>)]*/[^/[:space:]> *]' "$index_file" | head -n 1)
-        fi
+        github_repo=$(grep -oE 'https?://(www\.)?github\.com/[^/[:space:]>)]*/[^/[:space:]>)]*' "$index_file" | head -n 1)
 
         if [ -z "$github_repo" ]; then
             skipped_count=$((skipped_count + 1))
@@ -207,7 +203,7 @@ main() {
             continue
         fi
 
-        old_urls=$(grep -oE 'https?://(www\.)?github\.com/[^"]*/releases/download[^"]*' "$index_file" | tr -d '"')
+        old_urls=$(grep -oE 'https?://(www\.)?github\.com/[^"[:space:]>)]*/releases/download[^"[:space:]>)]*' "$index_file")
 
         if [ -z "$old_urls" ]; then
             skipped_count=$((skipped_count + 1))
@@ -215,46 +211,30 @@ main() {
         fi
 
         is_file_updated=0
-
-        # Исправленный поиск текущей даты (учитывает любые пробелы вокруг знака "=")
         current_file_date=$(grep -E '^[[:space:]]*date[[:space:]]*=[[:space:]]*"[^"]+"' "$index_file" | head -n 1 | cut -d'"' -f2)
 
-        # Избавляемся от while loop с subshell. Читаем строки через итерацию по переменной.
-        # Заменяем переводы строк на пробелы для безопасного перебора в POSIX for-loop
         for old_url in $old_urls; do
             [ -z "$old_url" ] && continue
-
             new_url=$(match_architecture "$old_url" "$all_assets")
 
             if [ -z "$new_url" ]; then
                 continue
             fi
-
-            # Получаем актуальную дату релиза для выбранного ассета из API
             asset_datetime=$(printf '%s\n' "$all_assets" | grep -F "$new_url" | cut -d'|' -f2 | head -n 1)
-
-            # Флаг необходимости обновления даты
             need_date_update=0
             if [ -n "$asset_datetime" ] && [ "$current_file_date" != "$asset_datetime" ]; then
                 need_date_update=1
             fi
-
-            # Если и ссылка совпадает, и дата верна — ничего не делаем
             if [ "$old_url" = "$new_url" ] && [ $need_date_update -eq 0 ]; then
                 continue
             fi
-
-            # Если ссылка изменилась — обновляем её в файле
             if [ "$old_url" != "$new_url" ]; then
                 old_escaped=$(escape_sed "$old_url")
                 new_escaped=$(escape_sed "$new_url")
                 sed_in_place "s|$old_escaped|$new_escaped|g" "$index_file"
                 is_file_updated=1
             fi
-
-            # Если дата отсутствует или отличается от даты релиза — обновляем её
             if [ $need_date_update -eq 1 ]; then
-                # Регулярное выражение корректно обработает пробелы вокруг знака "="
                 sed_in_place "s|^[[:space:]]*date[[:space:]]*=[[:space:]]*\".*\"|date = \"${asset_datetime}\"|" "$index_file"
                 is_file_updated=1
                 current_file_date="$asset_datetime"
