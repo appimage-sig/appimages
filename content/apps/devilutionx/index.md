@@ -12,7 +12,6 @@ architectures = ["x86_64"]
 license = ["SUL-1.0"]
 
 [extra]
-homepage = "https://www.qownnotes.org"
 repository = "https://github.com/diasurgical/devilutionX"
 bugtracker = "https://github.com/diasurgical/devilutionX/issues"
 translations = "https://github.com/diasurgical/devilutionX/wiki/Translation-Guide"

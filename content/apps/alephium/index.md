@@ -12,7 +12,8 @@ architectures = ["x86_64"]
 license = ["LGPL-3.0"]
 
 [extra]
-homepage = "https://www.qownnotes.org"
+screenshots = "https://alephium.org/static/d934fdca695d8ae3b1b8c7e0e3ada835/1f8dd/desktop-wallet-2.webp"
+homepage = "https://alephium.org/wallets/"
 repository = "https://github.com/alephium/alephium-frontend"
 translations = "https://crowdin.com/project/alephium"
 bugtracker = "https://github.com/alephium/alephium-frontend/issues"

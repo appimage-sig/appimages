@@ -13,7 +13,7 @@ license = ["GPL-2.0"]
 
 [extra]
 homepage = "https://inkscape.org"
-repository = "https://github.com/pbek/QOwnNotes"
+repository = "https://gitlab.com/inkscape/inkscape"
 bugtracker = "https://inkscape.org/contribute/report-bugs"
 donations = "https://inkscape.org/support-us/donate"
 translations = "https://inkscape.org/contribute/translations"
