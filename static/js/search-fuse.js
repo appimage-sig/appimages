@@ -16,11 +16,11 @@ async function initIndex() {
 		includeScore: false,
 		includeMatches: true,
 		ignoreLocation: true,
-		threshold: 0.25,
+		threshold: 0.15,
 		keys: [
-			{ name: "title", weight: 3 },
+			{ name: "title", weight: 1 },
 			{ name: "description", weight: 2 },
-			{ name: "body", weight: 1 }
+			{ name: "body", weight: 3 }
 		]
 	};
 
