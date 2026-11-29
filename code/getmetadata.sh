@@ -36,7 +36,7 @@ curl -sL https://raw.githubusercontent.com/flathub/com.ultimaker.cura/refs/heads
 curl -sL https://raw.githubusercontent.com/rizinorg/cutter/refs/heads/dev/src/re.rizin.cutter.appdata.xml -o ./content/apps/cutter/re.rizin.cutter.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/darktable-org/darktable/refs/heads/master/data/org.darktable.darktable.appdata.xml.in -o ./content/apps/darktable/org.darktable.darktable.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/dbgate/dbgate/refs/heads/master/app/org.dbgate.DbGate.metainfo.xml -o ./content/apps/dbgate/org.dbgate.DbGate.metainfo.xml &
-curl -sL https://raw.githubusercontent.com/flathub/dev.aunetx.deezer/refs/heads/master/dev.aunetx.deezer.appdata.xml -o ./content/apps/deezer-desktop/dev.aunetx.deezer.appdata.xml &
+curl -sL https://raw.githubusercontent.com/flathub/dev.aunetx.deezer/refs/heads/master/dev.aunetx.deezer.appdata.xml -o ./content/apps/deezer-desktop/dev.aunetx.deezer.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/deltachat/deltachat-desktop/refs/heads/main/packages/target-tauri/metainfo.xml -o ./content/apps/deltachat/org.deltachat.DeltaChat.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/diasurgical/DevilutionX/refs/heads/master/Packaging/nix/devilutionx.metainfo.xml -o ./content/apps/devilutionx/org.diasurgical.DevilutionX.metainfo.xml &
 curl -sL https://invent.kde.org/graphics/digikam/-/raw/master/core/app/main/org.kde.digikam.appdata.xml -o ./content/apps/digikam/org.kde.digikam.metainfo.xml &
@@ -62,7 +62,7 @@ curl -sL https://raw.githubusercontent.com/fontforge/fontforge/refs/heads/master
 curl -sL https://raw.githubusercontent.com/enzo1982/freac/refs/heads/master/metadata/org.freac.freac.appdata.xml -o ./content/apps/freac/org.freac.freac.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/FreeCAD/FreeCAD/refs/heads/main/src/XDGData/org.freecad.FreeCAD.metainfo.xml.in -o ./content/apps/freecad/org.freecad.FreeCAD.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.freetubeapp.FreeTube/refs/heads/master/io.freetubeapp.FreeTube.metainfo.xml -o ./content/apps/freetube/io.freetubeapp.FreeTube.metainfo.xml &
-curl -sL https://raw.githubusercontent.com/friction2d/friction/refs/heads/main/src/app/appdata.xml.in -o ./content/apps/friction2d/graphics.Friction.friction.appdata.xml &
+curl -sL https://raw.githubusercontent.com/friction2d/friction/refs/heads/main/src/app/appdata.xml.in -o ./content/apps/friction2d/graphics.Friction.friction.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/casimir/frigoligo/refs/heads/main/flathub/net.casimirlab.frigoligo.metainfo.xml -o ./content/apps/frigoligo/net.casimirlab.frigoligo.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/dev.gbstudio.gb-studio/refs/heads/master/dev.gbstudio.gb-studio.metainfo.xml -o ./content/apps/gb-studio/dev.gbstudio.gb-studio.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.gdevelop.ide/refs/heads/master/io.gdevelop.ide.appdata.xml -o ./content/apps/gdevelop/io.gdevelop.ide.metainfo.xml &
@@ -109,11 +109,13 @@ curl -sL https://raw.githubusercontent.com/mifi/lossless-cut/refs/heads/master/n
 curl -sL https://raw.githubusercontent.com/flathub/com.lunarclient.LunarClient/refs/heads/master/com.lunarclient.LunarClient.appdata.xml -o ./content/apps/lunarclient/com.lunarclient.LunarClient.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.mango3d.LycheeSlicer/refs/heads/master/io.mango3d.LycheeSlicer.metainfo.xml -o ./content/apps/lycheeslicer/io.mango3d.LycheeSlicer.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/myst6re/makoureactor/refs/heads/master/deploy/linux/io.github.myst6re.makoureactor.metainfo.xml -o ./content/apps/makoureactor/io.github.myst6re.makoureactor.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/flathub/com.modrinth.ModrinthApp/refs/heads/master/com.modrinth.ModrinthApp.metainfo.xml -o ./content/apps/modrinth/com.modrinth.ModrinthApp.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/moonlight-stream/moonlight-qt/refs/heads/master/app/deploy/linux/com.moonlight_stream.Moonlight.appdata.xml -o ./content/apps/moonlight-qt/com.moonlight_stream.Moonlight.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/com.emqx.MQTTX/refs/heads/master/com.emqx.MQTTX.metainfo.xml -o ./content/apps/mqttx/com.emqx.MQTTX.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/martpie/museeks/refs/heads/master/src-tauri/release/flatpak.metainfo.xml -o ./content/apps/museeks/io.museeks.app.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/musescore/MuseScore/refs/heads/main/buildscripts/packaging/Linux%2BBSD/org.musescore.MuseScore.appdata.xml.in -o ./content/apps/musescore/org.musescore.MuseScore.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/mypaint/mypaint/refs/heads/master/desktop/mypaint.appdata.xml -o ./content/apps/mypaint/org.mypaint.mypaint.metainfo.xml &
+curl -sL https://codeberg.org/naev/naev/raw/branch/main/org.naev.Naev.metainfo.xml -o ./content/apps/naev/org.naev.Naev.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/neovim/neovim/refs/heads/master/runtime/org.neovim.nvim.appdata.xml -o ./content/apps/neovim/org.neovim.nvim.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/nextcloud/desktop/refs/heads/master/admin/linux/flatpak/com.nextcloud.desktopclient.nextcloud.metainfo.xml -o ./content/apps/nextcloud/com.nextcloud.desktopclient.nextcloud.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/Sandakan/Nora/refs/heads/master/flatpak/app.netlify.noramusic.Nora.metainfo.xml -o ./content/apps/nora/app.netlify.noramusic.Nora.metainfo.xml &
@@ -144,7 +146,7 @@ curl -sL https://raw.githubusercontent.com/flathub/io.github.pyfa_org.Pyfa/refs/
 curl -sL https://raw.githubusercontent.com/c0re100/qBittorrent-Enhanced-Edition/refs/heads/v5_1_x/dist/unix/org.qbittorrent.qBittorrent.metainfo.xml -o ./content/apps/qbittorrent/org.qbittorrent.qBittorrent.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/opengisch/QField/refs/heads/master/platform/linux/qfield.metainfo.xml -o ./content/apps/qfield/org.qfield.QField.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/pbek/QOwnNotes/refs/heads/main/obs/qownnotes.appdata.xml -o ./content/apps/qownnotes/io.github.pbek.QOwnNotes.metainfo.xml &
-curl -sL https://raw.githubusercontent.com/jurplel/qView/refs/heads/main/dist/linux/com.interversehq.qView.appdata.xml -o ./content/apps/qview/com.interversehq.qView.appdata.xml &
+curl -sL https://raw.githubusercontent.com/jurplel/qView/refs/heads/main/dist/linux/com.interversehq.qView.appdata.xml -o ./content/apps/qview/com.interversehq.qView.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/CyberTimon/RapidRAW/refs/heads/main/data/io.github.CyberTimon.RapidRAW.metainfo.xml -o ./content/apps/rapidraw/io.github.CyberTimon.RapidRAW.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.github.dummerle.rare/refs/heads/master/io.github.dummerle.rare.metainfo.xml -o ./content/apps/rare/io.github.dummerle.rare.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/RawTherapee/RawTherapee/refs/heads/dev/com.rawtherapee.RawTherapee.appdata.xml -o ./content/apps/rawtherapee/com.rawtherapee.RawTherapee.metainfo.xml &
@@ -152,6 +154,7 @@ curl -sL https://raw.githubusercontent.com/ColinKinloch/RetroArch/refs/heads/mas
 curl -sL https://raw.githubusercontent.com/RPCS3/rpcs3/refs/heads/master/rpcs3/rpcs3.metainfo.xml -o ./content/apps/rpcs3/net.rpcs3.RPCS3.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/martinrotter/rssguard/refs/heads/master/resources/desktop/rssguard.metainfo.xml.in -o ./content/apps/rssguard/io.github.martinrotter.rssguard.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/rustdesk/rustdesk/refs/heads/master/flatpak/com.rustdesk.RustDesk.metainfo.xml -o ./content/apps/rustdesk/com.rustdesk.RustDesk.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/flathub/io.kapsa.drive/refs/heads/master/io.kapsa.drive.metainfo.xml -o ./content/apps/s3drive/io.kapsa.drive.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/saber-notes/saber/refs/heads/main/flatpak/com.adilhanney.saber.metainfo.xml -o ./content/apps/saber/com.adilhanney.saber.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/scribusproject/scribus/refs/heads/master/scribus.appdata.xml.in -o ./content/apps/scribus/org.scribus.Scribus.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/network.loki.Session/refs/heads/master/network.loki.Session.metainfo.xml -o ./content/apps/session/network.loki.Session.metainfo.xml &
@@ -172,7 +175,7 @@ curl -sL https://raw.githubusercontent.com/texstudio-org/texstudio/refs/heads/ma
 curl -sL https://raw.githubusercontent.com/flathub/com.mastermindzh.tidal-hifi/refs/heads/master/com.mastermindzh.tidal-hifi.metainfo.xml -o ./content/apps/tidal-hifi/com.mastermindzh.tidal-hifi.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/mapeditor/tiled/refs/heads/master/org.mapeditor.Tiled.appdata.xml -o ./content/apps/tiled/org.mapeditor.Tiled.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.trezor.suite/refs/heads/master/io.trezor.suite.appdata.xml -o ./content/apps/trezor/io.trezor.suite.metainfo.xml &
-curl -sL https://raw.githubusercontent.com/flathub/com.tutanota.Tutanota/refs/heads/master/com.tutanota.Tutanota.appdata.xml -o ./content/apps/tutanota/com.tutanota.Tutanota.appdata.xml &
+curl -sL https://raw.githubusercontent.com/flathub/com.tutanota.Tutanota/refs/heads/master/com.tutanota.Tutanota.appdata.xml -o ./content/apps/tutanota/com.tutanota.Tutanota.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.github.ungoogled_software.ungoogled_chromium/refs/heads/master/io.github.ungoogled_software.ungoogled_chromium.metainfo.xml -o ./content/apps/ungoogled_chromium/io.github.ungoogled_software.ungoogled_chromium.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/upscayl/upscayl/refs/heads/main/flatpak/org.upscayl.Upscayl.metainfo.xml -o ./content/apps/upscayl/org.upscayl.Upscayl.metainfo.xml &
 curl -sL https://github.com/Vencord/Vesktop/releases/latest/download/dev.vencord.Vesktop.metainfo.xml -o ./content/apps/vesktop/dev.vencord.Vesktop.metainfo.xml &
