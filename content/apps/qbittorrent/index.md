@@ -12,6 +12,7 @@ architectures = ["x86_64","arm64"]
 license = ["GPL-2.0"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/qbittorrent/qBittorrent-website/2741f2a90854604e268c6bba9e6859aad0103583/src/img/screenshots/linux/1.webp"
 repository = "https://github.com/c0re100/qBittorrent-Enhanced-Edition"
 bugtracker = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/qBittorrent/index.md"

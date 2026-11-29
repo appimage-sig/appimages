@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64"]
 license = ["AGPL-3.0"]
 
 [extra]
+screenshots = "https://github.com/koreader/koreader-artwork/raw/master/koreader-menu-framed.png"
 homepage = "http://koreader.rocks"
 repository = "https://github.com/koreader/koreader"
 donations = "https://liberapay.com/KOReader"

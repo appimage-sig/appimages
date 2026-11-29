@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.standardnotes.standardnotes</id>
+
+  <name>Standard Notes</name>
+  <summary>A simple and private place for your notes, thoughts, and life's work</summary>
+
+  <developer_name>Standard Notes Ltd.</developer_name>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-only</project_license>
+
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </recommends>
+
+  <categories>
+    <category>Utility</category>
+    <category>TextTools</category>
+    <category>Office</category>
+    <category>WordProcessor</category>
+    <category>Spreadsheet</category>
+    <category>TextEditor</category>
+  </categories>
+
+  <description>
+    <p>Standard Notes is a simple and private notes app. It syncs your notes securely across all your devices, including
+      your Android devices, Windows, iOS, Linux, and Web.</p>
+
+    <p>Private means your notes are end-to-end encrypted, so only you can read your notes. Even we can't read the contents
+      of your notes.</p>
+
+    <p>Simple means it does one job and does it well. Standard Notes is a safe and lasting place for your life's work. Our
+      focus is making it easy to write notes wherever you are and syncing them with encryption to all your devices.</p>
+
+    <p>Our users love us for:</p>
+    <ul>
+      <li>Personal Notes</li>
+      <li>Tasks &amp; Todos</li>
+      <li>Passwords &amp; Keys</li>
+      <li>Code &amp; Technical Procedures</li>
+      <li>Private Journal</li>
+      <li>Meeting Notes</li>
+      <li>Cross-platform Scratchpad</li>
+      <li>Books, Recipes, &amp; Movies</li>
+      <li>Health &amp; Fitness Log</li>
+    </ul>
+
+    <p>Standard Notes comes free with:</p>
+    <ul>
+      <li>Seamless sync across all your devices, with easy to use applications on Android, Windows, Linux, iPhone, iPad,
+          Mac,
+          and web browsers.</li>
+      <li>Offline access, so you can access your downloaded notes even without a connection.</li>
+      <li>No limit on number of devices.</li>
+      <li>No limit on number of notes.</li>
+      <li>Passcode lock protection, along with fingerprint protection.</li>
+      <li>A tagging system to organize your notes (like #work, #ideas, #passwords, #crypto).</li>
+      <li>The ability to pin, lock, protect, and move notes to trash, which allows you to recover deleted notes until the
+          trash is emptied.</li>
+
+    </ul>
+    <p>Standard Notes is completely open-source, which means when we say your notes are encrypted with AES-256 encryption,
+      and that only you can read your notes, you don't have to take our word for it. Our code is open to the world to
+      audit.</p>
+
+    <p>We made Standard Notes simple because longevity is important to us. We want to make sure we're here, protecting your
+      notes, for the next hundred years. You shouldn't have to find a new notes app every year.</p>
+
+    <p>To sustain our development, we offer an optional paid program called Standard Notes Extended. Extended gives you
+      access to powerful tools including:</p>
+    <ul>
+      <li>Productivity editors (like Markdown, Code, Spreadsheets)</li>
+      <li>Beautiful themes (like Midnight, Focus, Solarized Dark)</li>
+      <li>Powerful cloud tools including daily backups of your encrypted data delivered to your email inbox every day, or
+          backed up to your cloud provider (like Dropbox and Google Drive).</li>
+    </ul>
+    <p>You can learn more about Extended at standardnotes.com/extended.</p>
+  </description>
+
+  <launchable type="desktop-id">org.standardnotes.standardnotes.desktop</launchable>
+
+  <url type="homepage">https://standardnotes.com</url>
+  <url type="bugtracker">https://github.com/standardnotes/app/issues</url>
+  <url type="donation">https://github.com/sponsors/standardnotes</url>
+  <url type="help">https://standardnotes.com/help</url>
+  <url type="vcs-browser">https://github.com/standardnotes/app</url>
+
+  <content_rating type="oars-1.1"/>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://dashboard.snapcraft.io/site_media/appmedia/2019/11/Screenshot_1.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dashboard.snapcraft.io/site_media/appmedia/2019/11/Screenshot_2.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dashboard.snapcraft.io/site_media/appmedia/2019/11/Screenshot_3.png</image>
+    </screenshot>
+    <screenshot>
+      <image>https://dashboard.snapcraft.io/site_media/appmedia/2019/11/Screenshot_4.png</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.203.3" date="2026-11-23"/>
+    <release version="3.203.0" date="2026-11-02">
+      <description></description>
+    </release>
+    <release version="3.202.10" date="2026-10-17">
+      <description/>
+    </release>
+    <release version="3.202.9" date="2026-10-08">
+      <description/>
+    </release>
+    <release version="3.202.8" date="2026-09-30">
+      <description/>
+    </release>
+    <release version="3.202.7" date="2026-09-17">
+      <description/>
+    </release>
+    <release version="3.202.5" date="2026-09-16">
+      <description/>
+    </release>
+    <release version="3.202.4" date="2026-09-07">
+      <description/>
+    </release>
+    <release version="3.202.3" date="2026-09-04">
+      <description/>
+    </release>
+    <release version="3.202.2" date="2026-09-03">
+      <description/>
+    </release>
+    <release version="3.202.1" date="2026-08-26">
+      <description/>
+    </release>
+    <release version="3.202.0" date="2026-08-18">
+      <description/>
+    </release>
+    <release version="3.201.35" date="2026-07-20">
+      <description/>
+    </release>
+    <release version="3.201.31" date="2026-06-08">
+      <description/>
+    </release>
+    <release version="3.201.30" date="2026-06-07">
+      <description/>
+    </release>
+    <release version="3.201.29" date="2026-06-05">
+      <description/>
+    </release>
+    <release version="3.201.28" date="2026-05-27">
+      <description/>
+    </release>
+    <release version="3.201.27" date="2026-04-29">
+      <description/>
+    </release>
+    <release version="3.201.26" date="2026-04-24">
+      <description/>
+    </release>
+    <release version="3.201.25" date="2026-04-23">
+      <description/>
+    </release>
+    <release version="3.201.24" date="2026-04-07">
+      <description/>
+    </release>
+    <release version="3.201.23" date="2026-04-07">
+      <description/>
+    </release>
+    <release version="3.201.20" date="2026-03-06">
+      <description/>
+    </release>
+    <release version="3.201.19" date="2026-02-24">
+      <description/>
+    </release>
+    <release version="3.201.18" date="2026-02-07">
+      <description/>
+    </release>
+    <release version="3.201.16" date="2026-02-07">
+      <description/>
+    </release>
+    <release version="3.201.14" date="2026-02-06">
+      <description/>
+    </release>
+    <release version="3.201.12" date="2026-02-05">
+      <description/>
+    </release>
+    <release version="3.201.10" date="2026-01-27">
+      <description/>
+    </release>
+    <release version="3.201.9" date="2026-01-22">
+      <description/>
+    </release>
+    <release version="3.201.8" date="2026-01-16">
+      <description/>
+    </release>
+    <release version="3.201.7" date="2026-01-08">
+      <description/>
+    </release>
+    <release version="3.201.6" date="2026-01-06">
+      <description/>
+    </release>
+    <release version="3.201.5" date="2025-12-18">
+      <description/>
+    </release>
+    <release version="3.201.4" date="2025-12-05">
+      <description/>
+    </release>
+    <release version="3.201.2" date="2025-11-07">
+      <description/>
+    </release>
+    <release version="3.201.1" date="2025-11-06">
+      <description/>
+    </release>
+    <release version="3.201.0" date="2025-11-04">
+      <description/>
+    </release>
+    <release version="3.200.5" date="2025-10-22">
+      <description/>
+    </release>
+    <release version="3.200.4" date="2025-10-13">
+      <description/>
+    </release>
+    <release version="3.200.3" date="2025-09-29">
+      <description/>
+    </release>
+    <release version="3.200.0" date="2025-09-25">
+      <description/>
+    </release>
+    <release version="3.199.0" date="2025-09-23">
+      <description/>
+    </release>
+    <release version="3.198.20" date="2025-09-15">
+      <description/>
+    </release>
+    <release version="3.198.19" date="2025-09-12">
+      <description/>
+    </release>
+    <release version="3.198.17" date="2025-08-26">
+      <description/>
+    </release>
+    <release version="3.198.16" date="2025-08-25">
+      <description/>
+    </release>
+    <release version="3.198.15" date="2025-08-11">
+      <description/>
+    </release>
+    <release version="3.198.14" date="2025-08-05">
+      <description/>
+    </release>
+    <release version="3.198.13" date="2025-08-04">
+      <description/>
+    </release>
+    <release version="3.198.12" date="2025-07-29">
+      <description/>
+    </release>
+    <release version="3.198.7" date="2025-07-22">
+      <description/>
+    </release>
+    <release version="3.198.6" date="2025-07-19">
+      <description/>
+    </release>
+    <release version="3.198.5" date="2025-07-15">
+      <description/>
+    </release>
+    <release version="3.198.4" date="2025-07-04">
+      <description/>
+    </release>
+    <release version="3.198.3" date="2025-07-01">
+      <description/>
+    </release>
+    <release version="3.198.2" date="2025-06-26">
+      <description/>
+    </release>
+    <release version="3.198.1" date="2025-06-24">
+      <description/>
+    </release>
+    <release version="3.197.4" date="2025-06-22">
+      <description/>
+    </release>
+    <release version="3.197.3" date="2025-06-19">
+      <description/>
+    </release>
+    <release version="3.197.1" date="2025-06-18">
+      <description/>
+    </release>
+    <release version="3.197.0" date="2025-06-16">
+      <description/>
+    </release>
+    <release version="3.196.9" date="2025-06-12">
+      <description/>
+    </release>
+    <release version="3.196.8" date="2025-06-05">
+      <description/>
+    </release>
+    <release version="3.196.7" date="2025-05-22">
+      <description/>
+    </release>
+    <release version="3.196.6" date="2025-05-12">
+      <description/>
+    </release>
+    <release version="3.196.4" date="2025-05-02">
+      <description/>
+    </release>
+    <release version="3.196.3" date="2025-05-02">
+      <description/>
+    </release>
+    <release version="3.196.1" date="2025-04-23">
+      <description/>
+    </release>
+    <release version="3.196.0" date="2025-04-23">
+      <description/>
+    </release>
+    <release version="3.195.33" date="2025-04-23">
+      <description/>
+    </release>
+    <release version="3.195.32" date="2025-04-22">
+      <description/>
+    </release>
+    <release version="3.195.31" date="2025-04-21">
+      <description/>
+    </release>
+    <release version="3.195.25" date="2025-01-31">
+      <description/>
+    </release>
+    <release version="3.195.24" date="2025-01-21">
+      <description/>
+    </release>
+    <release version="3.195.22" date="2025-01-09">
+      <description/>
+    </release>
+    <release version="3.195.17" date="2025-01-06">
+      <description/>
+    </release>
+    <release version="3.195.15" date="2025-01-02">
+      <description/>
+    </release>
+    <release version="3.195.14" date="2024-11-22">
+      <description/>
+    </release>
+    <release version="3.195.13" date="2024-11-10">
+      <description/>
+    </release>
+    <release version="3.195.12" date="2024-10-14">
+      <description/>
+    </release>
+    <release version="3.195.1" date="2024-07-17">
+      <description/>
+    </release>
+    <release version="3.194.13" date="2024-07-04">
+      <description/>
+    </release>
+    <release version="3.194.11" date="2024-06-22">
+      <description/>
+    </release>
+    <release version="3.194.9" date="2024-06-05">
+      <description/>
+    </release>
+    <release version="3.194.7" date="2024-05-22">
+      <description/>
+    </release>
+    <release version="3.194.6" date="2024-05-14"/>
+    <release version="3.194.5" date="2024-05-12"/>
+    <release version="3.194.2" date="2024-05-04"/>
+    <release version="3.194.1" date="2024-05-03"/>
+    <release version="3.194.0" date="2024-04-24"/>
+    <release version="3.193.10" date="2024-04-22"/>
+    <release version="3.193.9" date="2024-04-21"/>
+    <release version="3.193.8" date="2024-04-20"/>
+    <release version="3.193.6" date="2024-04-17"/>
+    <release version="3.193.4" date="2024-04-15"/>
+    <release version="3.193.2" date="2024-04-15"/>
+    <release version="3.193.1" date="2024-04-14"/>
+    <release version="3.192.17" date="2024-04-11"/>
+    <release version="3.192.15" date="2024-04-10"/>
+    <release version="3.192.13" date="2024-04-08"/>
+    <release version="3.192.10" date="2024-04-04"/>
+    <release version="3.192.9" date="2024-04-01"/>
+    <release version="3.192.8" date="2024-03-28"/>
+    <release version="3.192.6" date="2024-03-26"/>
+    <release version="3.192.4" date="2024-03-22"/>
+    <release version="3.192.3" date="2024-03-22"/>
+    <release version="3.192.1" date="2024-03-14"/>
+    <release version="3.191.23" date="2024-03-13"/>
+    <release version="3.191.22" date="2024-03-12"/>
+    <release version="3.191.21" date="2024-03-11"/>
+    <release version="3.191.18" date="2024-03-08"/>
+    <release version="3.191.15" date="2024-03-06"/>
+    <release version="3.191.14" date="2024-03-05"/>
+    <release version="3.191.12" date="2024-03-01"/>
+    <release version="3.191.8" date="2024-02-28"/>
+    <release version="3.189.4" date="2024-02-08"/>
+    <release version="3.189.1" date="2024-02-05"/>
+    <release version="3.189.0" date="2024-02-03"/>
+    <release version="3.187.3" date="2024-01-31"/>
+    <release version="3.187.2" date="2024-01-30"/>
+    <release version="3.187.1" date="2024-01-28"/>
+    <release version="3.187.0" date="2024-01-27"/>
+    <release version="3.186.1" date="2024-01-24"/>
+    <release version="3.185.4" date="2024-01-23"/>
+    <release version="3.185.3" date="2024-01-21"/>
+    <release version="3.185.2" date="2024-01-20"/>
+    <release version="3.184.5" date="2024-01-17"/>
+    <release version="3.184.3" date="2024-01-12"/>
+    <release version="3.184.1" date="2024-01-10"/>
+    <release version="3.184.0" date="2024-01-08"/>
+    <release version="3.183.43" date="2024-01-06"/>
+    <release version="3.183.41" date="2024-01-05"/>
+    <release version="3.183.39" date="2024-01-03"/>
+    <release version="3.183.35" date="2024-01-02"/>
+    <release version="3.183.32" date="2023-12-28"/>
+    <release version="3.183.30" date="2023-12-23"/>
+    <release version="3.183.26" date="2023-12-18"/>
+    <release version="3.183.25" date="2023-12-15"/>
+    <release version="3.183.23" date="2023-12-14"/>
+    <release version="3.183.17" date="2023-12-11"/>
+    <release version="3.183.16" date="2023-12-07"/>
+    <release version="3.183.5" date="2023-12-04"/>
+    <release version="3.183.4" date="2023-12-01"/>
+    <release version="3.182.1" date="2023-11-30"/>
+    <release version="3.181.37" date="2023-11-27"/>
+    <release version="3.181.35" date="2023-11-24"/>
+    <release version="3.181.31" date="2023-11-21"/>
+    <release version="3.181.25" date="2023-11-19"/>
+    <release version="3.181.24" date="2023-11-11"/>
+    <release version="3.181.23" date="2023-11-09"/>
+    <release version="3.181.19" date="2023-11-07"/>
+    <release version="3.181.15" date="2023-11-04"/>
+    <release version="3.181.13" date="2023-11-03"/>
+    <release version="3.181.8" date="2023-11-01"/>
+    <release version="3.181.1" date="2023-10-30"/>
+    <release version="3.180.4" date="2023-10-28"/>
+    <release version="3.179.1" date="2023-10-25"/>
+    <release version="3.178.18" date="2023-10-25"/>
+    <release version="3.178.10" date="2023-10-23"/>
+    <release version="3.178.7" date="2023-10-19"/>
+    <release version="3.178.0" date="2023-10-17"/>
+    <release version="3.177.0" date="2023-10-11"/>
+    <release version="3.175.1" date="2023-10-06"/>
+    <release version="3.175.0" date="2023-10-05"/>
+    <release version="3.173.23" date="2023-10-02"/>
+    <release version="3.173.22" date="2023-09-29"/>
+    <release version="3.173.20" date="2023-09-26"/>
+    <release version="3.173.18" date="2023-09-26"/>
+    <release version="3.173.16" date="2023-09-22"/>
+    <release version="3.173.14" date="2023-09-22"/>
+    <release version="3.173.8" date="2023-09-20"/>
+    <release version="3.173.2" date="2023-09-18"/>
+    <release version="3.173.0" date="2023-09-16"/>
+    <release version="3.172.22" date="2023-09-14"/>
+    <release version="3.172.16" date="2023-09-12"/>
+    <release version="3.172.13" date="2023-09-08"/>
+    <release version="3.172.9" date="2023-09-06"/>
+    <release version="3.172.5" date="2023-09-04"/>
+    <release version="3.172.4" date="2023-09-01"/>
+    <release version="3.172.2" date="2023-08-31"/>
+    <release version="3.172.1" date="2023-08-30"/>
+    <release version="3.171.11" date="2023-08-28"/>
+    <release version="3.171.9" date="2023-08-24"/>
+    <release version="3.171.8" date="2023-08-23"/>
+    <release version="3.171.4" date="2023-08-21"/>
+    <release version="3.171.2" date="2023-08-18"/>
+    <release version="3.170.4" date="2023-08-17"/>
+    <release version="3.169.35" date="2023-08-15"/>
+    <release version="3.169.32" date="2023-08-14"/>
+    <release version="3.169.30" date="2023-08-12"/>
+    <release version="3.169.18" date="2023-08-09"/>
+    <release version="3.169.4" date="2023-08-06"/>
+    <release version="3.167.38" date="2023-08-04"/>
+    <release version="3.167.33" date="2023-08-03"/>
+    <release version="3.167.28" date="2023-08-01"/>
+    <release version="3.167.24" date="2023-07-31"/>
+    <release version="3.167.22" date="2023-07-29"/>
+    <release version="3.167.20" date="2023-07-28"/>
+    <release version="3.167.16" date="2023-07-27"/>
+    <release version="3.167.11" date="2023-07-25"/>
+    <release version="3.167.7" date="2023-07-24"/>
+    <release version="3.167.3" date="2023-07-21"/>
+    <release version="3.167.1" date="2023-07-19"/>
+    <release version="3.166.19" date="2023-07-18"/>
+    <release version="3.166.15" date="2023-07-16"/>
+    <release version="3.166.13" date="2023-07-15"/>
+    <release version="3.166.9" date="2023-07-14"/>
+    <release version="3.166.6" date="2023-07-12"/>
+    <release version="3.165.10" date="2023-07-10"/>
+    <release version="3.165.7" date="2023-07-07"/>
+    <release version="3.165.0" date="2023-07-04"/>
+    <release version="3.163.3" date="2023-07-02"/>
+    <release version="3.162.12" date="2023-06-30"/>
+    <release version="3.162.11" date="2023-06-30"/>
+    <release version="3.162.8" date="2023-06-27"/>
+    <release version="3.162.7" date="2023-06-27"/>
+    <release version="3.162.3" date="2023-06-25"/>
+    <release version="3.161.3" date="2023-06-23"/>
+    <release version="3.161.2" date="2023-06-16"/>
+    <release version="3.161.1" date="2023-06-06"/>
+    <release version="3.161.0" date="2023-06-02"/>
+    <release version="3.160.19" date="2023-05-31"/>
+    <release version="3.160.17" date="2023-05-29"/>
+    <release version="3.160.16" date="2023-05-26"/>
+    <release version="3.160.13" date="2023-05-24"/>
+    <release version="3.160.10" date="2023-05-23"/>
+    <release version="3.160.6" date="2023-05-22"/>
+    <release version="3.160.5" date="2023-05-19"/>
+    <release version="3.160.3" date="2023-05-18"/>
+    <release version="3.160.0" date="2023-05-17"/>
+    <release version="3.159.12" date="2023-05-15"/>
+    <release version="3.159.9" date="2023-05-12"/>
+    <release version="3.159.5" date="2023-05-11"/>
+    <release version="3.159.0" date="2023-05-09"/>
+    <release version="3.158.5" date="2023-05-08"/>
+    <release version="3.158.2" date="2023-05-05"/>
+    <release version="3.157.1" date="2023-05-04"/>
+    <release version="3.156.2" date="2023-05-03"/>
+    <release version="3.154.1" date="2023-05-01"/>
+    <release version="3.153.14" date="2023-04-28"/>
+    <release version="3.153.11" date="2023-04-27"/>
+    <release version="3.153.1" date="2023-04-26"/>
+    <release version="3.152.2" date="2023-04-24"/>
+    <release version="3.151.9" date="2023-04-21"/>
+    <release version="3.151.4" date="2023-04-20"/>
+    <release version="3.151.3" date="2023-04-18"/>
+    <release version="3.150.54" date="2023-04-15"/>
+    <release version="3.150.53" date="2023-04-14"/>
+    <release version="3.150.52" date="2023-04-12"/>
+    <release version="3.150.48" date="2023-04-11"/>
+    <release version="3.150.45" date="2023-04-07"/>
+    <release version="3.150.44" date="2023-04-06"/>
+    <release version="3.150.41" date="2023-04-03"/>
+    <release version="3.150.38" date="2023-04-01"/>
+    <release version="3.150.35" date="2023-03-30"/>
+    <release version="3.150.33" date="2023-03-27"/>
+    <release version="3.150.31" date="2023-03-24"/>
+    <release version="3.150.28" date="2023-03-22"/>
+    <release version="3.150.27" date="2023-03-20"/>
+    <release version="3.150.25" date="2023-03-18"/>
+    <release version="3.150.23" date="2023-03-15"/>
+    <release version="3.150.21" date="2023-03-10"/>
+    <release version="3.150.18" date="2023-03-09"/>
+    <release version="3.150.14" date="2023-03-07"/>
+    <release version="3.150.11" date="2023-03-03"/>
+    <release version="3.150.10" date="2023-03-02"/>
+    <release version="3.150.4" date="2023-03-01"/>
+    <release version="3.150.3" date="2023-02-27"/>
+    <release version="3.150.0" date="2023-02-25"/>
+    <release version="3.149.11" date="2023-02-24"/>
+    <release version="3.149.10" date="2023-02-23"/>
+    <release version="3.149.8" date="2023-02-16"/>
+    <release version="3.149.7" date="2023-02-15"/>
+    <release version="3.149.4" date="2023-02-11"/>
+    <release version="3.149.3" date="2023-02-10"/>
+    <release version="3.149.0" date="2023-02-09"/>
+    <release version="3.148.3" date="2023-02-08"/>
+    <release version="3.148.2" date="2023-02-07"/>
+    <release version="3.147.0" date="2023-02-06"/>
+    <release version="3.146.2" date="2023-02-03"/>
+    <release version="3.144.5" date="2023-02-02"/>
+    <release version="3.143.0" date="2023-01-31"/>
+    <release version="3.142.8" date="2023-01-28"/>
+    <release version="3.142.1" date="2023-01-25"/>
+    <release version="3.141.0" date="2023-01-24"/>
+    <release version="3.140.9" date="2023-01-21"/>
+    <release version="3.140.3" date="2023-01-20"/>
+    <release version="3.138.6" date="2023-01-17"/>
+    <release version="3.138.0" date="2023-01-12"/>
+    <release version="3.137.3" date="2023-01-11"/>
+    <release version="3.136.7" date="2023-01-10"/>
+    <release version="3.136.2" date="2023-01-06"/>
+    <release version="3.133.0" date="2023-01-04"/>
+    <release version="3.132.2" date="2023-01-04"/>
+    <release version="3.131.0" date="2022-12-29"/>
+    <release version="3.130.0" date="2022-12-28"/>
+    <release version="3.128.8" date="2022-12-26"/>
+    <release version="3.128.4" date="2022-12-24"/>
+    <release version="3.127.11" date="2022-12-23"/>
+    <release version="3.127.9" date="2022-12-21"/>
+    <release version="3.127.7" date="2022-12-20"/>
+    <release version="3.127.0" date="2022-12-16"/>
+    <release version="3.126.4" date="2022-12-15"/>
+    <release version="3.126.0" date="2022-12-13"/>
+    <release version="3.125.0" date="2022-12-08"/>
+    <release version="3.123.0" date="2022-12-08"/>
+    <release version="3.120.3" date="2022-12-06"/>
+    <release version="3.117.5" date="2022-12-04"/>
+    <release version="3.117.3" date="2022-12-02"/>
+    <release version="3.115.2" date="2022-12-01"/>
+    <release version="3.114.3" date="2022-11-30"/>
+    <release version="3.101.2" date="2022-11-23"/>
+    <release version="3.100.18" date="2022-11-22"/>
+    <release version="3.100.17" date="2022-11-19"/>
+    <release version="3.100.16" date="2022-11-19"/>
+    <release version="3.100.8" date="2022-11-17"/>
+    <release version="3.23.300" date="2022-11-16"/>
+    <release version="3.23.293" date="2022-11-11"/>
+    <release version="3.23.289" date="2022-11-09"/>
+    <release version="3.23.281" date="2022-11-07"/>
+    <release version="3.23.279" date="2022-11-04"/>
+    <release version="3.23.274" date="2022-11-03"/>
+    <release version="3.23.264" date="2022-11-01"/>
+    <release version="3.23.262" date="2022-10-31"/>
+    <release version="3.23.259" date="2022-10-30"/>
+    <release version="3.23.257" date="2022-10-28"/>
+    <release version="3.23.254" date="2022-10-27"/>
+    <release version="3.23.252" date="2022-10-26"/>
+    <release version="3.23.241" date="2022-10-23"/>
+    <release version="3.23.231" date="2022-10-21"/>
+    <release version="3.23.221" date="2022-10-18"/>
+    <release version="3.23.218" date="2022-10-15"/>
+    <release version="3.23.216" date="2022-10-13"/>
+    <release version="3.23.212" date="2022-10-12"/>
+    <release version="3.23.202" date="2022-10-11"/>
+    <release version="3.23.200" date="2022-10-09"/>
+    <release version="3.23.199" date="2022-10-08"/>
+    <release version="3.23.197" date="2022-10-07"/>
+    <release version="3.23.193" date="2022-10-06"/>
+    <release version="3.23.185" date="2022-10-03"/>
+    <release version="3.23.183" date="2022-10-02"/>
+    <release version="3.23.181" date="2022-09-30"/>
+    <release version="3.23.178" date="2022-09-30"/>
+    <release version="3.23.174" date="2022-09-29"/>
+    <release version="3.23.165" date="2022-09-27"/>
+    <release version="3.23.115" date="2022-09-12"/>
+    <release version="3.23.113" date="2022-09-09"/>
+    <release version="3.23.109" date="2022-09-08"/>
+    <release version="3.23.107" date="2022-09-05"/>
+    <release version="3.23.83" date="2022-08-02"/>
+    <release version="3.23.82" date="2022-07-27"/>
+    <release version="3.23.80" date="2022-07-26"/>
+    <release version="3.23.79" date="2022-07-23"/>
+    <release version="3.23.77" date="2022-07-19"/>
+    <release version="3.22.11" date="2022-06-20"/>
+    <release version="3.20.2" date="2022-06-03"/>
+    <release version="3.20.0" date="2022-05-19"/>
+    <release version="3.14.1" date="2022-03-28"/>
+    <release version="3.14.0" date="2022-03-25"/>
+    <release version="3.13.0" date="2022-03-11"/>
+    <release version="3.12.1" date="2022-03-06"/>
+    <release version="3.11.2" date="2022-02-23"/>
+    <release version="3.11.1" date="2022-02-19"/>
+    <release version="3.11.0" date="2022-02-18"/>
+    <release version="3.10.0" date="2022-02-12"/>
+    <release version="3.9.20" date="2022-01-20"/>
+    <release version="3.9.15" date="2022-01-16"/>
+    <release version="3.9.13" date="2022-01-06"/>
+    <release version="3.9.12" date="2022-01-05"/>
+    <release version="3.9.11" date="2022-01-05"/>
+    <release version="3.9.10" date="2021-12-14"/>
+    <release version="3.9.9" date="2021-12-11"/>
+    <release version="3.9.8" date="2021-12-10"/>
+    <release version="3.9.7" date="2021-12-07"/>
+    <release version="3.9.5" date="2021-11-27"/>
+    <release version="3.9.4" date="2021-11-19"/>
+    <release version="3.9.2" date="2021-11-12"/>
+    <release version="3.8.21" date="2021-09-06"/>
+    <release version="3.8.18" date="2021-07-23"/>
+    <release version="3.8.17" date="2021-07-15"/>
+    <release version="3.8.16" date="2021-07-13"/>
+    <release version="3.8.15" date="2021-07-07"/>
+    <release version="3.8.14" date="2021-07-06"/>
+    <release version="3.8.13" date="2021-06-30"/>
+    <release version="3.8.11" date="2021-06-29"/>
+    <release version="3.8.10" date="2021-06-25"/>
+    <release version="3.8.9" date="2021-06-24"/>
+    <release version="3.8.8" date="2021-06-23"/>
+    <release version="3.8.7" date="2021-06-22"/>
+    <release version="3.8.6" date="2021-06-19"/>
+    <release version="3.8.5" date="2021-06-18"/>
+    <release version="3.8.3" date="2021-06-17"/>
+    <release version="3.8.2" date="2021-06-15"/>
+    <release version="3.7.1" date="2021-05-27"/>
+    <release version="3.7.0" date="2021-05-26"/>
+    <release version="3.6.14" date="2021-05-20"/>
+    <release version="3.6.9" date="2021-05-12"/>
+    <release version="3.6.8" date="2021-04-27"/>
+    <release version="3.6.7" date="2021-04-14"/>
+    <release version="3.6.6" date="2021-04-14"/>
+    <release version="3.6.4" date="2021-03-27"/>
+    <release version="3.6.3" date="2021-03-25"/>
+    <release version="3.6.2" date="2021-03-17"/>
+  </releases>
+</component>

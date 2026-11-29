@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64"]
 license = ["AGPL-3.0"]
 
 [extra]
+screenshots = "https://dashboard.snapcraft.io/site_media/appmedia/2019/11/Screenshot_1.png"
 homepage = "https://standardnotes.com/"
 repository = "https://github.com/standardnotes/app"
 donations = "https://github.com/sponsors/standardnotes"

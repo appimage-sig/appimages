@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64"]
 license = ["AGPL-3.0"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Docs.png"
 homepage = "https://www.onlyoffice.com"
 repository = "https://github.com/ONLYOFFICE/DesktopEditors"
 translations = "https://helpcenter.onlyoffice.com/guides/become-translator.aspx"

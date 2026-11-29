@@ -6,7 +6,7 @@ date = "2026-11-28T06:47:35Z"
 categories = ["Productivity"]
 authors = ["Daniele Rolli"]
 tags = ["Notes", "Cross-platform software"]
-frameworks = ["Electron"]
+frameworks = ["Tauri"]
 architectures = ["x86_64", "arm64"]
 license = ["MIT"]
 

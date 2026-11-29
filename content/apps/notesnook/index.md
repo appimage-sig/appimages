@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://notesnook.com/screenshots/desktop/1.jpg"
 homepage = "https://notesnook.com"
 repository = "https://github.com/streetwriters/notesnook"
 donations = "https://opencollective.com/notesnook"

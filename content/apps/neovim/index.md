@@ -11,6 +11,7 @@ architectures = ["x86_64", "arm64"]
 license = ["Apache-2.0"]
 
 [extra]
+screenshots = "https://neovim.io/images/showcase/lsp-help.png"
 homepage = "https://neovim.io"
 repository = "https://github.com/neovim/neovim"
 donations = "https://github.com/sponsors/neovim"

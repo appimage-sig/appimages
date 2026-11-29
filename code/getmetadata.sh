@@ -131,6 +131,7 @@ curl -sL https://raw.githubusercontent.com/openscad/openscad/refs/heads/master/o
 curl -sL https://raw.githubusercontent.com/OpenShot/openshot-qt/refs/heads/develop/xdg/org.openshot.OpenShot.appdata.xml -o ./content/apps/openshot/org.openshot.OpenShot.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/ossia/score/refs/heads/master/cmake/Deployment/Linux/ossia-score.appdata.xml -o ./content/apps/ossia-score/io.ossia.score.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/sh.ppy.osu/refs/heads/master/sh.ppy.osu.appdata.xml -o ./content/apps/osu/sh.ppy.osu.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/flathub/com.outerwildsmods.owmods_gui/refs/heads/master/com.outerwildsmods.owmods_gui.metainfo.xml -o ./content/apps/ow-mod-man/com.outerwildsmods.owmods_gui.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/GlitterWare/Passy/refs/heads/main/linux_assets/com.glitterware.passy.appdata.xml -o ./content/apps/passy/com.glitterware.passy.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/PCSX2/pcsx2/refs/heads/master/.github/workflows/scripts/linux/pcsx2-qt.metainfo.xml.in -o ./content/apps/pcsx2/pcsx2-qt.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/pencil2d/pencil/refs/heads/master/app/data/org.pencil2d.Pencil2D.metainfo.xml -o ./content/apps/pencil2d/org.pencil2d.Pencil2D.metainfo.xml &
@@ -160,7 +161,7 @@ curl -sL https://raw.githubusercontent.com/flathub/org.b3log.siyuan/refs/heads/m
 curl -sL https://raw.githubusercontent.com/ransome1/sleek/refs/heads/main/flatpak/com.github.ransome1.sleek.appdata.xml -o ./content/apps/sleek/com.github.ransome1.sleek.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/smplayer-dev/smplayer/refs/heads/master/smplayer.appdata.xml -o ./content/apps/smplayer/info.smplayer.SMPlayer.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/refs/heads/master/distri/sqlitebrowser.metainfo.xml -o ./content/apps/sqlitebrowser/org.sqlitebrowser.SqliteBrowser.metainfo.xml &
-curl -sL https://raw.githubusercontent.com/flathub/org.standardnotes.standardnotes/refs/heads/master/org.standardnotes.standardnotes.metainfo.xml -o ./content/apps/standardnotes/org.standardnotes.standardnotes.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/flathub/org.standardnotes.standardnotes/refs/heads/master/org.standardnotes.standardnotes.metainfo.xml -o ./content/apps/standard-notes/org.standardnotes.standardnotes.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/story-apps/starc/refs/heads/master/build/linux/flathub/share/metainfo/dev.storyapps.starc.metainfo.xml -o ./content/apps/starc/dev.storyapps.starc.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/Stellarium/stellarium/refs/heads/master/data/org.stellarium.Stellarium.appdata.xml -o ./content/apps/stellarium/org.stellarium.Stellarium.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/LizardByte/Sunshine/refs/heads/master/packaging/linux/dev.lizardbyte.app.Sunshine.metainfo.xml -o ./content/apps/sunshine/dev.lizardbyte.app.Sunshine.metainfo.xml &

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Bwc9876 -->
+<component type="desktop-application">
+    <id>com.outerwildsmods.owmods_gui</id>
+
+    <name>Outer Wilds Mod Manager</name>
+    <summary>Install and run Outer Wilds mods</summary>
+    <developer_name>Outer Wilds Mods</developer_name>
+    <developer id="outerwildsmods.com">
+        <name>Outer Wilds Mods</name>
+    </developer>
+
+    <branding>
+        <color type="primary" scheme_preference="light">#dc8add</color>
+        <color type="primary" scheme_preference="dark">#813d9c</color>
+    </branding>
+
+    <metadata_license>MIT</metadata_license>
+    <project_license>GPL-3.0-or-later</project_license>
+
+    <url type="homepage">https://github.com/ow-mods/ow-mod-man</url>
+    <url type="vcs-browser">https://github.com/ow-mods/ow-mod-man</url>
+    <url type="contact">
+        https://github.com/ow-mods/ow-mod-man/blob/main/owmods_gui/HELP.md#my-issue-isnt-listed-here</url>
+    <url type="bugtracker">https://github.com/ow-mods/ow-mod-man/issues</url>
+    <url type="faq">https://github.com/ow-mods/ow-mod-man/blob/main/owmods_gui/HELP.md</url>
+    <url type="translate">https://github.com/ow-mods/ow-mod-man/blob/main/owmods_gui/TRANSLATIONS.md</url>
+    <url type="contribute">
+        https://github.com/ow-mods/ow-mod-man/blob/main/owmods_gui/CONTRIBUTING.md</url>
+
+    <content_rating type="oars-1.0" />
+
+    <releases>
+        <release version="0.16.0" date="2026-10-20">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.16.0</url>
+            <description>
+                <p>Add light mode, aarch64 support</p>
+            </description>
+        </release>
+        <release version="0.15.7" date="2026-07-13">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.15.7</url>
+            <description>
+                <p>Switch to new rai service for reporting installs to DB, NVIDIA fixes</p>
+            </description>
+        </release>
+        <release version="0.15.6" date="2026-04-28">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.15.6</url>
+            <description>
+                <p>Fixed remote mods sort order being incorrect</p>
+            </description>
+        </release>
+        <release version="0.15.5" date="2026-04-28">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.15.5</url>
+            <description>
+                <p>Fixed regressions in search bar sync and unique name copying</p>
+            </description>
+        </release>
+        <release version="0.15.4" date="2026-01-07">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.15.4</url>
+            <description>
+                <p>Search now indexes mod tags, self-updating disabled on FlatPak</p>
+            </description>
+        </release>
+        <release version="0.15.3" date="2025-01-25">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.15.3</url>
+            <description>
+                <p>Hotfix for updater on windows (skipped v0.15.2)</p>
+            </description>
+        </release>
+        <release version="0.15.1" date="2025-01-25">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.15.1</url>
+            <description>
+                <p>Fixed updating some mods, small UI tweaks/fixes.</p>
+            </description>
+        </release>
+        <release version="0.15.0" date="2024-12-29">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.15.0</url>
+            <description>
+                <p>French and Brazilian Portuguese translations, performance improvements.</p>
+            </description>
+        </release>
+        <release version="0.14.2" date="2024-07-04">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.14.2</url>
+            <description>
+                <p>Changed icon to a be flat and purple. Disabled auto-updater that only applied to
+                    Windows builds.</p>
+            </description>
+        </release>
+        <release version="0.14.1" date="2024-07-03">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.14.1</url>
+            <description>
+                <p>Performance fixes and Japanese translation. Fixed broken mods not uninstalling.</p>
+            </description>
+        </release>
+        <release version="0.14.0" date="2024-05-17">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.14.0</url>
+            <description>
+                <p>Added Vietnamese translation. Fixed issues when opening and closing the app.</p>
+            </description>
+        </release>
+        <release version="0.13.2" date="2024-03-21">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.13.2</url>
+            <description>
+                <p>Another hot fix for a recent OWML update</p>
+            </description>
+        </release>
+        <release version="0.13.0" date="2024-03-09">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.13.0</url>
+            <description>
+                <p>Added alert dismissing and option to clear shown mod warnings.
+                    Added the option to opt-out of mod analytics.</p>
+            </description>
+        </release>
+        <release version="0.12.2" date="2024-02-12">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.12.2</url>
+            <description>
+                <p>Fix a bug with mods not being recognized as updated.</p>
+            </description>
+        </release>
+        <release version="0.12.1" date="2024-02-06">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.12.1</url>
+            <description>
+                <p>Broadened options for donation links on mods. Fix issue preventing the game from
+                    starting without
+                    an internet connection.</p>
+            </description>
+        </release>
+        <release version="0.12.0" date="2024-01-02">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.12.0</url>
+            <description>
+                <p>Added the ability to donate to mod authors as well as displaying mod thumbnails
+                    thatp previously
+                    were only used on the website. Added more tools for mod developers. Better
+                    layout for setting menu.
+                </p>
+            </description>
+        </release>
+        <release version="0.11.3" date="2023-09-25">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.11.3</url>
+            <description>
+                <p>Added OWML update prompt when starting game. Added Chinese translation.</p>
+            </description>
+        </release>
+        <release version="0.11.2" date="2023-08-27">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.11.2</url>
+            <description>
+                <p>Fixed bugs with the logs window and OWML</p>
+            </description>
+        </release>
+        <release version="0.11.1" date="2023-08-23">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.11.1</url>
+            <description>
+                <p>Hide "Download Prerelease" for mods that don't have one. Performance
+                    improvements.</p>
+            </description>
+        </release>
+        <release version="0.11.0" date="2023-08-09">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.11.0</url>
+            <description>
+                <p>Added some new themes. Added a separator for enable and disabled mods for easier
+                    skimming.
+                    Fixed some performance issues with the logs window.
+                </p>
+            </description>
+        </release>
+        <release version="0.10.0" date="2023-07-28">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.10.0</url>
+            <description>
+                <p>Added the ability to change themes. Added an "Open on GitHub" option for mods.
+                    Some style enhancements.</p>
+            </description>
+        </release>
+        <release version="0.9.0" date="2023-07-20">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.9.0</url>
+            <description>
+                <p>
+                    Added the ability to filter mods by their tags. Streamlined searching between
+                    the installed and available mods.
+                    Some UX and error message improvements.
+                </p>
+            </description>
+        </release>
+        <release version="0.8.0" date="2023-07-15">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.8.0</url>
+            <description>
+                <p>Added the ability to install a mod from a ZIP via drag n' drop. Better style and
+                    error handling.</p>
+            </description>
+        </release>
+        <release version="0.7.2" date="2023-07-10">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.7.2</url>
+        </release>
+        <release version="0.7.1" date="2023-07-07">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.7.1</url>
+        </release>
+        <release version="0.7.0" date="2023-06-24">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.7.0</url>
+        </release>
+        <release version="0.6.1" date="2023-05-20">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.6.1</url>
+        </release>
+        <release version="0.6.0" date="2023-05-12">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.6.0</url>
+        </release>
+        <release version="0.5.1" date="2023-05-05">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.5.1</url>
+        </release>
+        <release version="0.5.0" date="2023-05-02">
+            <url type="details">https://github.com/ow-mods/ow-mod-man/releases/tag/gui_v0.5.0</url>
+        </release>
+    </releases>
+
+    <description>
+        <p>
+            For all your modding needs! With access to features such as:
+        </p>
+        <ul>
+            <li>Downloading mods</li>
+            <li>Updating mods</li>
+            <li>Enabling / disabling mods </li>
+            <li>Looking at all the great mods you have in several different themes</li>
+            <li>Installing mods straight from the website</li>
+            <li>Installing mods from URLs and ZIP files</li>
+            <li>Running the game with mods enabled</li>
+            <li>Patching the game to run modded on Linux with Mono</li>
+        </ul>
+        <p>
+            More information is available on the modding website:
+            https://outerwildsmods.com/mod-manager/.
+        </p>
+    </description>
+
+    <launchable type="desktop-id">com.outerwildsmods.owmods_gui.desktop</launchable>
+
+    <screenshots>
+        <screenshot type="default">
+            <image>
+                https://github.com/Bwc9876/ow-mod-man/raw/main/.github/assets/screenshots/main.png</image>
+            <caption>The main view of the manager, several mods are listed as being installed</caption>
+        </screenshot>
+        <screenshot>
+            <image>
+                https://github.com/Bwc9876/ow-mod-man/raw/main/.github/assets/screenshots/update.png</image>
+            <caption>The updates tab, 2 mods are listed as being outdated with options to update</caption>
+        </screenshot>
+        <screenshot>
+            <image>
+                https://github.com/Bwc9876/ow-mod-man/raw/main/.github/assets/screenshots/logs.png</image>
+            <caption>The game logs window, a few logs are listed as the manager tries to start the
+                game</caption>
+        </screenshot>
+        <screenshot>
+            <image>
+                https://github.com/Bwc9876/ow-mod-man/raw/main/.github/assets/screenshots/settings.png</image>
+            <caption>The settings menu, several options are available</caption>
+        </screenshot>
+    </screenshots>
+    <keywords>
+        <keyword>mod manager</keyword>
+        <keyword>outer wilds mods</keyword>
+        <keyword>linux game modding</keyword>
+        <keyword>desktop mod installer</keyword>
+    </keywords>
+</component>

@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://i.imgur.com/4nMcbnF.png"
 repository = "https://github.com/ksnip/ksnip"
 donations = "https://github.com/sponsors/DamirPorobic"
 translations = "https://hosted.weblate.org/engage/ksnip"

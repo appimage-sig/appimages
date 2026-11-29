@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://www.openshot.org/static/img/gallery/ui-example.jpg"
 homepage = "https://www.openshot.org"
 repository = "https://github.com/OpenShot/openshot-qt"
 donations = "https://www.openshot.org/donate"

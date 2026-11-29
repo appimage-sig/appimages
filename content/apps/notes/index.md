@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["MPL-2.0"]
 
 [extra]
+screenshots = "https://www.rubymamistvalove.com/screenshots/linux/this_is_a_line_linux.png"
 homepage = "https://www.notes-foss.com/"
 repository = "https://github.com/nuttyartist/notes"
 donations = "https://github.com/sponsors/nuttyartist"

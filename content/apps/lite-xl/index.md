@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["MIT"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/lite-xl/lite-xl.github.io/refs/heads/master/docs/assets/screenshots/theme-default.png"
 homepage = "https://lite-xl.com"
 repository = "https://github.com/lite-xl/lite-xl"
 bugtracker = "https://github.com/lite-xl/lite-xl/issues"

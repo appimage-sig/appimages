@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64", "armv7l"]
 license = ["OSL-3.0"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/Legcord/Legcord/refs/tags/v1.2.4/assets/screenshots/settings.png"
 homepage = "https://legcord.app"
 repository = "https://github.com/Legcord/Legcord"
 donations = "https://github.com/sponsors/smartfrigde"

@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64"]
 license = ["GPL-2.0"]
 
 [extra]
+screenshots = "https://xemu.app/screenshots/1.jpg"
 homepage = "https://xemu.app"
 repository = "https://github.com/xemu-project/xemu"
 donations = "https://www.patreon.com/mborgerson"

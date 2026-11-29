@@ -11,6 +11,7 @@ architectures = ["x86_64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://sunshine.lizardbyte.dev/assets/sunshine-web-ui-light.jpg"
 homepage = "https://app.lizardbyte.dev/Sunshine"
 repository = "https://github.com/LizardByte/Sunshine"
 donations = "https://github.com/sponsors/LizardByte"

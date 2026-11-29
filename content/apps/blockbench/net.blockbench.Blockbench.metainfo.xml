@@ -38,8 +38,12 @@
         </screenshot>
     </screenshots>
     <releases>
-        <release version="5.2.2" date="2026-10-08">
+        <release version="5.2.3" date="2026-11-28">
+            <url type="details">https://github.com/JannisX11/blockbench/releases/tag/v5.2.3</url>
             <description></description>
+        </release>
+        <release version="5.2.2" date="2026-10-08">
+            <description/>
         </release>
         <release version="5.2.1" date="2026-09-21">
             <description/>

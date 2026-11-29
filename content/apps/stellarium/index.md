@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["GPL-2.0"]
 
 [extra]
+screenshots = "https://stellarium.org/img/screenshots/0.10-constellation-art-on.jpg"
 homepage = "https://stellarium.org/"
 repository = "https://github.com/Stellarium/stellarium"
 donations = "https://opencollective.com/stellarium"

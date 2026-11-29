@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/martinrotter/rssguard/d1198081416301868b91cfb1e9159962f758b6c6/resources/graphics/official_pictures/main-window-linux.png"
 homepage = "https://rssguard.readthedocs.io/en/stable/index.html"
 repository = "https://github.com/martinrotter/rssguard"
 donations = "https://github.com/sponsors/martinrotter"

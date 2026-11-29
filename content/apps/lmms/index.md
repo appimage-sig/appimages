@@ -13,6 +13,7 @@ license = ["GPL-2.0"]
 
 [extra]
 homepage = "https://lmms.io"
+screenshots = "https://raw.githubusercontent.com/flathub/io.lmms.LMMS/4ddf34718b74f9bd10a351e0311b6d43c6d38dd3/screenshots/lmms-screenshot.png"
 repository = "https://github.com/LMMS/lmms"
 donations = "https://lmms.io/get-involved/#donate"
 translations = "https://explore.transifex.com/lmms/lmms"

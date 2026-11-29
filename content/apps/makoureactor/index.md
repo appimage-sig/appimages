@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://a.fsdn.com/con/app/proj/makoureactor/screenshots/snap_1.4_main.png"
 repository = "https://github.com/myst6re/makoureactor"
 bugtracker = "https://github.com/myst6re/makoureactor/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/makoureactor/index.md"

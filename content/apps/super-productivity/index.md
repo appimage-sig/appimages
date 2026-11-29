@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["MIT"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/flathub/com.super_productivity.SuperProductivity/f5483f345cac0cd6441993748452c80a25296f61/01-list-with-schedule.png"
 homepage = "https://super-productivity.com/"
 repository = "https://github.com/johannesjo/super-productivity"
 donations = "https://github.com/sponsors/johannesjo"

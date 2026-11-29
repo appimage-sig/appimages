@@ -11,6 +11,7 @@ architectures = ["x86_64"]
 license = ["MIT"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/flathub/sh.ppy.osu/master/screenshots/osu-osu.jpg"
 homepage = "https://osu.ppy.sh"
 repository = "https://github.com/ppy/osu"
 donations = "https://github.com/sponsors/ppy"

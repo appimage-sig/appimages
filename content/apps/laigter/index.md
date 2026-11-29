@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://user-images.githubusercontent.com/46932830/90258976-a877d700-de1f-11ea-9add-afdd1f461bd7.png"
 homepage = "https://azagaya.itch.io/laigter"
 repository = "https://github.com/azagaya/laigter"
 donations = "https://www.patreon.com/jazagaya"

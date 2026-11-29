@@ -11,6 +11,7 @@ architectures = ["x86_64", "arm64"]
 license = ["BSD-3-Clause"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/ungoogled-software/ungoogled-chromium-flatpak/master/screenshots/welcome_light.png"
 homepage = "https://ungoogled-software.github.io"
 repository = "https://github.com/ungoogled-software/ungoogled-chromium"
 bugtracker = "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/issues"

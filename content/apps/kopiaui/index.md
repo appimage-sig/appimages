@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64", "armv7l"]
 license = ["Apache-2.0"]
 
 [extra]
+screenshots = "https://raw.githubusercontent.com/flathub/io.kopia.KopiaUI/refs/heads/master/screenshots/kopia1.png"
 homepage = "https://kopia.io"
 repository = "https://github.com/kopia/kopia"
 bugtracker = "https://github.com/kopia/kopia/issues"

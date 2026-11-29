@@ -12,6 +12,7 @@ architectures = ["x86_64"]
 license = ["GPL-3.0"]
 
 [extra]
+screenshots = "https://github.com/user-attachments/assets/95bd0348-4b32-453d-8a8d-4a6ebede81fa"
 homepage = "https://folo.is/"
 repository = "https://github.com/RSSNext/Folo"
 bugtracker = "https://github.com/RSSNext/Folo/issues"

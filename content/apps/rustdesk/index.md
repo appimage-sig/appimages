@@ -12,6 +12,7 @@ architectures = ["x86_64", "arm64"]
 license = ["AGPL-3.0"]
 
 [extra]
+screenshots = "https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png"
 homepage = "https://rustdesk.com"
 repository = "https://github.com/rustdesk/rustdesk"
 donations = "https://github.com/sponsors/rustdesk"
