@@ -10,23 +10,24 @@
           <div class="section__info">
             <div class="section__head">
               <h2 class="section__title">{{ data.title }}</h2>
-              <a class="section__link" href="{{ data.link_url }}">View all <i class="ion ion-md-arrow-forward"></i></a>
+              <a class="section__link" href="{{ get_url(path=data.link_url) }}">View all <ion-icon name="arrow-forward-outline"></ion-icon></a>
             </div>
-            <div class="section__description">{{ data.description_html | safe }}</div>
+            {% if data.description_html is defined %}
+              <div class="section__description">{{ data.description_html | safe }}</div>
+            {% endif %}
           </div>
 
           {% if data.show_posts %}
           <div class="row">
             {% set section = get_section(path="apps/_index.md") %}
-            {% for i in range(end=9) %}
-            {% if i < section.pages | length %}
-            {% set post = section.pages | nth(n=i) %}
+            {% set limit = data.limit | default(value=6) %}
+            {% for post in section.pages %}
+              {% if loop.index0 < limit %}
                 {{<blog_card data={post} />}}
-            {% endif %}
+              {% endif %}
             {% endfor %}
           </div>
           {% endif %}
-
         </div>
       </div>
     </div>

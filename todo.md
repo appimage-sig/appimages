@@ -16,7 +16,7 @@
   - [x] Show license
   - [x] Show category
   - [x] Show tag
-- [ ] Add search functionality
+- [x] Add search functionality
 - [ ] Change main page UI
   - [ ] Add recently added apps to main page
   - [ ] Add recently updated apps to main page

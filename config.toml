@@ -85,3 +85,7 @@ description_html = """
     <p>AppImage catalog for Linux users</p>"""
 link_url = "apps"
 show_posts = true
+
+[[extra.content_blocks]]
+block = "categories-section"
+limit = 6

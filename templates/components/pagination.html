@@ -10,7 +10,7 @@
           {% set prev_text = "Prev" %}
 
           {% if paginator.previous %}
-          <a data-pagebreak-control="prev" href="{{ paginator.previous }}" class="pagination__prev"><i class='ion ion-ios-arrow-back'></i> {{ prev_text }}</a>
+          <a data-pagebreak-control="prev" href="{{ paginator.previous }}" class="pagination__prev"><ion-icon name="chevron-back-outline"></ion-icon> {{ prev_text }}</a>
           {% else %}
           <span data-pagebreak-control="!prev" class="pagination__prev disabled">{{ prev_text }}</span>
           {% endif %}
@@ -23,7 +23,7 @@
           {% set next_text = "Next" %}
 
           {% if paginator.next %}
-          <a data-pagebreak-control="next" href="{{ paginator.next }}" class="pagination__next">{{ next_text }}<i class="ion ion-ios-arrow-forward"></i></a>
+          <a data-pagebreak-control="next" href="{{ paginator.next }}" class="pagination__next">{{ next_text }}<ion-icon name="chevron-forward-outline"></ion-icon></a>
           {% else %}
           <span data-pagebreak-control="!next" class="pagination__next disabled">{{ next_text }}</span>
           {% endif %}

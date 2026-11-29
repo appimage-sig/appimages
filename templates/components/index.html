@@ -4,6 +4,8 @@
     {{<blog_card data={block} />}}
     {% elif block.block == "blog-section" %}
     {{<blog_section data={block} />}}
+    {% elif block.block == "categories-section" %}
+    {{<categories_section data={block} />}}
     {% elif block.block == "content" %}
     {{<content content_html={block.content_html | default(value="")} content_md={block.content_md | default(value="")} />}}
     {% elif block.block == "hero" %}

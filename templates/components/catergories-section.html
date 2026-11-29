@@ -1,0 +1,35 @@
+{% component categories_section(data) %}
+{% set categories = get_taxonomy(kind="categories") %}
+{% set limit = data.limit | default(value=3) %}
+
+<section class="section blog section--compact">
+  <div class="container">
+    <div class="row">
+      <div class="col col-12">
+        <div class="contaniner__inner animate">
+
+          {% for term in categories.items %}
+          <div class="category-group">
+            <div class="section__info">
+              <div class="section__head">
+                <h2 class="section__title">{{ term.name | title }}</h2>
+                <a class="section__link" href="{{ term.permalink }}">View all ({{ term.pages | length }}) <ion-icon name="arrow-forward-outline"></ion-icon></a>
+              </div>
+            </div>
+
+            <div class="row">
+              {% for post in term.pages %}
+                {% if loop.index0 < limit %}
+                  {{<blog_card data={post} />}}
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+          {% endfor %}
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endcomponent categories_section %}

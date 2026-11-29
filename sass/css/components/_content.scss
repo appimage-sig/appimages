@@ -1,12 +1,13 @@
 /* Content */
 .page {
-  max-width: 780px;
-  margin: 0 auto 60px;
+    max-width: 780px;
+    margin: 0 auto 60px;
 
-  a {
-    font-weight: 500;
-    &:hover {
-      color: $white;
+    a {
+        font-weight: 500;
+
+        &:hover {
+            color: $white;
+        }
     }
-  }
 }

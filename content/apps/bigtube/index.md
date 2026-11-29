@@ -3,7 +3,7 @@ title = "BigTube"
 description = "Universal Multimedia Downloader"
 date = "2026-11-02T14:30:34Z"
 [taxonomies]
-categories = ["Internet"]
+categories = ["Network"]
 authors = ["eltonff"]
 tags = ["yt-dlp", "Video Downloader"]
 frameworks = ["GTK4"]
