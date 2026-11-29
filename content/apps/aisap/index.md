@@ -1,7 +1,7 @@
 +++
 title = "aisap"
 description = "Tool to make sandboxing AppImages easy"
-date = "2024-12-03 02:26:00"
+date = "2024-12-02T23:26:42Z"
 authors = ["mgord9518"]
 
 [taxonomies]

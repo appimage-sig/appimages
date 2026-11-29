@@ -1,7 +1,7 @@
 +++
 title = "pyfa"
 description = "Python fitting assistant, cross-platform fitting tool for EVE Online"
-date = "2026-11-10T18:42:37Z"
+date = "2026-11-22T21:12:41Z"
 authors = ["Diego Duclos"]
 
 [taxonomies]
@@ -16,5 +16,5 @@ repository = "https://github.com/pyfa-org/Pyfa"
 translations = "https://crowdin.com/project/pyfa"
 bugtracker = "https://github.com/pyfa-org/Pyfa/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps//index.md"
-install_x86_64 ="https://github.com/pyfa-org/Pyfa/releases/download/v2.70.0/pyfa-v2.70.0-linux.AppImage"
+install_x86_64 ="https://github.com/pyfa-org/Pyfa/releases/download/v2.70.1/pyfa-v2.70.1-linux.AppImage"
 +++

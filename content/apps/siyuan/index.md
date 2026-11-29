@@ -1,7 +1,7 @@
 +++
 title = "Siyuan"
 description = "A privacy-first, self-hosted, fully open source personal knowledge management software."
-date = "2026-11-13T10:50:28Z"
+date = "2026-11-21T20:30:04Z"
 authors = ["Yunnan Liandi Technology"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ translations = "https://github.com/siyuan-note/siyuan/tree/master/app/appearance
 bugtracker = "https://github.com/siyuan-note/siyuan/issues"
 screenshots = "https://b3log.org/siyuan/static/home-img.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/siyuan/index.md"
-install_x86_64 = "https://github.com/saber-notes/saber/releases/download/v1.37.2/Saber-1.37.2-x86_64.AppImage"
-install_arm64 = "https://github.com/saber-notes/saber/releases/download/v1.37.2/Saber-1.37.2-arm64.AppImage"
+install_x86_64 = "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber-1.38.0-x86_64.AppImage"
+install_arm64 = "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber-1.38.0-arm64.AppImage"
 +++

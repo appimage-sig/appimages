@@ -1,7 +1,7 @@
 +++
 title = "iptvnator"
 description = "Open-source IPTV player for M3U, Xtream Codes, and Stalker portals"
-date = "2026-11-08T14:39:26Z"
+date = "2026-11-08T11:39:49Z"
 authors = ["Sergej Tschigraj"]
 
 [taxonomies]

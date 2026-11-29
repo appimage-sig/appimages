@@ -19,7 +19,7 @@ donations = "https://opencollective.com/pulsar-edit"
 translations = "https://crowdin.com/project/pulsar-edit"
 bugtracker = "https://github.com/pulsar-edit/pulsar/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/pulsar/index.md"
-install_x86_64 = "https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/Linux.Pulsar-1.133.1.AppImage"
+install_x86_64 = "https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/ARM.Linux.Pulsar-1.133.1-arm64.AppImage"
 install_arm64 = "https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/ARM.Linux.Pulsar-1.133.1-arm64.AppImage"
 +++
 

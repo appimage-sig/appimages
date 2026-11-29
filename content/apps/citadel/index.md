@@ -1,7 +1,7 @@
 +++
 title = "Citadel"
 description = "Manage your ebook library without frustrations. Calibre compatible."
-date = "2026-03-07T11:08:10Z"
+date = "2026-11-07T08:24:16Z"
 authors = ["Phil Denhoff"]
 
 [taxonomies]

@@ -17,5 +17,5 @@ repository = "https://github.com/RSSNext/Folo"
 bugtracker = "https://github.com/RSSNext/Folo/issues"
 translations = "https://github.com/RSSNext/Folo/blob/dev/wiki/contribute-i18n.md"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/folo/index.md"
-install_x86_64 = "https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.18.0/Folo-1.18.0-linux-x64.AppImage"
+install_x86_64 = "https://github.com/RSSNext/Folo/releases/download/desktop/v1.18.0/Folo-1.18.0-linux-x64.AppImage"
 +++

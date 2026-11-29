@@ -1,7 +1,7 @@
 +++
 title = "Zettlr"
 description = "Your One-Stop Publication Workbench"
-date = "2026-11-13T16:30:11Z"
+date = "2026-11-26T17:47:47Z"
 authors = ["Hendrik Erz"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/nathanlesage"
 translations = "https://github.com/Zettlr/Zettlr?tab=readme-ov-file#translating"
 bugtracker = "https://github.com/Zettlr/Zettlr/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/zettlr/index.md"
-install_x86_64 = "https://github.com/Zettlr/Zettlr/releases/download/v4.10.0/Zettlr-4.10.0-x86_64.AppImage"
-install_arm64 = "https://github.com/Zettlr/Zettlr/releases/download/v4.10.0/Zettlr-4.10.0-arm64.AppImage"
+install_x86_64 = "https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-x86_64.AppImage"
+install_arm64 = "https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-arm64.AppImage"
 +++

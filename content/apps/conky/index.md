@@ -1,7 +1,7 @@
 +++
 title = "Conky"
 description = "Light-weight system monitor for X, Wayland, and other things, too"
-date = "2026-10-30T23:41:48Z"
+date = "2026-11-25T16:21:12Z"
 authors = ["Brenden Matthews"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ bugtracker = "https://github.com/brndnmtthws/conky/issues"
 donations = "https://github.com/sponsors/brndnmtthws"
 screenshots = "https://raw.githubusercontent.com/Eboreg/klaatu-conky-conf/refs/heads/main/screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/conky/index.md"
-install_x86_64 = "https://github.com/brndnmtthws/conky/releases/download/v1.26.0/conky-ubuntu-26.04-x86_64-v1.26.0-release.AppImage"
-install_arm64 = "https://github.com/brndnmtthws/conky/releases/download/v1.26.0/conky-ubuntu-26.04-aarch64-v1.26.0-release.AppImage"
+install_x86_64 = "https://github.com/brndnmtthws/conky/releases/download/v1.26.3/conky-ubuntu-22.04-x86_64-v1.26.3-debug.AppImage"
+install_arm64 = "https://github.com/brndnmtthws/conky/releases/download/v1.26.3/conky-aarch64-v1.26.3.AppImage"
 +++

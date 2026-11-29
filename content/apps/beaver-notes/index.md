@@ -1,7 +1,7 @@
 +++
 title = "Beaver Notes"
 description = "Privacy-focused note-taking application"
-date = "2026-03-29T17:06:18Z"
+date = "2026-11-28T06:47:35Z"
 [taxonomies]
 categories = ["Productivity"]
 authors = ["Daniele Rolli"]
@@ -18,6 +18,6 @@ donations = "https://github.com/sponsors/Beaver-Notes"
 translations = "https://docs.beavernotes.com/Dev/translate/"
 screenshots = "https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/refs/heads/development/flatpak/Home.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/beaver-notes/index.md"
-install_x86_64 = "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/4.4.0/Beaver-Notes-4.4.0.AppImage"
-install_arm64 = "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/4.4.0/Beaver-Notes-4.4.0-arm64.AppImage"
+install_x86_64 = "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.0/Beaver-Notes-5.0.0-aarch64.AppImage"
+install_arm64 = "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.0/Beaver-Notes-5.0.0-aarch64.AppImage"
 +++

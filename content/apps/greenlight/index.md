@@ -1,7 +1,7 @@
 +++
 title = "Greenlight"
 description = "Greenlight is an open-source client for xCloud and Xbox home streaming"
-date = "2026-11-15T18:12:26Z"
+date = "2026-06-05T17:23:31Z"
 authors = ["Jim Kroon"]
 
 [taxonomies]

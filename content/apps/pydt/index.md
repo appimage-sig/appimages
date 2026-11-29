@@ -1,7 +1,7 @@
 +++
 title = "PYDT"
 description = "Civilization 5 / 6 / Beyond Earth / Old World Hotseat Multiplayer Management."
-date = "2026-07-21T01:55:59Z"
+date = "2026-11-28T21:02:23Z"
 authors = ["Michael Rosack"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ repository = "https://github.com/pydt/client"
 donations = "https://www.patreon.com/pydt"
 bugtracker = "https://github.com/pydt/client/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/pydt/index.md"
-install_x86_64 = "https://github.com/pydt/client/releases/download/v2.2.3/playyourdamnturn-linux-2.2.3-x86_64.AppImage"
+install_x86_64 = "https://github.com/pydt/client/releases/download/v2.2.5/playyourdamnturn-linux-2.2.5-x86_64.AppImage"
 +++

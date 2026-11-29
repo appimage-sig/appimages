@@ -1,7 +1,7 @@
 +++
 title = "Helix"
 description = "A post-modern modal text editor."
-date = "2025-07-18 18:13:00"
+date = "2025-07-18T15:13:23Z"
 authors = ["Blaž Hrastnik"]
 
 [taxonomies]

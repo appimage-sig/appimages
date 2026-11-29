@@ -1,7 +1,7 @@
 +++
 title = "appimagecraft"
 description = "appimagecraft completely automates the AppImage build process"
-date = "2026-01-19 04:55:00"
+date = "2026-09-01T18:25:12Z"
 authors = ["TheAssassin"]
 
 [taxonomies]

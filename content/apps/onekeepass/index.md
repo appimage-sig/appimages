@@ -1,7 +1,7 @@
 +++
 title = "OneKeePass"
 description = "OneKeePass is a cross-platform, open source and secure password manager"
-date = "2026-10-06T15:19:37Z"
+date = "2026-10-06T15:19:29Z"
 authors = ["jeyasankar"]
 
 [taxonomies]

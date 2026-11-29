@@ -1,7 +1,7 @@
 +++
 title = "Localsend"
 description = "Open source cross-platform alternative to AirDrop"
-date = "2026-08-21T13:33:58Z"
+date = "2026-11-23T17:51:35Z"
 authors = ["Tien Do Nam"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ translations = "https://github.com/localsend/localsend?tab=readme-ov-file#transl
 screenshots = "https://raw.githubusercontent.com/flathub/org.localsend.localsend_app/refs/heads/master/Media/Receive.png"
 bugtracker = "https://github.com/localsend/localsend/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/localsend/index.md"
-install_x86_64 = "https://github.com/localsend/localsend/releases/download/v1.18.2/LocalSend-1.18.2-linux-x86-64.AppImage"
+install_x86_64 = "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-x86-64.AppImage"
 +++

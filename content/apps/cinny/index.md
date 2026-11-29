@@ -1,7 +1,7 @@
 +++
 title = "Cinny"
 description = "Matrix client focusing primarly on simple, elegant and secure interface"
-date = "2026-03-11 17:11:00"
+date = "2026-10-25T13:51:22Z"
 authors = ["Ajay Bura"]
 
 [taxonomies]

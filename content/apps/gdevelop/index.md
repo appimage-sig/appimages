@@ -18,6 +18,6 @@ bugtracker = "https://github.com/4ian/GDevelop/issues"
 translations = "https://crowdin.com/project/gdevelop"
 screenshots = "https://raw.githubusercontent.com/4ian/GDevelop/refs/heads/master/newIDE/GDevelop%20screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/gdevelop/index.md"
-install_x86_64 = "https://github.com/4ian/GDevelop/releases/download/v5.6.287/GDevelop-5-5.6.287.AppImage"
+install_x86_64 = "https://github.com/4ian/GDevelop/releases/download/v5.6.287/GDevelop-5-5.6.287-arm64.AppImage"
 install_arm64 = "https://github.com/4ian/GDevelop/releases/download/v5.6.287/GDevelop-5-5.6.287-arm64.AppImage"
 +++

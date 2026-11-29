@@ -1,7 +1,7 @@
 +++
 title = "Handy"
 description = "A free, open source, and extensible speech-to-text application that works completely offline"
-date = "2026-11-14T11:36:26Z"
+date = "2026-11-24T03:20:51Z"
 authors = ["CJ Pais"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/cjpais"
 translations = "https://github.com/cjpais/Handy/blob/main/CONTRIBUTING_TRANSLATIONS.md"
 screenshots = ""
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/handy/index.md"
-install_x86_64 = "https://github.com/cjpais/Handy/releases/download/v0.10.1/Handy_0.10.1_amd64.AppImage"
-install_arm64 = "https://github.com/cjpais/Handy/releases/download/v0.10.1/Handy_0.10.1_aarch64.AppImage"
+install_x86_64 = "https://github.com/cjpais/Handy/releases/download/v0.10.2/Handy_0.10.2_amd64.AppImage"
+install_arm64 = "https://github.com/cjpais/Handy/releases/download/v0.10.2/Handy_0.10.2_aarch64.AppImage"
 +++

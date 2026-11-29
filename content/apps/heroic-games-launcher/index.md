@@ -1,7 +1,7 @@
 +++
 title = "Heroic Games Launcher"
 description = "A Native GOG, Amazon and Epic Games Launcher"
-date = "2026-10-15T01:48:12Z"
+date = "2026-10-15T01:48:26Z"
 authors = ["Heroic Games Launcher Authors"]
 
 [taxonomies]

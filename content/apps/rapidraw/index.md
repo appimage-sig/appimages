@@ -1,7 +1,7 @@
 +++
 title = "RapidRAW"
 description = "A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind."
-date = "2026-07-26 16:49:32"
+date = "2026-11-22T15:55:24Z"
 authors = ["Timon Käch"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ repository = "https://github.com/CyberTimon/RapidRAW"
 donations = "https://ko-fi.com/cybertimon"
 bugtracker = "https://github.com/CyberTimon/RapidRAW/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/rapidrAW/index.md"
-install_x86_64 = "https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.9/03_RapidRAW_v1.6.9_ubuntu-22.04_amd64.AppImage"
-install_arm64 = "https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.9/03_RapidRAW_v1.6.9_ubuntu-22.04-arm_aarch64.AppImage"
+install_x86_64 = "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.1/03_RapidRAW_v1.7.1_ubuntu-22.04_amd64.AppImage"
+install_arm64 = "https://github.com/CyberTimon/RapidRAW/releases/download/v1.7.1/03_RapidRAW_v1.7.1_ubuntu-22.04-arm_aarch64.AppImage"
 +++

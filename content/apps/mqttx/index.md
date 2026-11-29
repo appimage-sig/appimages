@@ -1,7 +1,7 @@
 +++
 title = "MQTTX"
 description = "MQTTX makes developing and testing MQTT applications faster and easier.."
-date = "2026-01-23 07:12:55"
+date = "2026-11-04T11:35:50Z"
 authors = ["EMQX Team"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ repository = "https://github.com/emqx/MQTTX"
 bugtracker = "https://github.com/emqx/MQTTX/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/mqttx/index.md"
 screenshots = "https://raw.githubusercontent.com/emqx/MQTTX/master/assets/mqttx-preview.png"
-install_x86_64 = "https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.AppImage"
+install_x86_64 = "https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.AppImage"
 install_arm64 = "https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Cryptomator"
 description = "Multi-platform transparent client-side encryption of your files in the cloud"
-date = "2026-10-30T10:17:40Z"
+date = "2026-11-18T16:19:58Z"
 authors = ["Skymatic"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://cryptomator.org/donate/"
 translations = "https://translate.cryptomator.org"
 screenshots = "https://static.cryptomator.org/desktop/flathubScreenshots/MainWindowUnlocked_light.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/cryptomator/index.md"
-install_x86_64 = "https://github.com/cryptomator/cryptomator/releases/download/1.19.6/cryptomator-1.19.6-x86_64.AppImage"
-install_arm64 = "https://github.com/cryptomator/cryptomator/releases/download/1.19.6/cryptomator-1.19.6-aarch64.AppImage"
+install_x86_64 = "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/cryptomator-1.19.7-x86_64.AppImage"
+install_arm64 = "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/cryptomator-1.19.7-aarch64.AppImage"
 +++

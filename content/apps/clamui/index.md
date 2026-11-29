@@ -1,7 +1,7 @@
 +++
 title = "ClamUI"
 description = "A modern Linux desktop application for ClamAV antivirus"
-date = "2026-11-11T17:22:55Z"
+date = "2026-11-28T20:21:48Z"
 authors = ["ClamUI contributors"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/linx-systems"
 translations = "https://clamui.com/docs/contributing/translating/"
 screenshots = "https://clamui.com/screenshots/audit_view.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/clamui/index.md"
-install_x86_64 = "https://github.com/linx-systems/clamui/releases/download/v0.6.0/ClamUI-0.6.0-x86_64.AppImage"
+install_x86_64 = "https://github.com/linx-systems/clamui/releases/download/v0.6.1/ClamUI-0.6.1-x86_64.AppImage"
 +++

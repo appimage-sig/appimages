@@ -1,7 +1,7 @@
 +++
 title = "Dopamine"
 description = "Elegant audio player for your local music collection"
-date = "2026-11-08T01:35:00Z"
+date = "2026-11-07T22:23:40Z"
 authors = ["Digimezzo"]
 
 [taxonomies]

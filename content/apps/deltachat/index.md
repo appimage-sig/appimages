@@ -1,7 +1,7 @@
 +++
 title = "Delta Chat Desktop"
 description = "Email-based instant messaging for Desktop."
-date = "2026-10-27T15:28:46Z"
+date = "2026-11-19T12:49:57Z"
 authors = ["Delta Chat contributors"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://delta.chat/en/donate"
 translations = "https://explore.transifex.com/delta-chat/delta-chat-app"
 screenshots = "https://raw.githubusercontent.com/deltachat/deltachat-desktop/refs/heads/main/README_ASSETS/desktop.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/deltachat/index.md"
-install_x86_64 = "https://github.com/deltachat/deltachat-desktop/releases/download/v2.65.0/DeltaChat-2.65.0-x86_64.AppImage"
-install_arm64 = "https://github.com/deltachat/deltachat-desktop/releases/download/v2.65.0/DeltaChat-2.65.0-arm64.AppImage"
+install_x86_64 = "https://github.com/deltachat/deltachat-desktop/releases/download/v2.69.1/DeltaChat-2.69.1-x86_64.AppImage"
+install_arm64 = "https://github.com/deltachat/deltachat-desktop/releases/download/v2.69.1/DeltaChat-2.69.1-arm64.AppImage"
 +++

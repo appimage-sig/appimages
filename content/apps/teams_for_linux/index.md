@@ -1,7 +1,7 @@
 +++
 title = "Teams for Linux"
 description = "Unofficial Microsoft Teams for Linux client."
-date = "2026-11-15T09:32:26Z"
+date = "2026-11-15T10:02:50Z"
 authors = ["Ismael Martinez"]
 
 [taxonomies]
@@ -15,6 +15,6 @@ license = ["GPL-3.0"]
 repository = "https://github.com/IsmaelMartinez/teams-for-linux/"
 bugtracker = "https://github.com/IsmaelMartinez/teams-for-linux/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps//index.md"
-install_x86_64 = "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.32.0/teams-for-linux-2.32.0-arm64.AppImage"
-install_arm64 = "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.32.0/teams-for-linux-2.32.0-arm64.AppImage"
+install_x86_64 = "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.32.1/teams-for-linux-2.32.1-arm64.AppImage"
+install_arm64 = "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.32.1/teams-for-linux-2.32.1-arm64.AppImage"
 +++

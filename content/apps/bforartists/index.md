@@ -1,7 +1,7 @@
 +++
 title = "Bforartists"
 description = "Bforartists is a fork of the popular 3D software Blender, with the goal to improve the UI"
-date = "2026-10-28T22:34:43Z"
+date = "2026-11-26T05:31:33Z"
 authors = ["Reiner Prokein"]
 
 [taxonomies]
@@ -17,5 +17,5 @@ repository = "https://github.com/Bforartists/Bforartists"
 bugtracker = "https://github.com/Bforartists/Bforartists/issues"
 screenshots = "https://cdn.prod.website-files.com/650c5901cff33429a5e537f5/6a21fd0d758de7fd33f50319_workspace_main.webp"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/Bforartists/index.md"
-install_x86_64 = "https://github.com/Bforartists/Bforartists/releases/download/v5.2.3/Bforartists-5.2.3-x86_64.AppImage"
+install_x86_64 = "https://github.com/Bforartists/Bforartists/releases/download/v5.3.0/Bforartists-5.3.0-x86_64.AppImage"
 +++

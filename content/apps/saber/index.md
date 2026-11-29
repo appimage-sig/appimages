@@ -1,7 +1,7 @@
 +++
 title = "Saber"
 description = "Cross-platform libre handwritten notes app"
-date = "2026-11-13T10:50:28Z"
+date = "2026-11-21T20:30:04Z"
 authors = ["Adil Hanney"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/adil192"
 translations = "https://github.com/saber-notes/saber?tab=readme-ov-file#translating"
 bugtracker = "https://github.com/saber-notes/saber/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/saber/index.md"
-install_x86_64 = "https://github.com/saber-notes/saber/releases/download/v1.37.2/Saber-1.37.2-x86_64.AppImage"
-install_arm64 = "https://github.com/saber-notes/saber/releases/download/v1.37.2/Saber-1.37.2-arm64.AppImage"
+install_x86_64 = "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber-1.38.0-x86_64.AppImage"
+install_arm64 = "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber-1.38.0-arm64.AppImage"
 +++

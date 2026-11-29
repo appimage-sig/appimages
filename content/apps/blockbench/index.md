@@ -1,7 +1,7 @@
 +++
 title = "Blockbench"
 description = "Blockbench is a free, modern model editor for low-poly and boxy models with pixel art textures"
-date = "2026-10-08T20:56:22Z"
+date = "2026-11-28T21:32:47Z"
 authors = ["Jannis Petersen"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ bugtracker = "https://github.com/JannisX11/blockbench/issues"
 translations = "https://poeditor.com/join/project/EFP1ygSsn7"
 screenshots = "https://web.blockbench.net/content/front_page_app.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/blockbench/index.md"
-install_x86_64 = "https://github.com/JannisX11/blockbench/releases/download/v5.2.2/Blockbench_5.2.2.AppImage"
+install_x86_64 = "https://github.com/JannisX11/blockbench/releases/download/v5.2.3/Blockbench_5.2.3.AppImage"
 +++

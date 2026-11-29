@@ -1,7 +1,7 @@
 +++
 title = "TeXstudio"
 description = "Craft beautiful LaTeX documents"
-date = "2026-10-23T15:38:10Z"
+date = "2026-11-20T09:37:11Z"
 authors = ["Jan Sundermeyer"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ screenshots = "https://raw.githubusercontent.com/texstudio-org/texstudio/master/
 translations = "https://explore.transifex.com/texstudio/texstudio/"
 bugtracker = "https://github.com/texstudio-org/texstudio/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/texstudio/index.md"
-install_x86_64 = "https://github.com/texstudio-org/texstudio/releases/download/4.9.9/texstudio-4.9.9-x86_64.AppImage"
+install_x86_64 = "https://github.com/texstudio-org/texstudio/releases/download/4.9.10/texstudio-4.9.10-x86_64.AppImage"
 
 +++

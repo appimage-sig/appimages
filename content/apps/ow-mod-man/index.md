@@ -1,7 +1,7 @@
 +++
 title = "Outer Wilds Mod Manager"
 description = "The mod manager for the Outer Wilds Mod Loader"
-date = "2026-10-20T19:10:28Z"
+date = "2026-10-20T19:10:06Z"
 authors = ["Outer Wilds Mods"]
 
 [taxonomies]

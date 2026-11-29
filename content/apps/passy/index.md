@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/GlitterWare"
 translations = "https://github.com/GlitterWare/Passy/blob/main/LOCALIZATION.md"
 bugtracker = "https://github.com/GlitterWare/Passy/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/passy/index.md"
-install_x86_64 = "https://github.com/GlitterWare/Passy/releases/download/v1.10.2/Passy-v1.10.2-x86-64.AppImage"
+install_x86_64 = "https://github.com/GlitterWare/Passy/releases/download/v1.10.2/Passy-v1.10.2-aarch64.AppImage"
 install_arm64 = "https://github.com/GlitterWare/Passy/releases/download/v1.10.2/Passy-v1.10.2-aarch64.AppImage"
 +++

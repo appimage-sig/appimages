@@ -1,7 +1,7 @@
 +++
 title = "Goverlay"
 description = "Goverlay is an easy graphical interface to configure linux gaming applications"
-date = "2026-10-10T17:04:08Z"
+date = "2026-11-24T03:32:38Z"
 authors = ["Benjamin Gois"]
 
 [taxonomies]
@@ -17,5 +17,5 @@ bugtracker = "https://github.com/benjamimgois/goverlay/issues"
 donations = "https://github.com/benjamimgois/goverlay#donations"
 screenshots = "https://raw.githubusercontent.com/benjamimgois/goverlay/refs/heads/main/data/screenshots/1.webp"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/goverlay/index.md"
-install_x86_64 = "https://github.com/benjamimgois/goverlay/releases/download/1.9.4/goverlay-1.9.4-x86_64.AppImage"
+install_x86_64 = "https://github.com/benjamimgois/goverlay/releases/download/2.0/goverlay-2.0-x86_64.AppImage"
 +++

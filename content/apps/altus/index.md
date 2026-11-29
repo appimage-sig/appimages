@@ -1,7 +1,7 @@
 +++
 title = "Altus"
 description = "Desktop client for WhatsApp Web with themes, notifications and multiple account support"
-date = "2026-11-08T21:20:43Z"
+date = "2026-11-25T10:09:09Z"
 authors = ["Aman Harwara"]
 
 [taxonomies]
@@ -16,5 +16,5 @@ repository = "https://github.com/amanharwara/altus"
 bugtracker = "https://github.com/amanharwara/altus/issues"
 donations = "https://github.com/sponsors/amanharwara"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/altus/index.md"
-install_x86_64 = "https://github.com/amanharwara/altus/releases/download/5.8.2/Altus-5.8.2.AppImage"
+install_x86_64 = "https://github.com/amanharwara/altus/releases/download/5.8.4/Altus-5.8.4.AppImage"
 +++

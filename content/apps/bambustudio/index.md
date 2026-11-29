@@ -1,7 +1,7 @@
 +++
 title = "Bambu Studio"
 description = "Bambu Studio is an open-source, cutting-edge, feature-rich slicing software"
-date = "2026-11-03T12:20:15Z"
+date = "2026-11-24T13:40:38Z"
 authors = ["Bambu Lab"]
 
 [taxonomies]
@@ -17,5 +17,5 @@ repository = "https://github.com/bambulab/BambuStudio"
 bugtracker = "https://github.com/bambulab/BambuStudio/issues"
 screenshots = "https://github.com/flathub/flathub/assets/769861/66ce77d0-a376-4f57-8840-c5c210e95411"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/bambustudio/index.md"
-install_x86_64 = "https://github.com/bambulab/BambuStudio/releases/download/v02.09.01.70/BambuStudio_ubu24-v02.09.01.70-20261103183404.AppImage"
+install_x86_64 = "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/BambuStudio_ubu22-v02.09.02.62-20261124164959.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Extreme InfiniTV"
 description = "Cross-platform IPTV player for Xtream Codes and M3U/M3U8 playlists"
-date = "2026-07-15 22:28:07"
+date = "2026-08-31T17:10:14Z"
 authors = ["Ludovico Ferrara"]
 
 [taxonomies]

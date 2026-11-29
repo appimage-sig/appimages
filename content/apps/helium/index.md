@@ -1,7 +1,7 @@
 +++
 title = "Helium"
 description = "Private, fast, and honest web browser"
-date = "2026-04-24T19:11:03Z"
+date = "2026-11-25T21:14:23Z"
 authors = ["imput"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ screenshots = "https://helium.computer/brand/png/helium-interface-dynamic-tabs.p
 translations = "https://github.com/imputnet/helium/tree/main/i18n"
 donations = "https://liberapay.com/imput"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/helium/index.md"
-install_x86_64 = "https://github.com/imputnet/helium-linux/releases/download/0.22.1.1/helium-0.22.1.1-x86_64.AppImage"
-install_arm64 = "https://github.com/imputnet/helium-linux/releases/download/0.22.1.1/helium-0.22.1.1-arm64.AppImage"
+install_x86_64 = "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.AppImage"
+install_arm64 = "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-arm64.AppImage"
 +++

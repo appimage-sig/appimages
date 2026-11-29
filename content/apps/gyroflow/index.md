@@ -1,7 +1,7 @@
 +++
 title = "Gyroflow"
 description = "Video stabilization using gyroscope data"
-date = "2026-11-07T03:26:34Z"
+date = "2026-11-20T04:59:14Z"
 authors = ["Gyroflow Team"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://gyroflow.xyz/donate"
 translations = "https://crowdin.com/project/gyroflow"
 screenshots = "https://raw.githubusercontent.com/gyroflow/gyroflow/refs/heads/master/resources/screenshot.jpg"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/gyroflow/index.md"
-install_x86_64 = "https://github.com/gyroflow/gyroflow/releases/download/v1.7.0/Gyroflow-linux64.AppImage"
+install_x86_64 = "https://github.com/gyroflow/gyroflow/releases/download/v1.7.1/Gyroflow-linux64.AppImage"
 +++

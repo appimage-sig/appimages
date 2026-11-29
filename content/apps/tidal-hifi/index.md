@@ -17,6 +17,6 @@ repository = "https://github.com/Mastermindzh/tidal-hifi"
 donations = "https://github.com/sponsors/Mastermindzh"
 bugtracker = "https://github.com/Mastermindzh/tidal-hifi/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/tidal-hifi/index.md"
-install_x86_64 = "https://github.com/Mastermindzh/tidal-hifi/releases/download/9.0.1/tidal-hifi-9.0.1.AppImage"
+install_x86_64 = "https://github.com/Mastermindzh/tidal-hifi/releases/download/9.0.1/tidal-hifi-9.0.1-arm64.AppImage"
 install_arm64 = "https://github.com/Mastermindzh/tidal-hifi/releases/download/9.0.1/tidal-hifi-9.0.1-arm64.AppImage"
 +++

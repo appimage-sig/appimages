@@ -1,7 +1,7 @@
 +++
 title = "RPCS3"
 description = "Free and Open-source PlayStation 3 emulator/debugger"
-date = "2026-11-15T18:58:14Z"
+date = "2026-11-29T10:13:37Z"
 authors = ["RPCS3 Authors"]
 
 [taxonomies]
@@ -16,5 +16,5 @@ repository = "https://github.com/RPCS3/rpcs3"
 donations = "https://www.patreon.com/Nekotekina"
 bugtracker = "https://github.com/RPCS3/rpcs3/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/rpcs3/index.md"
-install_x86_64 = "https://github.com/RPCS3/rpcs3-binaries-linux/releases/download/build-8d6b42e78adae5cc4685b45ecf2f370273e91810/rpcs3-v0.0.43-20606-8d6b42e7_linux64.AppImage"
+install_x86_64 = "https://github.com/RPCS3/rpcs3-binaries-linux/releases/download/build-3707d20f22124ab1b43098b1561754fb84436561/rpcs3-v0.0.43-20669-3707d20f_linux64.AppImage"
 +++
