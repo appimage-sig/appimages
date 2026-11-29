@@ -1,7 +1,7 @@
 +++
 title = "tenacity"
 description = "Tenacity is an easy-to-use, privacy-friendly, FLOSS, cross-platform multi-track audio editor."
-date = "2025-10-12 18:38:00"
+date = "2026-07-06 01:42:00"
 authors = ["Tenacity community"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ translations = "https://hosted.weblate.org/projects/tenacity"
 bugtracker = "https://codeberg.org/tenacityteam/tenacity/issues"
 screenshots = "https://tenacityaudio.org/images/screenshots/tenacity-screenshot-light-3840x2160.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/tenacity/index.md"
-install_x86_64 = "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.4-alpha1/tenacity-linux-1.4.0-x86_64.AppImage"
+install_x86_64 = "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-linux-1.3.5-x86_64.AppImage"
 +++

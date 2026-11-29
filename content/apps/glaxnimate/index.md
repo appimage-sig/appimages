@@ -1,7 +1,7 @@
 +++
 title = "Glaxnimate"
 description = "Simple vector animation program."
-date = "2025-02-05 17:25:00"
+date = "2026-03-02 03:54:22"
 authors = ["Mattia Basaglia"]
 
 [taxonomies]

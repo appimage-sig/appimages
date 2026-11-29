@@ -1,7 +1,7 @@
 +++
 title = "osu!"
 description = "Free-to-win rhythm game"
-date = "2026-04-06 09:37:00"
+date = "2026-11-17 11:51:00"
 authors = ["Dean Herbert"]
 
 [taxonomies]
@@ -17,5 +17,5 @@ repository = "https://github.com/ppy/osu"
 donations = "https://github.com/sponsors/ppy"
 bugtracker = "https://github.com/ppy/osu/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/osu/index.md"
-install_x86_64 = "https://github.com/ppy/osu/releases/latest/download/osu.AppImage"
+install_x86_64 = "https://github.com/ppy/osu/releases/download/2026.1117.0-lazer/osu.AppImage"
 +++

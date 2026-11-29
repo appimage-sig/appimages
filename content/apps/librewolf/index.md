@@ -1,7 +1,7 @@
 +++
 title = "LibreWolf"
 description = "A custom version of Firefox, focused on privacy, security and freedom."
-date = "2026-04-09 13:53:00"
+date = "2026-11-25 08:12:00"
 authors = ["LibreWolf"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ repository = "https://codeberg.org/librewolf/source"
 translations = "https://translate.codeberg.org/engage/librewolf"
 bugtracker = "https://codeberg.org/librewolf/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/librewolf/index.md"
-install_x86_64 = "https://gitlab.com/api/v4/projects/24386000/packages/generic/librewolf/149.0.2-2/LibreWolf.x86_64.AppImage"
-install_arm64 = "https://gitlab.com/api/v4/projects/24386000/packages/generic/librewolf/149.0.2-2/LibreWolf.aarch64.AppImage"
+install_x86_64 = "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-linux-x86_64-appimage.AppImage"
+install_arm64 = "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-linux-arm64-appimage.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Lychee Slicer"
 description = "Lychee simplifies the printing process and makes 3D printing accessible to everyone by offering the most innovative and user-friendly solutions."
-date = "2026-04-14  00:00:00"
+date = "2026-11-16  00:00:00"
 authors = ["Mango 3D"]
 
 [taxonomies]

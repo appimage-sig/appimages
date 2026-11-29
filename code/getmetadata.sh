@@ -99,7 +99,7 @@ curl -sL https://raw.githubusercontent.com/azagaya/laigter/refs/heads/master/dis
 curl -sL https://raw.githubusercontent.com/Legcord/Legcord/refs/heads/dev/meta/app.legcord.Legcord.metainfo.xml -o ./content/apps/legcord/app.legcord.Legcord.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/leozide/leocad/refs/heads/master/tools/setup/leocad.appdata.xml -o ./content/apps/leocad/org.leocad.LeoCAD.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/LibreCAD/LibreCAD/refs/heads/master/desktop/org.librecad.librecad.appdata.xml -o ./content/apps/librecad/org.librecad.librecad.metainfo.xml &
-curl -sL https://gitlab.com/librewolf-community/browser/appimage/-/raw/master/io.gitlab.librewolf-community.appdata.xml.in?ref_type=heads -o ./content/apps/librewolf/io.gitlab.librewolf-community.metainfo.xml &
+curl -sL https://librewolf.dev/librewolf/bsys6/raw/branch/master/assets/appimage/net.librewolf.LibreWolf.metainfo.xml -o ./content/apps/librewolf/net.librewolf.LibreWolf.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/lite-xl/lite-xl/refs/heads/master/resources/linux/com.lite_xl.LiteXL.metainfo.xml.in -o ./content/apps/lite-xl/com.lite_xl.LiteXL.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.lmms.LMMS/refs/heads/master/io.lmms.LMMS.metainfo.xml -o ./content/apps/lmms/io.lmms.LMMS.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/ai.lmstudio.lm-studio/refs/heads/master/ai.lmstudio.lm-studio.metainfo.xml -o ./content/apps/lm-studio/ai.lmstudio.lm-studio.metainfo.xml &

@@ -17,11 +17,11 @@
   - [x] Show category
   - [x] Show tag
 - [x] Add search functionality
-- [ ] Change main page UI
-  - [ ] Add recently added apps to main page
-  - [ ] Add recently updated apps to main page
-  - [ ] Change categories visability in main page
-  - [ ] Add See more button
+- [x] Change main page UI
+  - [x] Add recently added apps to main page
+  - [x] Add recently updated apps to main page
+  - [x] Change categories visability in main page
+  - [x] Add See more button
 - [ ] Add MuslC supported tag
 - [ ] Add more applications
   - [ ] [Aiming pro](https://aiming.pro)

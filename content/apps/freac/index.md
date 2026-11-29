@@ -1,7 +1,7 @@
 +++
 title = "Freac"
 description = "Free and open source audio converter"
-date = "2023-03-05T22:10:20Z"
+date = "2026-11-29T20:03:20Z"
 authors = ["Robert Kausch"]
 
 [taxonomies]

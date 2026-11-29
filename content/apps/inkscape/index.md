@@ -1,7 +1,7 @@
 +++
 title = "Inkscape"
 description = "A Free and open source vector graphics editor"
-date = "2025-12-25 15:35:00"
+date = "2026-05-04 19:06:31"
 authors = ["Inkscape Authors"]
 
 [taxonomies]

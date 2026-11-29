@@ -1,7 +1,7 @@
 +++
 title = "GitButler"
 description = "The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte."
-date = "2025-04-17 18:33:00"
+date = "2026-11-20 16:44:00"
 authors = ["GitButler"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ repository = "https://github.com/gitbutlerapp/gitbutler"
 bugtracker = "https://github.com/gitbutlerapp/gitbutler/issues"
 screenshots = "https://gitbutler-docs-images-public.s3.us-east-1.amazonaws.com/app-preview-light.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/gitbutler/index.md"
-install_x86_64 = "https://releases.gitbutler.com/releases/release/0.23.4-3353/linux/x86_64/GitButler_0.23.4_amd64.AppImage.tar.gz"
-install_arm64 = "https://releases.gitbutler.com/releases/release/0.23.4-3353/linux/aarch64/GitButler_0.23.4_aarch64.AppImage.tar.gz"
+install_x86_64 = "https://releases.gitbutler.com/releases/release/0.23.5-3373/linux/x86_64/GitButler_0.23.5_amd64.AppImage.tar.gz"
+install_arm64 = "https://releases.gitbutler.com/releases/release/0.23.5-3373/linux/aarch64/GitButler_0.23.5_aarch64.AppImage.tar.gz"
 +++
