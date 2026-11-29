@@ -1,7 +1,7 @@
 +++
 title = "QOwnNotes"
 description = "Open source notepad with Markdown support and todo list manager for GNU/Linux"
-date = "2026-11-26T19:47:51Z"
+date = "2026-11-29T19:08:35Z"
 authors = ["Patrizio Bekerle"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/pbek"
 translations = "https://crowdin.com/project/qownnotes"
 screenshots = "https://raw.githubusercontent.com/pbek/QOwnNotes/refs/heads/main/screenshots/screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/qownnotes/index.md"
-install_x86_64 = "https://github.com/pbek/QOwnNotes/releases/download/v26.11.16/QOwnNotes-x86_64.AppImage"
+install_x86_64 = "https://github.com/pbek/QOwnNotes/releases/download/continuous/QOwnNotes-x86_64.AppImage"
 +++

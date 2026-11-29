@@ -1,7 +1,7 @@
 +++
 title = "Feishin"
 description = "A modern self-hosted music player"
-date = "2026-09-15 11:25:00"
+date = "2026-09-15T08:25:39Z"
 authors = ["Jeff"]
 
 [taxonomies]

@@ -1,7 +1,7 @@
 +++
 title = "XPipe"
 description = "XPipe is a new type of shell connection hub and remote file manager that allows you to access your entire server infrastructure from your local machine"
-date = "2026-04-12 14:33:00"
+date = "2026-11-22T07:46:49Z"
 authors = ["XPipe UG"]
 
 [taxonomies]

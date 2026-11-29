@@ -1,7 +1,7 @@
 +++
 title = "Avogadro"
 description = "Advanced molecular editor designed for cross-platform use in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas"
-date = "2026-10-23T13:11:24Z"
+date = "2026-11-29T19:58:39Z"
 authors = ["Open Chemistry"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://opencollective.com/open-chemistry"
 translations = "https://hosted.weblate.org/engage/avogadro"
 screenshots = "https://avogadro.cc/_images/home_screenshot_1.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/avogadro/index.md"
-install_x86_64 = "https://github.com/OpenChemistry/avogadrolibs/releases/download/2.1.0/Avogadro2-x86_64.AppImage"
-install_arm64 = "https://github.com/OpenChemistry/avogadrolibs/releases/download/2.1.0/Avogadro2-aarch64.AppImage"
+install_x86_64 = "https://github.com/OpenChemistry/avogadrolibs/releases/download/continuous/Avogadro2-x86_64.AppImage"
+install_arm64 = "https://github.com/OpenChemistry/avogadrolibs/releases/download/continuous/Avogadro2-aarch64.AppImage"
 +++

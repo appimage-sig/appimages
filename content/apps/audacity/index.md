@@ -20,20 +20,3 @@ screenshots = ""
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/audacity/index.md"
 install_x86_64 = "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-x86_64.AppImage"
 +++
-
-Easy-to-use, multi-track audio editor and recorder
-
-License: GPL-3.0
-
-Web page: <https://www.audacityteam.org>  
-Source code: <https://github.com/audacity/audacity>  
-
-Translate: <https://explore.transifex.com/audacity/audacity>  
-Report the bug: <https://github.com/audacity/audacity/issues>  
-
-<div class="d_buttons">
-<button class="c-button c-button--primary c-button--large" >
-    <a href="https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-x86_64.AppImage">Download x86_64</a>
-</button>
-</div>
->>>>>>> refs/remotes/origin/main

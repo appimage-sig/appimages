@@ -13,26 +13,17 @@ sed_in_place() {
     fi
 }
 
-get_all_github_assets() {
-    repo_owner="$1"
-    repo_name="$2"
-    base_url="https://api.github.com/repos/${repo_owner}/${repo_name}/releases"
-    api_url="${base_url}/latest"
-
-    auth_header=""
-    if [ -n "$GITHUB_TOKEN" ]; then
-        auth_header="-H \"Authorization: token ${GITHUB_TOKEN}\""
-    fi
-
+fetch_release_assets() {
+    url="$1"
     resp_file=$(mktemp)
-    status=$(eval "curl -s -H 'Accept: application/vnd.github.v3+json' ${auth_header} -o \"$resp_file\" -w '%{http_code}' \"$api_url\"")
-    body=$(cat "$resp_file")
 
-    if [ "$status" -eq 404 ]; then
-        fallback_url="${base_url}/tags/continuous"
-        status=$(eval "curl -s -H 'Accept: application/vnd.github.v3+json' ${auth_header} -o \"$resp_file\" -w '%{http_code}' \"$fallback_url\"")
-        body=$(cat "$resp_file")
+    if [ -n "$GITHUB_TOKEN" ]; then
+        status=$(curl -s -H "Accept: application/vnd.github.v3+json" -H "Authorization: token ${GITHUB_TOKEN}" -o "$resp_file" -w '%{http_code}' "$url")
+    else
+        status=$(curl -s -H "Accept: application/vnd.github.v3+json" -o "$resp_file" -w '%{http_code}' "$url")
     fi
+
+    body=$(cat "$resp_file")
     rm -f "$resp_file"
 
     if [ "$status" -eq 404 ]; then
@@ -40,7 +31,7 @@ get_all_github_assets() {
         return 1
     fi
     if [ "$status" -ge 400 ]; then
-        if echo "$body" | grep -qi "API rate limit exceeded"; then
+        if printf '%s' "$body" | grep -qi "API rate limit exceeded"; then
             echo "rate_limit"
             return 1
         fi
@@ -54,14 +45,59 @@ get_all_github_assets() {
         return 1
     fi
 
-    assets_data=$(printf '%s' "$body" | jq -r '.assets[] | select(.browser_download_url | endswith(".AppImage")) | "\(.browser_download_url)|\(.updated_at)"' 2>/dev/null | sed '/^$/d')
-    if [ -z "$assets_data" ]; then
+    assets=$(printf '%s' "$body" | jq -r '.assets[] | select(.browser_download_url | endswith(".AppImage")) | "\(.browser_download_url)|\(.updated_at)"' 2>/dev/null | sed '/^$/d')
+    if [ -z "$assets" ]; then
         echo "no_asset"
         return 1
     fi
 
-    printf '%s\n' "$assets_data"
+    printf '%s\n' "$assets"
     return 0
+}
+
+get_all_github_assets() {
+    repo_owner="$1"
+    repo_name="$2"
+    base_url="https://api.github.com/repos/${repo_owner}/${repo_name}/releases"
+    combined_assets=""
+
+    latest_res=$(fetch_release_assets "${base_url}/latest")
+    latest_status=$?
+    if [ $latest_status -eq 0 ]; then
+        combined_assets="$latest_res"
+    elif [ "$latest_res" = "rate_limit" ]; then
+        echo "rate_limit"
+        return 1
+    fi
+
+    cont_res=$(fetch_release_assets "${base_url}/tags/continuous")
+    cont_status=$?
+    if [ $cont_status -eq 0 ]; then
+        if [ -n "$combined_assets" ]; then
+            combined_assets=$(printf '%s\n%s' "$combined_assets" "$cont_res")
+        else
+            combined_assets="$cont_res"
+        fi
+    elif [ "$cont_res" = "rate_limit" ]; then
+        echo "rate_limit"
+        return 1
+    fi
+
+    if [ -n "$combined_assets" ]; then
+        printf '%s\n' "$combined_assets" | sort -t'|' -k2 -r | awk -F'|' '!seen[$1]++'
+        return 0
+    fi
+
+    if [ "$latest_res" = "404" ] && [ "$cont_res" = "404" ]; then
+        echo "404"
+    elif [ "$latest_res" = "no_asset" ] || [ "$cont_res" = "no_asset" ]; then
+        echo "no_asset"
+    elif [ "$latest_res" = "no_release" ] || [ "$cont_res" = "no_release" ]; then
+        echo "no_release"
+    else
+        echo "api_error"
+    fi
+    return 1
 }
 
 parse_github_url() {
@@ -92,21 +128,24 @@ escape_sed() {
 }
 
 match_architecture() {
-    old_url="$1"
-    all_new_assets="$2"
+    field_arch="$1"
+    old_url="$2"
+    all_new_assets="$3"
     arch="default"
 
-    if printf '%s' "$old_url" | grep -qiE "(arm64|aarch64)"; then
+    hint="${field_arch} ${old_url}"
+
+    if printf '%s' "$hint" | grep -qiE "(arm64|aarch64)"; then
         arch="arm64"
-    elif printf '%s' "$old_url" | grep -qiE "(armv7l|armhf)"; then
+    elif printf '%s' "$hint" | grep -qiE "(armv7l|armhf)"; then
         arch="armv7l"
-    elif printf '%s' "$old_url" | grep -qiE "(x86_64|x64|amd64)"; then
+    elif printf '%s' "$hint" | grep -qiE "(x86_64|x64|amd64)"; then
         arch="x86_64"
-    elif printf '%s' "$old_url" | grep -qiE "(i686|i386)"; then
+    elif printf '%s' "$hint" | grep -qiE "(i686|i386|x86)"; then
         arch="x86"
-    elif printf '%s' "$old_url" | grep -qiE "(riscv64)"; then
+    elif printf '%s' "$hint" | grep -qiE "(riscv64)"; then
         arch="riscv64"
-    elif printf '%s' "$old_url" | grep -qiE "(ppc64le)"; then
+    elif printf '%s' "$hint" | grep -qiE "(ppc64le)"; then
         arch="ppc64le"
     fi
 
@@ -166,7 +205,20 @@ main() {
             continue
         fi
 
-        github_repo=$(grep -oE 'https?://(www\.)?github\.com/[^/[:space:]>)]*/[^/[:space:]>)]*' "$index_file" | head -n 1)
+        # Находим все строки вида: install_<arch> = "..."
+        install_entries=$(sed -nE 's/^[[:space:]]*(install_[a-zA-Z0-9_]+)[[:space:]]*=[[:space:]]*"([^"]*)".*/\1|\2/p' "$index_file")
+
+        if [ -z "$install_entries" ]; then
+            skipped_count=$((skipped_count + 1))
+            continue
+        fi
+
+        # Ищем репозиторий GitHub сначала в значениях install_$arch, затем в остальном файле
+        github_repo=$(printf '%s\n' "$install_entries" | cut -d'|' -f2 | grep -E 'https?://(www\.)?github\.com/' | head -n 1)
+
+        if [ -z "$github_repo" ]; then
+            github_repo=$(grep -oE 'https?://(www\.)?github\.com/[^/[:space:]>)]+/[^/[:space:]>)]+' "$index_file" | head -n 1)
+        fi
 
         if [ -z "$github_repo" ]; then
             skipped_count=$((skipped_count + 1))
@@ -186,9 +238,7 @@ main() {
         asset_status=$?
 
         if [ $asset_status -ne 0 ]; then
-            if [ "$all_assets" = "no_release" ]; then
-                skipped_count=$((skipped_count + 1))
-            elif [ "$all_assets" = "no_asset" ]; then
+            if [ "$all_assets" = "no_release" ] || [ "$all_assets" = "no_asset" ]; then
                 skipped_count=$((skipped_count + 1))
             elif [ "$all_assets" = "404" ]; then
                 echo "✗ $app_name: репозиторий не найден ($repo_info)"
@@ -203,39 +253,39 @@ main() {
             continue
         fi
 
-        old_urls=$(grep -oE 'https?://(www\.)?github\.com/[^"[:space:]>)]*/releases/download[^"[:space:]>)]*' "$index_file")
-
-        if [ -z "$old_urls" ]; then
-            skipped_count=$((skipped_count + 1))
-            continue
-        fi
-
         is_file_updated=0
         current_file_date=$(grep -E '^[[:space:]]*date[[:space:]]*=[[:space:]]*"[^"]+"' "$index_file" | head -n 1 | cut -d'"' -f2)
 
-        for old_url in $old_urls; do
-            [ -z "$old_url" ] && continue
-            new_url=$(match_architecture "$old_url" "$all_assets")
+        for entry in $install_entries; do
+            [ -z "$entry" ] && continue
 
+            field_name=$(printf '%s' "$entry" | cut -d'|' -f1)
+            old_url=$(printf '%s' "$entry" | cut -d'|' -f2)
+            field_arch="${field_name#install_}"
+
+            new_url=$(match_architecture "$field_arch" "$old_url" "$all_assets")
             if [ -z "$new_url" ]; then
                 continue
             fi
+
             asset_datetime=$(printf '%s\n' "$all_assets" | grep -F "$new_url" | cut -d'|' -f2 | head -n 1)
             need_date_update=0
-            if [ -n "$asset_datetime" ] && [ "$current_file_date" != "$asset_datetime" ]; then
+            if [ -n "$asset_datetime" ] && [ -n "$current_file_date" ] && [ "$current_file_date" != "$asset_datetime" ]; then
                 need_date_update=1
             fi
+
             if [ "$old_url" = "$new_url" ] && [ $need_date_update -eq 0 ]; then
                 continue
             fi
+
             if [ "$old_url" != "$new_url" ]; then
-                old_escaped=$(escape_sed "$old_url")
                 new_escaped=$(escape_sed "$new_url")
-                sed_in_place "s|$old_escaped|$new_escaped|g" "$index_file"
+                sed_in_place -E "s|^([[:space:]]*${field_name}[[:space:]]*=[[:space:]]*\")[^\"]*(\".*)|\1${new_escaped}\2|" "$index_file"
                 is_file_updated=1
             fi
+
             if [ $need_date_update -eq 1 ]; then
-                sed_in_place "s|^[[:space:]]*date[[:space:]]*=[[:space:]]*\".*\"|date = \"${asset_datetime}\"|" "$index_file"
+                sed_in_place -E "s|^([[:space:]]*date[[:space:]]*=[[:space:]]*\")[^\"]*(\".*)|\1${asset_datetime}\2|" "$index_file"
                 is_file_updated=1
                 current_file_date="$asset_datetime"
             fi

@@ -1,7 +1,7 @@
 +++
 title = "Stellarium"
 description = "Stellarium is a free open source planetarium for your computer."
-date = "2026-09-28T15:39:45Z"
+date = "2026-09-28T15:42:38Z"
 authors = ["Stellarium contributors"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://opencollective.com/stellarium"
 translations = "https://explore.transifex.com/stellarium/stellarium"
 bugtracker = "https://github.com/Stellarium/stellarium/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/stellarium/index.md"
-install_x86_64 = "https://github.com/Stellarium/stellarium/releases/download/v26.3/Stellarium-26.3-qt5-x86_64.AppImage"
+install_x86_64 = "https://github.com/Stellarium/stellarium/releases/download/v26.3/Stellarium-26.3-qt6-x86_64.AppImage"
 +++

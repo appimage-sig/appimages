@@ -1,7 +1,7 @@
 +++
 title = "Makoureactor"
 description = "Final Fantasy VII field archive editor"
-date = "2026-01-11T22:03:27Z"
+date = "2026-09-11T12:14:22Z"
 authors = ["Jérôme Arzel"]
 
 [taxonomies]
@@ -16,6 +16,6 @@ screenshots = "https://a.fsdn.com/con/app/proj/makoureactor/screenshots/snap_1.4
 repository = "https://github.com/myst6re/makoureactor"
 bugtracker = "https://github.com/myst6re/makoureactor/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/makoureactor/index.md"
-install_x86_64 = "https://github.com/myst6re/makoureactor/releases/download/v2.2.0/makoureactor-gui-linux_x64.AppImage"
-install_arm64 = "https://github.com/myst6re/makoureactor/releases/download/v2.2.0/makoureactor-gui-linux_arm64.AppImage"
+install_x86_64 = "https://github.com/myst6re/makoureactor/releases/download/continuous/makoureactor-continuous-gui-linux_x64.AppImage"
+install_arm64 = "https://github.com/myst6re/makoureactor/releases/download/continuous/makoureactor-continuous-gui-linux_arm64.AppImage"
 +++

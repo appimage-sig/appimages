@@ -1,7 +1,7 @@
 +++
 title = "Notes"
 description = "Notes is an open source and cross-platform note-taking app that is both beautiful and powerful"
-date = "2024-10-01T12:56:58Z"
+date = "2024-10-01T12:57:16Z"
 authors = ["Ruby Mamistvalove"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ repository = "https://github.com/nuttyartist/notes"
 donations = "https://github.com/sponsors/nuttyartist"
 bugtracker = "https://github.com/nuttyartist/notes/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/notes/index.md"
-install_x86_64 = "https://github.com/nuttyartist/notes/releases/download/v2.3.1/Notes_2.3.1-Qt5.15.2-x86_64.AppImage"
+install_x86_64 = "https://github.com/nuttyartist/notes/releases/download/v2.3.1/Notes_2.3.1-Qt6.4.3-x86_64.AppImage"
 +++

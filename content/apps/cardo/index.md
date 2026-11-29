@@ -21,10 +21,3 @@ screenshots = "https://raw.githubusercontent.com/cardo-podcast/cardo/refs/heads/
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/cardo/index.md"
 install_x86_64 = "https://github.com/cardo-podcast/cardo/releases/download/1.12.0/cardo_1.12.0_amd64_linux.AppImage"
 +++
-
-screenshots = "">
-
-Cardo is a podcast client for desktop
-
-install_x86_64 = ""
-+++

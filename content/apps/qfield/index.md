@@ -12,7 +12,7 @@ architectures = ["x86_64"]
 license = ["GPL-2.0"]
 
 [extra]
-screenshots = ""
+screenshots = "https://qfield.org/images/title_tablet.jpg"
 homepage = "http://www.qfield.org"
 repository = "https://github.com/opengisch/QField"
 donations = "https://github.com/sponsors/opengisch"

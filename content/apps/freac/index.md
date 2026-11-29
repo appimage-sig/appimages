@@ -1,7 +1,7 @@
 +++
 title = "Freac"
 description = "Free and open source audio converter"
-date = "2026-11-29T20:03:20Z"
+date = "2026-11-29T17:06:12Z"
 authors = ["Robert Kausch"]
 
 [taxonomies]
@@ -21,8 +21,8 @@ screenshots = "https://freac.org/images/freac-linux.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/freac/index.md"
 install_x86_64 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-x86_64.AppImage"
 install_arm64 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-aarch64.AppImage"
-"install_x86" = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-i686.AppImage"
-"install_armv7l" = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-armhf.AppImage"
+install_x86 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-i686.AppImage"
+install_armv7l = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-armhf.AppImage"
 install_riscv64 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-riscv64.AppImage"
-"install_ppc64el" = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-aarch64.AppImage"
+install_ppc64el = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-aarch64.AppImage"
 +++

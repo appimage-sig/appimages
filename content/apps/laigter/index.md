@@ -1,7 +1,7 @@
 +++
 title = "Laigter"
 description = "Laigter is a tool that automatically generates maps for dynamic lighting effects in games"
-date = "2026-08-07T14:34:28Z"
+date = "2021-05-16T14:46:49Z"
 authors = ["Pablo Ivan Fonovich"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://www.patreon.com/jazagaya"
 translations = "https://github.com/azagaya/laigter/blob/master/CONTRIBUTING.md#contributing-with-translation"
 bugtracker = "https://github.com/azagaya/laigter/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/laigter/index.md"
-install_x86_64 = "https://github.com/azagaya/laigter/releases/download/UNKNOWN%402026-08-07_1786113264/Laigter-x86_64.AppImage"
+install_x86_64 = "https://github.com/azagaya/laigter/releases/download/continuous/Laigter-7ae8004-x86_64.AppImage"
 +++

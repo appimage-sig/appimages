@@ -1,7 +1,7 @@
 +++
 title = "Cutter"
 description = "Free and Open Source Reverse Engineering platform powered by Rizin"
-date = "2026-06-30T18:05:32Z"
+date = "2026-06-30T18:08:18Z"
 authors = ["Rizin"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/rizinorg"
 translations = "https://crowdin.com/project/cutter"
 screenshots = "https://raw.githubusercontent.com/rizinorg/cutter/dev/docs/source/images/screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/cutter/index.md"
-install_x86_64 = "https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-Linux-Qt5-x86_64.AppImage"
+install_x86_64 = "https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-Linux-x86_64.AppImage"
 +++

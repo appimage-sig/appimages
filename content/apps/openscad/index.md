@@ -1,7 +1,7 @@
 +++
 title = "OpenSCAD"
 description = "The Programmers Solid 3D CAD Modeller"
-date = "2026-11-07 20:03:00"
+date = "2023-08-16T19:10:42Z"
 authors = ["Marius Kintel"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/openscad"
 translations = "https://wiki.documentfoundation.org/Language"
 bugtracker = "https://github.com/openscad/openscad/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/openscad/index.md"
-install_x86_64 = "https://github.com/openscad/openscad/releases/download/openscad-2026.11-RC0/OpenSCAD-2026.11-RC0-x86_64.AppImage"
+install_x86_64 = "https://github.com/openscad/openscad/releases/download/openscad-2021.01/OpenSCAD-2021.01-x86_64.AppImage"
 +++

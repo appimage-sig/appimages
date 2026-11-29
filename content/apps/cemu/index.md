@@ -15,7 +15,7 @@ license = ["MPL-2.0"]
 homepage = "https://cemu.info"
 repository = "https://github.com/cemu-project/Cemu"
 bugtracker = "https://github.com/cemu-project/Cemu/issues"
-screenshots = ""
+screenshots = "https://upload.wikimedia.org/wikipedia/commons/5/58/Cemu_Screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/cemu/index.md"
 install_x86_64 = "https://github.com/cemu-project/Cemu/releases/download/v2.6/Cemu-2.6-x86_64.AppImage"
 +++

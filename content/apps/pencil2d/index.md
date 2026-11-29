@@ -1,7 +1,7 @@
 +++
 title = "Pencil2D"
 description = "Pencil2D is an easy, intuitive tool to make 2D hand-drawn animations. Pencil2D is open source and cross-platform."
-date = "2026-03-17T07:56:52Z"
+date = "2026-04-15T10:19:29Z"
 authors = ["Pencil2D"]
 
 [taxonomies]

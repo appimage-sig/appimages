@@ -1,7 +1,7 @@
 +++
 title = "Antares"
 description = "A modern, fast and productivity driven SQL client with a focus in UX"
-date = "2025-06-20T07:56:08Z"
+date = "2025-06-17T07:16:03Z"
 authors = ["Fabio Di Stasio"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ bugtracker = "https://github.com/antares-sql/antares/issues"
 translations = "https://github.com/antares-sql/antares/wiki/Translate-Antares"
 screenshots = "https://dashboard.snapcraft.io/site_media/appmedia/2022/09/Immagine_2022-09-22_101309.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/antares/index.md"
-install_x86_64 = "https://github.com/antares-sql/antares/releases/download/v0.7.36-beta.4/Antares-0.7.36-beta.4-linux_x86_64.AppImage"
+install_x86_64 = "https://github.com/antares-sql/antares/releases/download/v0.7.35/Antares-0.7.35-linux_x86_64.AppImage"
 +++

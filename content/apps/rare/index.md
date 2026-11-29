@@ -1,7 +1,7 @@
 +++
 title = "Rare"
 description = "Frontend for legendary, the open source Epic Games Launcher alternative"
-date = "2026-09-28T23:57:30Z"
+date = "2025-12-09T19:05:30Z"
 authors = ["Rare Devs"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ bugtracker = "https://github.com/RareDevs/Rare/issues"
 translations = "https://explore.transifex.com/rare-1/rare/"
 screenshots = "https://raw.githubusercontent.com/RareDevs/Rare/refs/heads/main/docs/assets/RareLibraryIcon.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/rare/index.md"
-install_x86_64 = "https://github.com/RareDevs/Rare/releases/download/1.12.0.237/Rare-1.12.0.237-x86_64.AppImage"
+install_x86_64 = "https://github.com/RareDevs/Rare/releases/download/1.12.0/Rare-1.12.0.0-x86_64.AppImage"
 install_arm64 = "https://github.com/RareDevs/Rare/releases/download/1.12.0.237/Rare-1.12.0.237-arm64.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Ossia Score"
 description = "ossia score is a sequencer for audio-visual artists, designed to create interactive shows."
-date = "2026-10-15T21:10:30Z"
+date = "2026-11-28T15:59:29Z"
 authors = ["ossia.io Contributors"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ repository = "https://github.com/ossia/score"
 donations = "https://opencollective.com/ossia"
 bugtracker = "https://github.com/ossia/score/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/ossia-score/index.md"
-install_x86_64 = "https://github.com/ossia/score/releases/download/v3.9.0/ossia.score-3.9.0-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/ossia/score/releases/download/v3.9.0/ossia.score-3.9.0-linux-aarch64.AppImage"
+install_x86_64 = "https://github.com/ossia/score/releases/download/continuous/ossia.score-master-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/ossia/score/releases/download/continuous/ossia.score-master-linux-aarch64.AppImage"
 +++
