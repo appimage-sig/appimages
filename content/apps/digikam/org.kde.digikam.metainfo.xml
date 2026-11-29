@@ -931,6 +931,7 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release date="2026-11-29" version="9.2.0"/>
     <release date="2026-06-07" version="9.1.0"/>
     <release date="2026-03-08" version="9.0.0"/>
     <release date="2025-10-19" version="8.8.0"/>

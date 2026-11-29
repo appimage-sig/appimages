@@ -23,7 +23,11 @@ taxonomies = [
 ]
 
 [search]
-index_format = "elasticlunr_json"
+index_format = "fuse_json"
+include_title = true
+include_description = true
+include_path = false
+include_content = true
 
 [extra]
 logo_image = "images/logo.svg"

@@ -29,6 +29,19 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="1.7.2" date="2026-11-27" type="stable">
+      <url>https://github.com/Vencord/Vesktop/releases/tag/untagged-2bec328835db30229828</url>
+      <description>
+        <p>What's Changed</p>
+        <ul>
+          <li>Fixed Keybinds causing a freeze on Flatpak X11</li>
+          <li>Fixed the Keybinds page crashing</li>
+          <li>Fixed hardware encoded Streams not loading for some viewers. Try turning on `Video Hardware Encoding` in settings and see if it works. It will considerably increase stream quality and reduce CPU usage</li>
+          <li>Fixed relaunch not working properly</li>
+          <li>Now better handles Vencord startup errors &amp; offers to update Vencord</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.7.0" date="2026-11-19" type="stable">
       <url>https://github.com/Vencord/Vesktop/releases/tag/untagged-861d13649c202021c577</url>
       <description>

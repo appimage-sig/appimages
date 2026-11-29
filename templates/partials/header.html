@@ -19,7 +19,7 @@
           <div class="main-nav__box">
 
             <div class="nav__icon-close">
-                <ion-icon name="close-outline"></ion-icon>
+              <ion-icon name="close-outline"></ion-icon>
             </div>
 
             <div class="nav__title">Menu</div>
@@ -31,7 +31,7 @@
 
               {% if item.submenu %}
               <li class="nav__item dropdown">
-                  <span class="nav__link dropdown-toggle">{{ item.title }} <ion-icon name="chevron-down-outline" class="arrow-down"></ion-icon></span>
+                <span class="nav__link dropdown-toggle">{{ item.title }} <ion-icon name="chevron-down-outline" class="arrow-down"></ion-icon></span>
                 <div class="dropdown-menu">
                   {% for subitem in item.submenu %}
                   {% set url = subitem.url | replace(from='$BASE_URL', to=config.base_url) %}
@@ -40,9 +40,7 @@
                   {% endfor %}
                 </div>
               </li>
-
               {% else %}
-
               <li class="nav__item">
                 <a href="{{ url }}" class="nav__link {% if is_active_link %}active-link{% endif %}">{{ item.title }}</a>
               </li>
@@ -53,13 +51,27 @@
           </div>
           {% include "partials/social-link.html" %}
         </nav>
+        {% endif %}
 
+        <button type="button" id="search-toggle" class="search-toggle" aria-label="Search">
+          <ion-icon name="search-outline"></ion-icon>
+        </button>
+
+        {% if config.extra.navigation %}
         <div class="nav-button">
           <div class="nav__icon nav__icon-menu" aria-label="Open menu">
             <ion-icon name="menu-outline"></ion-icon>
           </div>
         </div>
         {% endif %}
+
+        <span id="search-index" hidden>{{ get_url(path='search_index.' ~ lang ~ '.json') }}</span>
+        <span id="more-matches-text" hidden>$MATCHES more</span>
+
+        <div id="search-container" class="search-container">
+          <input type="search" id="search-bar" class="search-bar" placeholder="Search apps... (press /)" disabled autocomplete="off">
+          <div id="search-results" class="search-results"></div>
+        </div>
 
       </div>
     </div>
