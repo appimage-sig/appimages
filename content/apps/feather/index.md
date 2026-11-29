@@ -1,7 +1,7 @@
 +++
 title = "Feather"
 description = "A free and open-source Monero desktop wallet"
-date = "2026-11-02T10:25:00Z"
+date = "2026-11-02T10:29:15Z"
 authors = ["Feather Wallet"]
 
 [taxonomies]
