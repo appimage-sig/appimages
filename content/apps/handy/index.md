@@ -6,7 +6,7 @@ authors = ["CJ Pais"]
 
 [taxonomies]
 categories = ["Productivity"]
-tags = ["Text-to-speech", "AI-driven software"]
+tags = ["Text-to-speech", "AI-powered software"]
 frameworks = ["Tauri"]
 architectures = ["x86_64", "arm64"]
 license = ["MIT"]
