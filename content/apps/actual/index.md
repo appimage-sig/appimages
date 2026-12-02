@@ -1,7 +1,7 @@
 +++
 title = "Actual Budget"
 description = "Actual Budget is a super fast and privacy-focused app for managing your finances"
-date = "2026-11-02T00:43:26Z"
+date = "2026-12-01T17:01:27Z"
 authors = ["James Long"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/actualbudget"
 translations = "https://hosted.weblate.org/projects/actualbudget"
 screenshots = "https://raw.githubusercontent.com/actualbudget/actual/master/packages/desktop-electron/screenshots/budget-gnome-light.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/actual/index.md"
-install_x86_64 = "https://github.com/actualbudget/actual/releases/download/v26.11.0/Actual-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/actualbudget/actual/releases/download/v26.11.0/Actual-linux-arm64.AppImage"
+install_x86_64 = "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-arm64.AppImage"
 +++

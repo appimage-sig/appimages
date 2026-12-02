@@ -1,7 +1,7 @@
 +++
 title = "CherryTree"
 description = "A hierarchical note taking application, featuring rich text and syntax highlighting"
-date = "2026-11-07T12:22:16Z"
+date = "2026-12-01T19:41:06Z"
 authors = ["Giuseppe Penone"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/giuspen"
 translations = "https://github.com/giuspen/cherrytree#localization"
 screenshots = "https://raw.githubusercontent.com/giuspen/cherrytree/refs/heads/master/docs/cherrytree-main_window_text.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/cherrytree/index.md"
-install_x86_64 = "https://github.com/giuspen/cherrytree/releases/download/v1.7.3/CherryTree-1.7.3-x86_64.AppImage"
+install_x86_64 = "https://github.com/giuspen/cherrytree/releases/download/v1.7.4/CherryTree-1.7.4-x86_64.AppImage"
 +++

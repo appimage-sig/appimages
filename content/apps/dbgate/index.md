@@ -1,7 +1,7 @@
 +++
 title = "DbGate"
 description = "Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others"
-date = "2026-11-12T10:06:30Z"
+date = "2026-11-30T13:32:01Z"
 authors = ["Jan Prochazka"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ bugtracker = "https://github.com/dbgate/dbgate/issues"
 donations = "https://github.com/sponsors/dbgate"
 screenshots = "https://raw.githubusercontent.com/dbgate/dbgate/master/img/screenshot1.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/dbgate/index.md"
-install_x86_64 = "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-7.3.6-linux_x86_64.AppImage"
-install_arm64 = "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-latest-arm64.AppImage"
+install_x86_64 = "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-linux_x86_64.AppImage"
+install_arm64 = "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest-arm64.AppImage"
 +++

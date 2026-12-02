@@ -1,7 +1,7 @@
 +++
 title = "Nextcloud"
 description = "Nextcloud is the industry-leading, fully open-source, on-premises content collaboration platform."
-date = "2026-11-04T16:57:07Z"
+date = "2026-11-30T16:50:46Z"
 authors = ["Nextcloud"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ repository = "https://github.com/nextcloud/desktop"
 translations = "https://explore.transifex.com/nextcloud/nextcloud"
 bugtracker = "https://github.com/nextcloud/desktop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/nextcloud/index.md"
-install_x86_64 = "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.3/Nextcloud-35.0.3-x86_64.AppImage"
+install_x86_64 = "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x86_64.AppImage"
 +++
