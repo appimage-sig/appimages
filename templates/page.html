@@ -132,7 +132,7 @@
         </div>
 
         <div class="app-install-download">
-          <a href="{{ first_url }}" id="app-download-btn" class="c-button c-button--primary c-button--download">
+          <a href="{{ first_url }}" id="app-download-btn" rel="noopener noreferrer" class="c-button c-button--primary c-button--download">
             <ion-icon name="download-outline"></ion-icon>
             <span>Download AppImage (<strong id="app-download-arch">{{ first_arch }}</strong>)</span>
           </a>
@@ -172,7 +172,7 @@
         const newUrl = btn.getAttribute("data-url");
         const newArch = btn.getAttribute("data-arch");
 
-        if (downloadBtn && newUrl) {
+        if (downloadBtn && newUrl && newUrl.startsWith("https://")) {
           downloadBtn.setAttribute("href", newUrl);
         }
         if (downloadArchLabel && newArch) {
