@@ -30,6 +30,34 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="3.3.6" date="2026-12-04" type="stable">
+      <url>https://github.com/Equicord/Equibop/releases/tag/v3.3.6</url>
+      <description/>
+    </release>
+    <release version="v3.3.5" date="2026-12-04" type="stable">
+      <url>https://github.com/Equicord/Equibop/releases/tag/v3.3.5</url>
+      <description>
+        <p>What's Changed</p>
+        <ul>
+          <li>Fixed the unread badge not showing on Linux</li>
+          <li>Portable builds now keep the lockfile and .updaterId in the Data folder</li>
+          <li>Fixed autostart on Flatpak</li>
+          <li>Fixed building libvesktop on SELinux systems</li>
+          <li>Updated Electron to 45.6.1 and other dependencies</li>
+        </ul>
+        <p>From Upstream</p>
+        <ul>
+          <li>Added global keybinds, with a new Keybinds settings page</li>
+          <li>Equicord now offers to repair itself when it fails to start, with fewer false error prompts</li>
+          <li>Fixed hardware-encoded streams not loading for viewers</li>
+          <li>VA-API streams now keep the chosen resolution</li>
+          <li>Fixed keybinds freezing the app on Flatpak under X11</li>
+          <li>Fixed relaunch not working</li>
+          <li>Fixed the app sometimes starting on the Quests page</li>
+          <li>Fixed spellcheck</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.3.4" date="2026-11-14" type="stable">
       <url>https://github.com/Equicord/Equibop/releases/tag/v3.3.4</url>
       <description/>

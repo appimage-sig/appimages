@@ -69,8 +69,9 @@ curl -sL https://raw.githubusercontent.com/flathub/io.gdevelop.ide/refs/heads/ma
 curl -sL https://raw.githubusercontent.com/gdm-settings/gdm-settings/refs/heads/main/data/gdm-settings.metainfo.xml -o ./content/apps/gdm-settings/io.github.realmazharhussain.GdmSettings.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/BestImageViewer/geeqie/refs/heads/master/data/org.geeqie.Geeqie.metainfo.xml.in -o ./content/apps/geeqie/org.geeqie.Geeqie.metainfo.xml.in &
 curl -sL https://gitlab.gnome.org/GNOME/gimp/-/raw/master/desktop/org.gimp.GIMP.appdata.xml.in.in.in -o ./content/apps/gimp/org.gimp.GIMP.metainfo.xml &
-curl -sL https://raw.githubusercontent.com/gitbutlerapp/gitbutler/refs/heads/master/crates/gitbutler-tauri/com.gitbutler.gitbutler.metainfo.xml -o ./content/apps/gitbutler/com.gitbutler.gitbutler.metainfo.xml
+curl -sL https://raw.githubusercontent.com/gitbutlerapp/gitbutler/refs/heads/master/crates/gitbutler-tauri/com.gitbutler.gitbutler.metainfo.xml -o ./content/apps/gitbutler/com.gitbutler.gitbutler.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/jorio/gitfourchette/refs/heads/master/pkg/flatpak/org.gitfourchette.gitfourchette.metainfo.xml -o ./content/apps/gitfourchette/org.gitfourchette.gitfourchette.metainfo.xml &
+curl -sL https://gitlab.com/ilshat-apps/gitpulsar/-/raw/main/data/io.gitlab.ilshat_apps.gitpulsar.metainfo.xml -o ./content/apps/gitpulsar/io.gitlab.ilshat_apps.gitpulsar.metainfo.xml &
 curl -sL https://invent.kde.org/graphics/glaxnimate/-/raw/master/deploy/org.kde.glaxnimate.metainfo.xml?ref_type=heads -o ./content/apps/glaxnimate/org.kde.glaxnimate.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/Milkshiift/GoofCord/refs/heads/main/assetsDev/io.github.milkshiift.GoofCord.metainfo.xml -o ./content/apps/goofcord/io.github.milkshiift.GoofCord.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/benjamimgois/goverlay/refs/heads/main/data/io.github.benjamimgois.goverlay.metainfo.xml -o ./content/apps/goverlay/io.github.benjamimgois.goverlay.metainfo.xml &

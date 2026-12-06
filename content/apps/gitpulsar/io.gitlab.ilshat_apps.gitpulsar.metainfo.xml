@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.gitlab.ilshat_apps.gitpulsar</id>
+
+  <name>Gitpulsar</name>
+  <summary>Fast native Git client for GNOME</summary>
+
+  <categories>
+    <category>Development</category>
+    <category>RevisionControl</category>
+    <category>GTK</category>
+  </categories>
+
+  <keywords>
+    <keyword>git</keyword>
+    <keyword>repository</keyword>
+    <keyword>vcs</keyword>
+    <keyword>version control</keyword>
+    <keyword>commit</keyword>
+    <keyword>branch</keyword>
+    <keyword>diff</keyword>
+    <keyword>merge</keyword>
+    <keyword>rebase</keyword>
+    <keyword>staging</keyword>
+    <keyword>blame</keyword>
+    <keyword>workspace</keyword>
+    <keyword>monorepo</keyword>
+  </keywords>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#8fa9d4</color>
+    <color type="primary" scheme_preference="dark">#2a4a7a</color>
+  </branding>
+
+  <description>
+    <p>
+      Gitpulsar is a complete Git client built natively for GNOME. Written in Rust
+      with GTK4 and libadwaita, it stays fast and lightweight while giving you the
+      full Git workflow without ever leaving the keyboard or reaching for the terminal.
+    </p>
+    <p>
+      Unlike browser-wrapped Git apps, Gitpulsar is a single small binary that follows
+      your system theme, respects your accent color preferences, and feels like a
+      first-class GNOME application. It runs offline, sends nothing to the cloud, and
+      uses zero telemetry.
+    </p>
+    <p>Why choose Gitpulsar:</p>
+    <ul>
+      <li>Native GNOME look and feel — libadwaita widgets, dark and light themes, dynamic colors</li>
+      <li>Multi-repository workspace — open a folder, see all repos with live status indicators (modified, untracked, ahead of remote)</li>
+      <li>Adaptive layout — works from a 4K monitor down to a 360 px phone screen (Phosh, postmarketOS)</li>
+      <li>Low CPU and memory — Rust core with smart background polling that pauses when the window isn't focused</li>
+      <li>No telemetry, no account, no cloud — your code stays on your machine</li>
+    </ul>
+    <p>What you can do:</p>
+    <ul>
+      <li>Browse history with a paginated commit log, search, and an integrated branch graph</li>
+      <li>Stage and unstage by file, by hunk, or by individual line — with drag and drop</li>
+      <li>Commit with conventional commit prefixes (feat, fix, docs…) and one-click Co-Authored-By trailers</li>
+      <li>Undo and redo staging operations and even file discards</li>
+      <li>Resolve merge conflicts in a three-panel visual editor</li>
+      <li>Run interactive rebase with reorder, squash, fixup, reword, edit, and drop actions</li>
+      <li>Annotate any file with blame to see who changed each line</li>
+      <li>View per-file commit history to debug regressions</li>
+      <li>Clone a repository from a URL with a built-in dialog</li>
+      <li>Manage remotes — add, rename, remove, and edit URLs</li>
+      <li>Push and delete tags on the remote, create lightweight or annotated tags</li>
+      <li>Export commits as patches and apply patches with git am or git apply</li>
+      <li>Browse the reflog to recover from accidental reset, rebase, or branch operations</li>
+      <li>Manage stashes, submodules, and worktrees from the sidebar</li>
+      <li>Edit .gitignore inside the app</li>
+      <li>Use the full keyboard — shortcuts for every common action and Tab-cycling across panels</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.gitlab.ilshat_apps.gitpulsar.desktop</launchable>
+
+  <developer id="io.gitlab.ilshat_apps">
+    <name>Ilshat Ishdavletov</name>
+  </developer>
+
+  <url type="homepage">https://gitlab.com/ilshat-apps/gitpulsar</url>
+  <url type="bugtracker">https://gitlab.com/ilshat-apps/gitpulsar/-/issues</url>
+  <url type="vcs-browser">https://gitlab.com/ilshat-apps/gitpulsar</url>
+  <url type="donation">https://ko-fi.com/ilshat</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://gitlab.com/ilshat-apps/gitpulsar/-/raw/v0.5.1/data/screenshots/light.png</image>
+      <caption>Commit history with branches and tags</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://gitlab.com/ilshat-apps/gitpulsar/-/raw/v0.5.1/data/screenshots/dark.png</image>
+      <caption>Dark theme with commit history</caption>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="1.5.0" date="2026-11-02">
+      <description>
+        <p>Blame and file history are now fast on large repositories (git's own history with 83,000 commits: blame 115 s to under a second, file history 48 s to 0.3 s), and file history no longer lists unrelated merge commits. The sidebar search now finds branches and tags hidden behind "Show all", and "Load more" no longer adds the same commits twice. Adds a Support Development link (Ko-fi) in About and the store listing, and fixes the repository URL in About and the guides.</p>
+      </description>
+    </release>
+    <release version="1.4.0" date="2026-09-28">
+      <description>
+        <p>Fixes the app freezing while git works, reported in a Flathub review. Opening a workspace, staging files, committing, undo/redo, and viewing blame, file history or the rebase editor no longer block the window — each was measured before and after, including on a 2500-commit test repository where blame alone took nearly a second.</p>
+      </description>
+    </release>
+    <release version="1.3.3" date="2026-09-04">
+      <description>
+        <p>Fixes the "Show all" row under Local branches and Tags being treated as a branch: clicking it attempted to check out "show-more-row", and right-clicking it offered checkout, merge, rename and delete for that name. Also fixes the same button becoming unresponsive after the sidebar had refreshed a few times, and makes opening a repository from the command line — gitpulsar-gtk /path/to/repo — work at last; it had never been wired up.</p>
+      </description>
+    </release>
+    <release version="1.3.2" date="2026-08-18">
+      <description>
+        <p>Restores "Open With…" in the Flatpak build, where it now asks the desktop portal to choose an application. Editors that register as directory handlers — VS Code, VSCodium, Kate, IntelliJ IDEA, Android Studio — appear in the chooser; those that do not register, such as Zed and GNOME Builder, will not. Outside Flatpak the configured editor is launched directly as before.</p>
+      </description>
+    </release>
+    <release version="1.3.1" date="2026-08-18">
+      <description>
+        <p>Hides "Open in your editor" in the Flatpak build, where the sandbox is not permitted to start an application on the host. Outside Flatpak — distribution packages, source builds and the AppImage — the feature is unchanged.</p>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-08-18">
+      <description>
+        <p>Adds "Open in your editor": choose an editor in Preferences and open the current repository in it from the menu or with Ctrl+Shift+O. Installed editors are detected automatically — VS Code, VSCodium, Cursor, Windsurf, Zed, GNOME Builder, Kate, KDevelop, Sublime Text, Qt Creator, Emacs, Android Studio and the JetBrains IDEs — and anything else can be set as a custom command. Also fixes opening a single repository pulling every sibling repository into the sidebar, and the commit message field swallowing clicks on its placeholder text.</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-08-05">
+
+      <description>
+        <p>Clicking a file inside a commit now opens a dialog showing it side by side — old on the left, new on the right — with a hideable list of the commit's files, collapsing to a single unified view on narrow screens. Fixes several regressions from the previous release: clicking a commit expands it again, the window-close button and the menu no longer disappear with their sidebars, the commit-files limit and the date-format preference take effect again, and signed-commit locks appear without expanding a commit.</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-05-29">
+      <description>
+        <p>Performance release: the Commits tab is virtualized via gtk::ListView, GPG signature lookup is lazy, and the Graph tab now early-exits on unchanged data. Addresses sluggishness on repositories with thousands of commits.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-05-17">
+      <description>
+        <p>First stable release. The Changes tab now uses GtkListView with virtualized rows — huge repositories no longer freeze the UI when entering Changes. Mobile and adaptive support is comprehensive: NavigationSplitView migration gives proper back-button navigation on phones, the bottom bar collapses into the menu at narrow widths, file dialogs are adaptive sheets, and per-row touch targets are 36×36 px on a 48 px minimum row height. Other: capped diff cache, adaptive background-refresh throttling, native ViewSwitcherBar, conflict/bisect banner buttons that wrap on narrow widths.</p>
+      </description>
+    </release>
+    <release version="0.10.0" date="2026-05-14">
+      <description>
+        <p>Fixes per-file Stage/Unstage/Discard/Blame/History buttons that did nothing in the changes view. Empty commits are now rejected by default (tick "Allow empty" to override). Staged files show a green checkmark next to the filename and section headers carry live file counts so the Staged list is obvious. New features: export commit as archive (tar.gz/tar/zip), export branch graph as PNG, and bisect UI with Good/Bad/Skip/Reset controls.</p>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-05-05">
+      <description>
+        <p>New: Branch compare dialog, Restore file from a past commit (in file history), and word-level diff highlighting within modified lines.</p>
+      </description>
+    </release>
+    <release version="0.8.1" date="2026-04-29">
+      <description>
+        <p>Improved app description and keywords for better discoverability on Flathub. New summary: "Fast native Git client for GNOME". The app itself is unchanged.</p>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-04-29">
+      <description>
+        <p>New: Reflog browser, Remote management dialog, Co-Author trailer helper. Repo indicator colors now use a custom CSS provider so they are unaffected by the user's GNOME accent color.</p>
+      </description>
+    </release>
+    <release version="0.7.1" date="2026-04-15">
+      <description>
+        <p>Fix: repository indicator dots now use explicit colors (blue for untracked, yellow for tracked changes), so they stay correct regardless of the user's GNOME accent color.</p>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-04-13">
+      <description>
+        <p>New features: Clone repository from URL, per-file commit history, tag push/delete on remote, export/apply patches. Color-coded repo indicators (green/yellow/blue). Untracked files now counted in dirty check.</p>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-04-09">
+      <description>
+        <p>Performance: skip background refresh when window is inactive, saving 10-15% CPU. Auto-refresh on window focus. Throttled workspace scanning. Adaptive AdwDialog API for mobile. Icon footprint fix.</p>
+      </description>
+    </release>
+    <release version="0.5.4" date="2026-04-01">
+      <description>
+        <p>Migrated all dialogs to adaptive AdwDialog API for mobile support. Improved header bar layout on narrow screens with sidebar toggle buttons always visible.</p>
+      </description>
+    </release>
+    <release version="0.5.3" date="2026-03-31">
+      <description>
+        <p>Redesigned icon with GNOME HIG squircle shape, pulsar rays on the branch node, and better contrast on dark backgrounds.</p>
+      </description>
+    </release>
+    <release version="0.5.2" date="2026-03-25">
+      <description>
+        <p>Improved Flathub metadata: rewritten app description, pinned screenshot URLs to version tag, updated branding colors and keywords.</p>
+      </description>
+    </release>
+    <release version="0.5.1" date="2026-03-25">
+      <description>
+        <p>Redesigned app icon to fit GNOME HIG safe zone. Updated screenshots to 1000x700 for Flathub quality guidelines.</p>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-03-25">
+      <description>
+        <p>Mobile-adaptive layout with three-tier responsive breakpoints. Added blame view, integrated graph tab, inline commit diffs, and custom GNOME icons. Slide animations for expanding panels. Bundled git CLI in Flatpak sandbox.</p>
+      </description>
+    </release>
+    <release version="0.4.3" date="2026-03-19">
+      <description>
+        <p>Fixed unpushed commit indicators and sidebar not updating after push, pull, or fetch.</p>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-03-16">
+      <description>
+        <p>Three-way conflict resolution editor, line-level staging, conventional commit prefixes, keyboard navigation, and theme-aware diff colors.</p>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-03-16">
+      <description>
+        <p>Syntax-highlighted diffs, split staged and unstaged lists with drag-and-drop, partial hunk staging, undo and redo, paginated commits, parallel workspace scanning, and performance optimizations.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-03-06">
+      <description>
+        <p>Initial release with commit browsing, staging, branches, tags, stash, remote operations, and adaptive layout.</p>
+      </description>
+    </release>
+  </releases>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+</component>

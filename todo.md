@@ -41,7 +41,7 @@
   - [ ] [GeForce-Infinity](https://github.com/AstralVixen/GeForce-Infinity/)
   - [ ] [Ghostty](https://github.com/pkgforge-dev/ghostty-appimage)
   - [ ] [gitify](https://github.com/gitify-app/gitify/)
-  - [ ] [GitPulsar](https://gitlab.com/ilshat-apps/gitpulsar)
+  - [x] [GitPulsar](https://gitlab.com/ilshat-apps/gitpulsar)
   - [ ] [GitWand](https://github.com/devlint/GitWand)
   - [ ] [Hology](https://id.hology.app/api/downloads/Hology-0.0.214.AppImage)
   - [ ] [Hydralauncher](https://github.com/hydralauncher/hydra/)
@@ -124,4 +124,3 @@
   - [ ] [ZapZap](https://github.com/rafatosta/zapzap)
   - [ ] [Zasper](https://github.com/zasper-io/zasper/releases/)
   - [ ] [Zen-App-Manager](https://github.com/d0ksan8/zen-app-manager/)
-  - [x] [ZenNotes](https://github.com/ZenNotes/zennotes)
