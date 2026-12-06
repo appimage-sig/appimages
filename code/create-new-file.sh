@@ -1,20 +1,21 @@
 #!/usr/bin/sh
 
+mkdir -p "./content/apps/$TITLE"
 TARGET_FILE="./content/apps/$TITLE/index.md"
 
 cat <<'EOF' >"$TARGET_FILE"
 +++
 title = ""
 description = ""
-date = "2026-11-15T18:12:26Z"
+date = "YYYY-MM-DDThh:mm:ssZ"
 authors = [""]
 
 [taxonomies]
 categories = [""]
 tags = [""]
-frameworks = ["Electron"]
+frameworks = [""]
 architectures = ["x86_64", "arm64"]
-license = ["GPL-2.0"]
+license = [""]
 
 [extra]
 homepage = ""
@@ -28,3 +29,5 @@ install_x86_64 = ""
 install_arm64 = ""
 +++
 EOF
+
+echo "Файл создан $TARGET_FILE"

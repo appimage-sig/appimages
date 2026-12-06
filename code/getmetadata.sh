@@ -90,6 +90,7 @@ curl -sL https://raw.githubusercontent.com/flathub/org.jitsi.jitsi-meet/refs/hea
 curl -sL https://raw.githubusercontent.com/flathub/net.cozic.joplin_desktop/refs/heads/master/net.cozic.joplin_desktop.appdata.xml -o ./content/apps/joplin/net.cozic.joplin_desktop.metainfo.xml &
 curl -sL https://invent.kde.org/multimedia/kdenlive/-/raw/master/data/org.kde.kdenlive.appdata.xml -o ./content/apps/kdenlive/org.kde.kdenlive.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/keepassxreboot/keepassxc/refs/heads/develop/share/linux/org.keepassxc.KeePassXC.appdata.xml -o ./content/apps/keepassxc/org.keepassxc.KeePassXC.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/KiCad/kicad-source-mirror/refs/heads/master/resources/linux/metainfo/org.kicad.kicad.metainfo.xml.in -o ./content/apps/kicad/org.kicad.kicad.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.github.troyeguo.koodo-reader/refs/heads/master/io.github.troyeguo.koodo-reader.metainfo.xml -o ./content/apps/koodo-reader/io.github.troyeguo.koodo-reader.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.kopia.KopiaUI/refs/heads/master/io.kopia.KopiaUI.appdata.xml -o ./content/apps/kopiaui/io.kopia.KopiaUI.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/koreader/koreader/refs/heads/master/platform/linux/koreader.metainfo.xml -o ./content/apps/koreader/koreader.metainfo.xml &
@@ -99,6 +100,7 @@ curl -sL https://raw.githubusercontent.com/azagaya/laigter/refs/heads/master/dis
 curl -sL https://raw.githubusercontent.com/Legcord/Legcord/refs/heads/dev/meta/app.legcord.Legcord.metainfo.xml -o ./content/apps/legcord/app.legcord.Legcord.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/leozide/leocad/refs/heads/master/tools/setup/leocad.appdata.xml -o ./content/apps/leocad/org.leocad.LeoCAD.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/LibreCAD/LibreCAD/refs/heads/master/desktop/org.librecad.librecad.appdata.xml -o ./content/apps/librecad/org.librecad.librecad.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/LibrePCB/LibrePCB/refs/heads/master/share/metainfo/org.librepcb.LibrePCB.metainfo.xml -o ./content/apps/librepcb/org.librepcb.LibrePCB.metainfo.xml &
 curl -sL https://librewolf.dev/librewolf/bsys6/raw/branch/master/assets/appimage/net.librewolf.LibreWolf.metainfo.xml -o ./content/apps/librewolf/net.librewolf.LibreWolf.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/lite-xl/lite-xl/refs/heads/master/resources/linux/com.lite_xl.LiteXL.metainfo.xml.in -o ./content/apps/lite-xl/com.lite_xl.LiteXL.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.lmms.LMMS/refs/heads/master/io.lmms.LMMS.metainfo.xml -o ./content/apps/lmms/io.lmms.LMMS.metainfo.xml &
@@ -156,6 +158,7 @@ curl -sL https://raw.githubusercontent.com/martinrotter/rssguard/refs/heads/mast
 curl -sL https://raw.githubusercontent.com/rustdesk/rustdesk/refs/heads/master/flatpak/com.rustdesk.RustDesk.metainfo.xml -o ./content/apps/rustdesk/com.rustdesk.RustDesk.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.kapsa.drive/refs/heads/master/io.kapsa.drive.metainfo.xml -o ./content/apps/s3drive/io.kapsa.drive.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/saber-notes/saber/refs/heads/main/flatpak/com.adilhanney.saber.metainfo.xml -o ./content/apps/saber/com.adilhanney.saber.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/C0rn3j/sc-controller/refs/heads/main/packaging/io.github.c0rn3j.sc-controller.metainfo.xml -o ./content/apps/sc-controller/io.github.c0rn3j.sc-controller.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/scribusproject/scribus/refs/heads/master/scribus.appdata.xml.in -o ./content/apps/scribus/org.scribus.Scribus.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/network.loki.Session/refs/heads/master/network.loki.Session.metainfo.xml -o ./content/apps/session/network.loki.Session.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/mltframework/shotcut/refs/heads/master/packaging/linux/org.shotcut.Shotcut.metainfo.xml.in -o ./content/apps/shotcut/org.shotcut.Shotcut.metainfo.xml &
