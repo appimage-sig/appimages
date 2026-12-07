@@ -128,6 +128,7 @@ curl -sL https://raw.githubusercontent.com/flathub/com.notesnook.Notesnook/refs/
 curl -sL https://raw.githubusercontent.com/nukeop/nuclear/refs/heads/master/packages/player/src-tauri/resources/com.nuclearplayer.Nuclear.metainfo.xml -o ./content/apps/nuclear/com.nuclearplayer.Nuclear.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/Syllo/nvtop/refs/heads/master/desktop/nvtop.metainfo.xml.in -o ./content/apps/nvtop/io.github.syllo.nvtop.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/md.obsidian.Obsidian/refs/heads/master/md.obsidian.Obsidian.metainfo.xml -o ./content/apps/obsidian/md.obsidian.Obsidian.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/omikuji-launcher/omikuji/refs/heads/master/packaging/io.github.reakjra.omikuji.metainfo.xml -o ./content/apps/omikuji/io.github.reakjra.omikuji.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/OneKeePass/desktop/refs/heads/main/linux/com.onekeepass.OneKeePass.metainfo.xml -o ./content/apps/onekeepass/com.onekeepass.OneKeePass.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/so.onekey.Wallet/refs/heads/master/so.onekey.Wallet.metainfo.xml -o ./content/apps/onekey/so.onekey.Wallet.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/refs/heads/master/org.onlyoffice.desktopeditors.metainfo.xml -o ./content/apps/onlyoffice/org.onlyoffice.desktopeditors.metainfo.xml &

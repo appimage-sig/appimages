@@ -44,6 +44,7 @@
   <name xml:lang="sv">Digikam</name>
   <name xml:lang="tr">digiKam</name>
   <name xml:lang="uk">digiKam</name>
+  <name xml:lang="uz">digiKam</name>
   <name xml:lang="zh-CN">digiKam</name>
   <name xml:lang="zh-TW">digiKam</name>
   <summary>Photo Management Program</summary>
@@ -85,6 +86,7 @@
   <summary xml:lang="tr">Fotoğraf Yönetimi Programı</summary>
   <summary xml:lang="ug">سۈرەت باشقۇرۇش پىروگراممىسى</summary>
   <summary xml:lang="uk">Програма для керування фотографіями</summary>
+  <summary xml:lang="uz">Fotolarni boşqariş dasturi</summary>
   <summary xml:lang="zh-CN">照片管理程序</summary>
   <summary xml:lang="zh-TW">圖片管理程式</summary>
   <description>
@@ -127,6 +129,7 @@
     <p xml:lang="sv">Digikam är ett avancerat digitalt fotohanteringsprogram med öppen källkod som kör på Linux, Windows och MacOS. Programmet tillhandahåller en omfattande verktygsuppsättning för att importera, hantera, redigera och dela foton och obehandlade filer. Du kan använda Digikams importmöjligheter för att enkelt överföra foton, obehandlade filer och videor direkt från din kamera eller externa lagringsenheter (SD-kort, USB-minnen, etc.). Programmet låter dig anpassa importinställningar och regler som behandlar och organiserar importerade objekt i farten.</p>
     <p xml:lang="tr">digiKam, Linux, Windows ve macOS üzerinde çalışan gelişmiş bir açık kaynaklı sayısal fotoğraf yönetimi uygulamasıdır. Uygulama, fotoğrafları ve ham dosyaları içe aktarmak, yönetmek, düzenlemek ve paylaşmak için kapsamlı bir araç kümesi sağlar. Fotoğrafları, ham dosyaları ve videoları doğrudan kameranızdan ve dış depolama aygıtlarından (SD kartlar, USB diskler, vb.) kolayca aktarmak için digiKam’in içe aktarma özelliklerini kullanabilirsiniz. Uygulama, içe aktarılan ögeleri anında işleyen ve düzenleyen içe aktarma ayarlarını ve kurallarını yapılandırmanıza olanak tanır.</p>
     <p xml:lang="uk">digiKam — програма для керування цифровими фотографіями із відкритим кодом і широкими можливостями. Програмою можна скористатися у Linux, Windows та MacOS. У програмі передбачено повний набір інструментів для імпортування, керування, редагування та оприлюднення фотографій та файлів цифрових негативів. Ви можете скористатися можливостями digiKam з імпортування для спрощення передавання фотографій, файлів цифрових негативів та відео безпосередньо з камери або зовнішніх пристроїв для зберігання даних (карток SD, дисків USB тощо). У програмі передбачено можливість налаштовування параметрів імпортування та правил динамічної обробки та упорядковування імпортованих записів.</p>
+    <p xml:lang="uz">digiKam — Linux, Windows va macOS'da işlaydigan ilğor oçiq kodli raqamli fotolarni boşqariş ilovasi. U kamera va taşqi saqlagiçlardan (SD-karta, USB disklar) fotolar, RAW fayllar va videolarni import qiliş, boşqariş, tahrirlaş va ulaşiş uçun töliq vositalar töplamini taqdim etadi.</p>
     <p xml:lang="zh-CN">digiKam 是一款功能先进的自由开源数字照片管理程序，包含了对照片和 RAW 图像文件进行导入、管理、编辑和分享的全套工具。它支持 Linux、Windows 和 macOS。您可以使用 digiKam 的导入功能从数码相机或者外部存储设备 (SD 卡、U 盘等) 向本机传输照片、RAW 图像文件和视频，操作简单轻松。你还可以随时配置导入选项，为已导入的照片更改处理和整理规则。</p>
     <p xml:lang="zh-TW">digiKam 是一個進階的開源數位相片管理應用程式，支援 Linux、Windows 及 MacOS。它提供匯入、管理、編輯或分享相片與 RAW 檔案的全套的工具。您可以使用 digiKam 的匯入功能來從相機和外部儲存裝置（像是 SD 卡或隨身碟等等）輕鬆傳輸相片。digiKam 讓您可以調整匯入設定以及在匯入階段即處理並整理項目的規則。</p>
     <p>
@@ -166,6 +169,7 @@
     <p xml:lang="sv">Digikam organiserar foton, obehandlade filer och videor i album. Men programmet erbjuder också kraftfulla verktyg för etikettering som låter dig tilldela etiketter, betyg och beteckningar till foton och obehandlade filer. Du kan sedan använda filtreringsfunktionerna för att snabbt hitta objekt som motsvarar specifika kriterier.</p>
     <p xml:lang="tr">digiKam fotoğrafları, ham dosyaları ve videoları albümler olarak düzenler. Ancak uygulama, fotoğraflara ve ham dosyalara künyeler, derecelendirmeler ve etiketler atamanıza izin veren güçlü künyeleme araçlarına da sahiptir. Ardından, belirli kriterlere uyan ögeleri hızlı bir şekilde bulmak için süzme işlevini kullanabilirsiniz.</p>
     <p xml:lang="uk">У digiKam фотографії, файли цифрових негативів та відео упорядковуються за альбомами. Але, крім того, у програмі передбачено потужні засоби встановлення міток, за допомогою яких ви можете призначати мітки, оцінки та позначки для фотографій і файлів цифрових негативів. Далі, можна скористатися функціональними можливостями з фільтрування для швидкого пошуку записів, які відповідають певним критеріям.</p>
+    <p xml:lang="uz">digiKam fotolar, RAW fayllar va videolarni albomlarga tartiblaydi, şuningdek teglar, reytinglar va yorliqlar biriktiriş hamda tezkor filtrlaş imkonini beradi.</p>
     <p xml:lang="zh-CN">digiKam 可以将照片、RAW 图像文件和视频整理成相册。它还带有功能强大的标签工具，您可以对照片和 RAW 图像文件指定标签、进行评分和附加标记，并按照这些条件进行过滤，快速查找符合条件的项目。</p>
     <p xml:lang="zh-TW">digiKam 將相片、RAW 檔案與影片整理於「相簿」當中。digiKam 同時也提供強大的標籤功能，讓您為相片與 RAW 檔案指定標籤、評分、旗標等等。指定後您可以用過濾功能來快速找到符合特定條件的項目。</p>
     <p>
@@ -198,6 +202,7 @@
     <p xml:lang="sv">Förutom filtreringsfunktionaliteten, tillhandahåller Digikam kraftfulla sökmöjligheter som låter dig söka i fotobiblioteket med ett stort antal olika kriterier. Du kan söka efter foton enligt etiketter, beteckningar, data, plats och till och med specifika EXIF-, IPTC- eller XMP-metadata. Du kan också kombinera olika kriterier för mer avancerade sökningar. Digikam förlitar sig på biblioteket Exiv2 och ExifTool för att hantera innehållet i metadatataggar från filer för att fylla i fotobiblioteket.</p>
     <p xml:lang="tr">Süzme işlevine ek olarak, digiKam, fotoğraf kitaplığında çok çeşitli kriterlere göre arama yapmanızı sağlayan güçlü arama özelliklerine sahiptir. Fotoğrafları künyelere, etiketlere, derecelendirmeye, verilere, konuma ve hatta belirli EXIF, IPTC veya XMP üst verisine göre arayabilirsiniz. Daha gelişmiş aramalar için birkaç kriteri de birleştirebilirsiniz. digiKam, fotoğraf kitaplığını doldurmak için dosyalardan üst veri etiketi içeriklerini işlemede Exiv2 kitaplığını ve ExifTool aracını kullanır.</p>
     <p xml:lang="uk">Окрім функціональних можливостей із фільтрування, у digiKam передбачено потужні можливості з пошуку, за допомогою яких ви можете виконувати пошук у фотобібліотеці за широким діапазоном критеріїв. Ви можете шукати фотографії за мітками, позначками, оцінками, даними, місцем зйомки і навіть певними метаданими EXIF, IPTC або XMP. Ви також можете поєднувати декілька критеріїв, створюючи складні пошуки. Для обробки вмісту міток метаданих з файлів і заповнення даних фотобібліотеки у digiKam використано бібліотеку Exiv2 та ExifTool.</p>
+    <p xml:lang="uz">Filtrlaşdan taşqari, digiKam teglar, yorliqlar, reyting, sana, joylaşuv va EXIF, IPTC yoki XMP meta-maʼlumotlari böyiça kuçli qidiruv imkoniyatlariga ega.</p>
     <p xml:lang="zh-CN">除了过滤功能外，digiKam 还内建了强大的搜索功能。您可以使用各种条件来对照片库中的内容进行搜索，如标签、标记、评价、数据、地理位置，甚至特定的 EXIF、IPTC 或者 XMP 元数据。您还可以合并使用多个条件来进行更加深入的搜索。digiKam 通过 Exiv2 和 ExifTool 程序库来处理来自文件元数据的标签内容，并将它们整合到照片库中。</p>
     <p xml:lang="zh-TW">除了過濾功能以外，digiKam 也提供強大的搜尋能力，讓您利用非常多的可用條件來搜尋整個相片庫。您可以依標籤、旗標、評分、資料、位置來搜尋相片，或甚至利用指定的 EXIF、IPTC 或 XMP 中繼資料。您也可以併用多個條件來進行更進階的搜尋。digiKam 依賴 Exiv2 函式庫和 ExifTool 來處理來自檔案的標籤中繼資料並填入相片庫。</p>
     <p>
@@ -237,6 +242,7 @@
     <p xml:lang="sv">Digikam kan hantera obehandlade filer, och programmet använder det utmärkta biblioteket LibRaw för att avkoda obehandlade filer. Biblioteket underhålls aktivt och uppdateras regelbundet för att  inkludera stöd för de senaste kameramodellerna. Digikam kan också hantera videofiler i katalogiseringssyfte, och programmet använder biblioteket FFmpeg för att extrahera metadata och spela upp media.</p>
     <p xml:lang="tr">digiKam ham dosyaları işleyebilir ve uygulama, ham dosyaların kodunu çözmek için mükemmel LibRaw kitaplığını kullanır. Kitaplığın bakımı etkin olarak yapılır ve en yeni kamera modelleri için destek içerecek şekilde düzenli olarak güncellenir. digiKam ayrıca video dosyalarını kataloglama amacıyla yönetebilir ve uygulama, üst veriyi çıkarmak ve ortam oynatmak için hem FFmpeg arka uçlarını kullanır.</p>
     <p xml:lang="uk">digiKam може працювати із файлами цифрових негативів. Програма використовує чудову бібліотеку LibRaw для декодування файлів цифрових негативів. Ця бібліотека активно розвивається і регулярно оновлюється з метою включення підтримки найсвіжіших моделей цифрових фотоапаратів. Крім того, digiKam може керувати відеофайлами з метою їхньої каталогізації. Програма використовує поєднання модулі обробки FFmpeg для видобування метаданих та відтворення відео.</p>
+    <p xml:lang="uz">digiKam RAW fayllarni dekodlaş uçun LibRaw kutubxonasidan, videolardan meta-maʼlumot ajratib oliş va ijro etiş uçun esa FFmpeg'dan foydalanadi.</p>
     <p xml:lang="zh-CN">digiKam 可以处理 RAW 图像文件，它通过功能强大的 LibRaw 程序库来对 RAW 图像文件进行解码。该程序库的开发工作相当活跃，它会定期更新以支持最新型号的数码相机。digiKam 也支持对视频文件进行编目管理，它通过 FFmpeg 后端程序来提取媒体的元数据并播放它们。</p>
     <p>
         The application provides a comprehensive set of editing tools. This includes basic tools for adjusting colors, cropping, and sharpening
@@ -268,6 +274,7 @@
     <p xml:lang="sv">Programmet tillhandahåller en omfattande uppsättning redigeringsverktyg. Det inkluderar grundverktyg för att justera färger, beskära och förbättra skärpa samt avancerade verktyg för kurvjustering, panoramasammanställning, med mera. Ett specialverktyg baserat på biblioteket Lensfun tillåter att linskorrektion automatiskt utförs för bilder. Det berömda Gmic Qt-insticksprogrammet finns också tillgängligt med mer än 600 filter för att utöka din kreativitet. Alla redigeringsåtgärder i Digikam är versionsstyrda.</p>
     <p xml:lang="tr">Uygulama, kapsamlı bir düzenleme araçları kümesi sağlar. Bu, renkleri ayarlamak, kırpmak ve keskinleştirmek için temel araçların yanı sıra eğri ayarı, panorama dikişi ve çok daha fazlası için gelişmiş araçları içerir. Lensfun kitaplığına dayalı özel bir araç, lens düzeltmelerinin görsellere kendiliğinden uygulanmasına izin verir. Ünlü Gmic-Qt eklentisi, yaratıcılığınızı genişletmek için 600’den fazla süzgeçle birlikte sunulmaktadır. digiKam’deki tüm düzenleme işlemleri sürümlüdür.</p>
     <p xml:lang="uk">Програма постачається із повним набором засобів для редагування. До цього набору включено інструменти для коригування кольорів, обрізання та збільшення різкості зображення, а також профільні інструменти для коригування кривих, створення панорам тощо. За допомогою спеціального інструмента, заснованого на бібліотеці Lensfun, можна автоматично застосовувати виправлення викривлень, які спричинено оптичними недоліками об'єктива. Також можна скористатися відомим додатком Gmic-Qt із понад 600 фільтрів, які розширять ваші творчі можливості. Усі дії з редагування у digiKam розподілено за версіями зображення.</p>
+    <p xml:lang="uz">Ilova ranglarni sozlaş, qirqiş, aniqlikni oşiriş, egri çiziqlar, panorama tiklaş, Lensfun tuzatişlari va 600 dan ortiq filtrli Gmic-Qt plaginini öz içiga olgan keng tahrirlaş vositalarini taqdim etadi.</p>
     <p xml:lang="zh-CN">digiKam 还提供了一整套功能丰富的编辑工具。其中既包含调整颜色、裁剪和锐化等基本工具，还包含调整曲线、全景缝合等高级工具。此外还有基于 Lensfun 程序库开发的自动镜头畸变校正工具、通过捆绑 Gmic-Qt 插件以提供超过 600 种滤镜助您施展创意。所有编辑操作均支持版本管理。</p>
     <p>
         Extended functionality in digiKam is implemented via a set of tools based of plugins mechanism (named DPlugins for digiKam Plugins).
@@ -305,6 +312,7 @@
     <p xml:lang="sv">Utökad funktionalitet i Digikam implementeras via en uppsättning verktyg baserat på insticksmekanismen (benämnda DPlugins). Insticksprogram kan skrivas för att importera och exportera innehåll till webbtjänster på nätet, lägga till nya funktioner för att redigera bilder och för att behandla foton i bakgrunden.</p>
     <p xml:lang="tr">digiKam’daki genişletilmiş işlevsellik, eklenti mekanizmasına dayalı bir dizi araç aracılığıyla uygulanır (digiKam Eklentileri için DPlugins olarak adlandırılır). Uzak web hizmetlerine içerik almak ve vermek, görseli düzenlemek için yeni özellikler eklemek ve fotoğrafları toplu işlemek için eklentiler yazılabilir.</p>
     <p xml:lang="uk">Додаткові функціональні можливості digiKam реалізовано у форматі набору засобів на основі механізмів додатків (які називаються DPlugin, тобто додатки (Plugin) digiKam). Ви самі можете створювати додатки для імпортування та експортування даних на віддалені вебслужби, додавати нові можливості для редагування зображень та пакетної обробки фотографій.</p>
+    <p xml:lang="uz">digiKam'ning kengaytirilgan imkoniyatlari DPlugins mexanizmi orqali amalga oşirilib, masofaviy veb-xizmatlarga import/eksport va ommaviy qayta işlaş imkonini beradi.</p>
     <p xml:lang="zh-CN">digiKam 支持通过插件来扩展其功能 。digiKam 插件又称 DPlugins 工具，它们可以让您将内容导入/导出到各种在线服务，还可以带来图像编辑和批处理的更多功能。</p>
     <p>Features:</p>
     <p xml:lang="ar">الميزات:</p>
@@ -348,6 +356,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -389,6 +398,7 @@
       <li xml:lang="sv">Organisation av foton i album och delalbum (med stöd för etiketter och kommentarer)</li>
       <li xml:lang="tr">Albümlerdeki ve alt albümlerdeki fotoğrafların düzenlenmesi (künyeler ve açıklama desteği ile)</li>
       <li xml:lang="uk">упорядковування фотографій за альбомами і підальбомами з підтримкою міток та коментарів;</li>
+      <li xml:lang="uz">Fotolarni albom va kiçik albomlarga tartiblaş (teglar va izohlar bilan)</li>
       <li xml:lang="zh-CN">在相册和子相册中组织照片 (支持标签和注释)</li>
       <li>Support for Exif, Iptc, Xmp, Makernotes</li>
       <li xml:lang="ar">دعم Exif و Iptc و Xmp و Makernotes</li>
@@ -428,6 +438,7 @@
       <li xml:lang="sv">Stöd för EXIF, IPTC, XMP, tillverkaranteckningar</li>
       <li xml:lang="tr">Exif, Iptc, Xmp, Makernotes desteği</li>
       <li xml:lang="uk">підтримка Exif, Iptc, Xmp, Makernotes;</li>
+      <li xml:lang="uz">Exif, IPTC, XMP, Makernotes qöllab-quvvatlovi</li>
       <li xml:lang="zh-CN">支持 EXIF、IPTC、XMP、Makernotes</li>
       <li xml:lang="zh-TW">支援 EXIF、IPTC、XMP 和 Makernotes</li>
       <li>SQLite or MariaDB powered storage for the album contents and its metadata with advanced search tools</li>
@@ -451,6 +462,7 @@
       <li xml:lang="sv">Lagring driven av SQLite eller MariaDB för album och deras metadata med avancerade sökverktyg</li>
       <li xml:lang="tr">Albüm içeriği ve üst veri için gelişmiş arama araçlarıyla SQLite veya MariaDB destekli depolama</li>
       <li xml:lang="uk">Сховище даних на основі SQLite або MariaDB для вмісту альбомів та метаданих із розширеними можливостями пошуку;</li>
+      <li xml:lang="uz">Ilğor qidiruv vositalari bilan albom va meta-maʼlumotlarni SQLite yoki MariaDB'da saqlaş</li>
       <li xml:lang="zh-CN">通过 SQLite 或 MariaDB 为保存的相册内容及其元数据提供高级搜索工具</li>
       <li>Support for filtering and sorting albums</li>
       <li xml:lang="ar">دعم ترشيح الألبومات وفرزها</li>
@@ -490,6 +502,7 @@
       <li xml:lang="sv">Stöd för filtrering och sortering av album</li>
       <li xml:lang="tr">Albümleri sıralama ve süzme desteği</li>
       <li xml:lang="uk">підтримка фільтрування та упорядковування альбомів;</li>
+      <li xml:lang="uz">Albomlarni filtrlaş va saralaşni qöllab-quvvatlaş</li>
       <li xml:lang="zh-CN">支持对相册进行过滤和排序</li>
       <li xml:lang="zh-TW">支援篩選和排序相簿</li>
       <li>Import from more than 1100 digital camera devices</li>
@@ -530,6 +543,7 @@
       <li xml:lang="sv">Import från mer än 1100 digitalkameror</li>
       <li xml:lang="tr">1100’den fazla sayısal kameradan içe aktarma</li>
       <li xml:lang="uk">можливість імпортування даних з понад 1100 цифрових фотоапаратів;</li>
+      <li xml:lang="uz">1100 dan ortiq raqamli kamera qurilmalaridan import qiliş</li>
       <li xml:lang="zh-CN">支持从 1100 多款数码相机设备导入照片</li>
       <li xml:lang="zh-TW">能從超過 1100 個數位相機裝置匯入</li>
       <li>Support for more than 900 RAW format pictures</li>
@@ -569,6 +583,7 @@
       <li xml:lang="sv">Stöd för 900 obehandlade bildformat</li>
       <li xml:lang="tr">900’den fazla RAW biçimi resim desteği</li>
       <li xml:lang="uk">підтримка понад 900 форматів цифрових негативів (RAW);</li>
+      <li xml:lang="uz">900 dan ortiq RAW formatidagi rasmlarni qöllab-quvvatlaş</li>
       <li xml:lang="zh-CN">支持超过 900 种 RAW 图像格式</li>
       <li xml:lang="zh-TW">支援超過 900 個 RAW 格式圖片</li>
       <li>Light Table to compare photo side by side</li>
@@ -608,6 +623,7 @@
       <li xml:lang="sv">Ljusbord för att jämföra foton sida vid sida</li>
       <li xml:lang="tr">Fotoğrafları yan yana karşılaştırmak için Light Table aracı</li>
       <li xml:lang="uk">стіл із підсвічуванням для порівняння фотографій;</li>
+      <li xml:lang="uz">Fotolarni yonma-yon soliştiriş uçun yoruğlik stoli</li>
       <li xml:lang="zh-CN">提供了用于并排比较照片的多图对比工具</li>
       <li xml:lang="zh-TW">並排比對相片用的光桌</li>
       <li>Extended features using extra tools</li>
@@ -647,6 +663,7 @@
       <li xml:lang="sv">Utökade funktioner med användning av extra verktyg</li>
       <li xml:lang="tr">Ek araçlar kullanan genişletilmiş özellikler</li>
       <li xml:lang="uk">розширення можливостей за допомогою додаткових інструментів;</li>
+      <li xml:lang="uz">Qöşimça vositalar yordamida kengaytirilgan imkoniyatlar</li>
       <li xml:lang="zh-CN">通过插件扩展额外功能</li>
       <li xml:lang="zh-TW">使用延伸工具得到延伸功能</li>
       <li>Share your photos using HTML or publishing them to remote web services</li>
@@ -686,6 +703,7 @@
       <li xml:lang="sv">Dela foton genom att använda HTML eller publicera dem på webbtjänster</li>
       <li xml:lang="tr">Fotoğraflarınızı HTML kullanarak paylaşın veya uzak web hizmetlerine yayımlayın</li>
       <li xml:lang="uk">можливість оприлюднення фотографій на віддалених службах у інтернеті;</li>
+      <li xml:lang="uz">Fotolaringizni HTML orqali ulaşiş yoki masofaviy veb-xizmatlarga joylaş</li>
       <li xml:lang="zh-CN">使用 HTML 共享照片，或者将其发布到远程 WEB 服务</li>
       <li xml:lang="zh-TW">使用 HTML 分享圖片或將圖片發布到遠端網路服務</li>
       <li>Image editor included with advanced tools to fix photo quickly</li>
@@ -725,6 +743,7 @@
       <li xml:lang="sv">Bildeditor med avancerade funktioner ingår för att snabbt förbättra foton</li>
       <li xml:lang="tr">Fotoğrafları hızlıca düzeltmek için gelişmiş araçlar içeren görsel düzenleyici</li>
       <li xml:lang="uk">редактор зображень із додатковими можливостями для швидкого виправлення фотографій;</li>
+      <li xml:lang="uz">Fotolarni tez tuzatiş uçun ilğor vositalarga ega rasm muharriri</li>
       <li xml:lang="zh-CN">图像编辑器提供了用于快速修复照片的各种高级工具</li>
       <li xml:lang="zh-TW">包含進階工具的圖片編輯器以快速修復圖片</li>
     </ul>
@@ -769,6 +788,7 @@
       <caption xml:lang="sv">Digikams köhantering för bakgrundsbehandling</caption>
       <caption xml:lang="tr">digiKam Sıralı Toplu İş Yöneticisi</caption>
       <caption xml:lang="uk">Керування чергою пакетної обробки digiKam</caption>
+      <caption xml:lang="uz">digiKam ommaviy navbat boşqaruvçisi</caption>
       <caption xml:lang="zh-CN">digiKam 批处理管理器</caption>
       <caption xml:lang="zh-TW">digiKam 批次佇列管理器</caption>
       <image>https://www.digikam.org/img/content/about/overview_bqm.webp</image>
@@ -808,6 +828,7 @@
       <caption xml:lang="sv">Digikams  bildeditor</caption>
       <caption xml:lang="tr">digiKam Görsel Düzenleyici</caption>
       <caption xml:lang="uk">Редактор зображень digiKam</caption>
+      <caption xml:lang="uz">digiKam rasm muharriri</caption>
       <caption xml:lang="zh-CN">digiKam 图像编辑器</caption>
       <caption xml:lang="zh-TW">digiKam 影像編輯器</caption>
       <image>https://www.digikam.org/img/content/about/overview_imageeditor.webp</image>
@@ -847,6 +868,7 @@
       <caption xml:lang="sv">Digikams import från kamera</caption>
       <caption xml:lang="tr">digiKam Kameradan İçe Aktar</caption>
       <caption xml:lang="uk">Імпортування з камери у digiKam</caption>
+      <caption xml:lang="uz">digiKam kameradan import</caption>
       <caption xml:lang="zh-CN">digiKam 导入相机照片</caption>
       <caption xml:lang="zh-TW">digiKam 從相機匯入</caption>
       <image>https://www.digikam.org/img/content/about/overview_import.webp</image>
@@ -886,6 +908,7 @@
       <caption xml:lang="sv">Digikams ljusbord</caption>
       <caption xml:lang="tr">digiKam Light Table</caption>
       <caption xml:lang="uk">Стіл із підсвічуванням digiKam</caption>
+      <caption xml:lang="uz">digiKam yoruğlik stoli</caption>
       <caption xml:lang="zh-CN">digiKam 多图对比工具</caption>
       <caption xml:lang="zh-TW">digiKam 光桌</caption>
       <image>https://www.digikam.org/img/content/about/overview_lighttable.webp</image>
@@ -925,6 +948,7 @@
       <caption xml:lang="sv">Digikams etikettvy</caption>
       <caption xml:lang="tr">digiKam Künyeler Görünümü</caption>
       <caption xml:lang="uk">Панель перегляду міток digiKam</caption>
+      <caption xml:lang="uz">digiKam teglar körinişi</caption>
       <caption xml:lang="zh-CN">digiKam 标签视图</caption>
       <caption xml:lang="zh-TW">digiKam 標籤檢視</caption>
       <image>https://www.digikam.org/img/content/about/overview_tagsview.webp</image>
@@ -1061,6 +1085,7 @@
   <developer_name xml:lang="sv">Digikam-gruppen</developer_name>
   <developer_name xml:lang="tr">digiKam Takımı</developer_name>
   <developer_name xml:lang="uk">Команда digiKam</developer_name>
+  <developer_name xml:lang="uz">digiKam jamoasi</developer_name>
   <developer_name xml:lang="zh-CN">digiKam 开发团队</developer_name>
   <developer_name xml:lang="zh-TW">digiKam 團隊</developer_name>
   <project_group>KDE</project_group>
