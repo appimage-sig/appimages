@@ -80,6 +80,7 @@
   - [ ] [QTractor](https://sourceforge.net/projects/qtractor/files/latest/download)
   - [ ] [Quiet](https://github.com/TryQuiet/quiet/releases/)
   - [ ] [Rambox](https://github.com/ramboxapp/download/)
+  - [ ] [RED](https://github.com/keshavbhatt/red)
   - [ ] [Remnote](https://download2.remnote.io/remnote-desktop2/RemNote-1.23.3.AppImage)
   - [ ] [Requestly](https://github.com/requestly/requestly-desktop-app)
   - [ ] [Retrom](https://github.com/JMBeresford/retrom/)
