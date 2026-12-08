@@ -6,7 +6,7 @@ authors = ["Los Broxas"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tool", "Game launcher"]
+tags = ["Gaming tool", "Game launcher", "Epic Games", "Steam"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["MIT"]

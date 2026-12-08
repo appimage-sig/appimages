@@ -6,7 +6,7 @@ authors = ["Heroic Games Launcher Authors"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tools", "Game Launcher"]
+tags = ["Gaming tool", "Game Launcher", "Epic Games", "Steam", "GOG", "Zoom Platform", "Itch.io", "Amazon"]
 frameworks = ["Electron"]
 architectures = ["x86_64", "arm64"]
 license = ["GPL-3.0"]

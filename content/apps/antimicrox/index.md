@@ -6,7 +6,7 @@ authors = ["AntiMicroX Authors"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tools","Gamepad", "Gaming controllers"]
+tags = ["Gaming tool","Gamepad", "Gaming controllers"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]
 license = ["GPL-3.0"]

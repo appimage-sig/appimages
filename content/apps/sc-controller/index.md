@@ -6,7 +6,7 @@ authors = ["Martin Rys"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tools"]
+tags = ["Gaming tool"]
 frameworks = ["GTK4"]
 architectures = ["x86_64", "arm64"]
 license = ["GPL-2.0"]

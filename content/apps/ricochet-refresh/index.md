@@ -6,7 +6,7 @@ authors = ["Blueprint for Free Speech"]
 
 [taxonomies]
 categories = ["Network"]
-tags = ["Messenger", "Censorship-resistance software"]
+tags = ["Messenger", "Tor"]
 frameworks = ["Qt5"]
 architectures = ["x86_64", "x86"]
 license = ["BSD-3-Clause"]

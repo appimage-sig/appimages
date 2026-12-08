@@ -6,7 +6,7 @@ authors = ["Overwolf"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tools", "Mod marketplace" ]
+tags = ["Gaming tool", "Mod marketplace" ]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["EULA"]

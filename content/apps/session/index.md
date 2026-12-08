@@ -1,12 +1,12 @@
 +++
 title = "Session"
-description = "Session Desktop - Onion routing based messenger."
+description = "Session Desktop - A Decentralized, Onion Routed, Private Messenger"
 date = "2026-11-16T23:45:18Z"
 authors = ["The Oxen Project"]
 
 [taxonomies]
 categories = ["Network"]
-tags = ["Messenger", "Censorship-resistance software", "Cross-platform software"]
+tags = ["Messenger", "Oxen blockchain", "Cross-platform software"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["GPL-3.0"]
