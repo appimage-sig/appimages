@@ -1,7 +1,7 @@
 +++
 title = "FreeCAD"
 description = "FreeCAD is a general purpose Open Source 3D CAD/MCAD/CAx/CAE/PLM modeler"
-date = "2026-09-28T16:30:45Z"
+date = "2026-12-03T16:24:02Z"
 authors = ["The FreeCAD Team"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://www.freecad.org/sponsor.php"
 translations = "https://crowdin.com/project/freecad"
 screenshots = "https://raw.githubusercontent.com/FreeCAD/FreeCAD/refs/heads/main/.github/images/partdesign.jpg"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/freecad/index.md"
-install_x86_64 = "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-x86_64-py311.AppImage"
-install_arm64 = "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Linux-aarch64-py311.AppImage"
+install_x86_64 = "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-x86_64.AppImage"
+install_arm64 = "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-aarch64.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Beekeeper Studio"
 description = "Beekeeper Studio is a cross-platform SQL editor and database manager"
-date = "2026-11-30T16:56:25Z"
+date = "2026-12-03T20:53:24Z"
 authors = ["Matthew Rathbone"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ bugtracker = "https://github.com/beekeeper-studio/beekeeper-studio/issues"
 donations = "https://github.com/sponsors/beekeeper-studio"
 screenshots = "https://user-images.githubusercontent.com/279769/203650152-4a34af1f-8a38-47cf-a273-d34d1c84feeb.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/beekeeper-studio/index.md"
-install_x86_64 = "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.AppImage"
-install_arm64 = "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.AppImage"
+install_x86_64 = "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.AppImage"
+install_arm64 = "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.AppImage"
 +++

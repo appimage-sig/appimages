@@ -1,7 +1,7 @@
 +++
 title = "sc-controller"
 description = "User-mode driver, mapper, and GTK 4 based GUI for game controllers"
-date = "2026-11-24T10:43:04Z"
+date = "2026-11-24T19:58:19Z"
 authors = ["Martin Rys"]
 
 [taxonomies]

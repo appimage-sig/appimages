@@ -1,7 +1,7 @@
 +++
 title = "Omikuji"
 description = "QtQuick based game launcher for Linux"
-date = "2026-12-01T05:45:00Z"
+date = "2026-12-09T01:59:56Z"
 authors = ["reakjra"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = ""
 translations = "https://hosted.weblate.org/projects/omikuji/omikuji/"
 screenshots = "https://github.com/omikuji-launcher/omikuji/blob/master/docs/screenshots/main_library.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/omikuji/index.md"
-install_x86_64 = "https://github.com/omikuji-launcher/omikuji/releases/download/v0.22.0/Omikuji-v0.22.0-anylinux-x86_64.AppImage"
+install_x86_64 = "https://github.com/omikuji-launcher/omikuji/releases/download/v0.23.0/Omikuji-v0.23.0-anylinux-x86_64.AppImage"
 +++

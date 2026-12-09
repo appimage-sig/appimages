@@ -1,7 +1,7 @@
 +++
 title = "AppFlowy"
 description = "Open-source alternative to Notion. You are in charge of your data and customizations"
-date = "2026-11-15T02:51:07Z"
+date = "2026-12-06T12:56:40Z"
 authors = ["AppFlowy"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://ko-fi.com/appflowy"
 translations = "https://fink.inlang.com/github.com/AppFlowy-IO/AppFlowy"
 screenshots = "https://raw.githubusercontent.com/AppFlowy-IO/appflowy/main/doc/imgs/welcome.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/appflowy/index.md"
-install_x86_64 = "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-linux-x86_64.AppImage"
+install_x86_64 = "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "RustDesk"
 description = "An open-source remote desktop, and alternative to TeamViewer"
-date = "2026-11-09T10:25:45Z"
+date = "2026-12-08T12:39:42Z"
 authors = ["RustDesk"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/rustdesk"
 translations = "https://github.com/rustdesk/rustdesk/tree/master/src/lang"
 bugtracker = "https://github.com/rustdesk/rustdesk/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/rustdesk/index.md"
-install_x86_64 = "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.AppImage"
-install_arm64 = "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.AppImage"
+install_x86_64 = "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.AppImage"
+install_arm64 = "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.AppImage"
 +++

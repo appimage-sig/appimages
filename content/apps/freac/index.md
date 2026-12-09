@@ -1,7 +1,7 @@
 +++
 title = "Freac"
 description = "Free and open source audio converter"
-date = "2026-11-29T19:39:28Z"
+date = "2026-12-06T19:38:39Z"
 authors = ["Robert Kausch"]
 
 [taxonomies]
@@ -19,7 +19,7 @@ donations = "https://www.freac.org/donate-to-bonkenc-othermenu-34"
 translations = "https://crowdin.com/project/freac"
 screenshots = "https://freac.org/images/freac-linux.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/freac/index.md"
-install_x86_64 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-freebsd-x86_64.AppImage"
+install_x86_64 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-x86_64.AppImage"
 install_arm64 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-freebsd-aarch64.AppImage"
 install_x86 = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-i686.AppImage"
 install_armv7l = "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-linux-armhf.AppImage"

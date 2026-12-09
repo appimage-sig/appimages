@@ -1,7 +1,7 @@
 +++
 title = "Lektra"
 description = "High-performance document and image viewer that prioritizes screen space and control"
-date = "2026-11-28T15:20:00Z"
+date = "2026-11-28T12:18:27Z"
 authors = ["Dheeraj Vittal Shenoy"]
 
 [taxonomies]

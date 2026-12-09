@@ -1,7 +1,7 @@
 +++
 title = "SimpMusic"
 description = "A cross-platform music app using YouTube Music for backend"
-date = "2026-11-27T14:10:00Z"
+date = "2026-11-27T11:05:34Z"
 authors = ["Nguyễn Đức Tuấn Minh"]
 
 [taxonomies]

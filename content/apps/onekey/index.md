@@ -1,7 +1,7 @@
 +++
 title = "OneKey"
 description = "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions"
-date = "2026-11-13T17:35:40Z"
+date = "2026-12-01T14:47:20Z"
 authors = ["OneKey"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ homepage = "https://www.onekey.so"
 repository = "https://github.com/OneKeyHQ/app-monorepo"
 bugtracker = "https://github.com/OneKeyHQ/app-monorepo/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/onekey/index.md"
-install_x86_64 = "https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.7.0/OneKey-Wallet-6.7.0-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.7.0/OneKey-Wallet-6.7.0-linux-arm64.AppImage"
+install_x86_64 = "https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-linux-arm64.AppImage"
 +++

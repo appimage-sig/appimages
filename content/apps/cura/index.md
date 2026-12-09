@@ -1,7 +1,7 @@
 +++
 title = "Cura"
 description = "3D printer / slicing GUI built on top of the Uranium framework"
-date = "2026-11-05T09:53:34Z"
+date = "2026-12-07T15:30:40Z"
 authors = ["Ultimaker"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/Ultimaker"
 translations = "https://github.com/Ultimaker/Cura/wiki/Translating-Cura"
 screenshots = "https://raw.githubusercontent.com/Ultimaker/Cura/main/cura-logo.PNG"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/cura/index.md"
-install_x86_64 = "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-linux-X64.AppImage"
+install_x86_64 = "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-linux-X64.AppImage"
 +++

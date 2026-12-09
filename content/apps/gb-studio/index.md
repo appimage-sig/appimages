@@ -1,7 +1,7 @@
 +++
 title = "GB Studio"
 description = "A quick and easy to use drag and drop retro game creator for your favourite handheld video game system"
-date = "2026-06-22T12:47:36Z"
+date = "2026-12-03T14:25:55Z"
 authors = ["Chris Maltby"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ translations = "https://github.com/chrismaltby/gb-studio/blob/develop/src/lang/R
 screenshots = "https://img.itch.zone/aW1hZ2UvNDA3NTgxLzE2NjA2NDc3LnBuZw==/original/4JNF5q.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/gb-studio/index.md"
 install_x86_64 = "https://github.com/chrismaltby/gb-studio/releases/latest/download/gb-studio-linux.AppImage"
-install_arm64 = "https://github.com/chrismaltby/gb-studio/releases/download/v4.3.2/gb-studio-linux-arm64.AppImage"
+install_arm64 = "https://github.com/chrismaltby/gb-studio/releases/download/v4.3.3/gb-studio-linux-arm64.AppImage"
 +++

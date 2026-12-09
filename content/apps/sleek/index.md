@@ -1,7 +1,7 @@
 +++
 title = "Sleek"
 description = "Open-source (FOSS) todo manager based on the todo.txt syntax"
-date = "2026-10-18T13:19:35Z"
+date = "2026-12-06T09:16:30Z"
 authors = ["Robin Ahle"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ donations = "https://github.com/sponsors/ransome1"
 translations = "https://github.com/ransome1/sleek/tree/main/src/locales"
 bugtracker = "https://github.com/ransome1/sleek/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/sleek/index.md"
-install_x86_64 = "https://github.com/ransome1/sleek/releases/download/v2.1.1/sleek-2.1.1-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/ransome1/sleek/releases/download/v2.1.1/sleek-2.1.1-linux-arm64.AppImage"
+install_x86_64 = "https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-linux-arm64.AppImage"
 +++

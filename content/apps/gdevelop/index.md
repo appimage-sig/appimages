@@ -1,7 +1,7 @@
 +++
 title = "GDevelop"
 description = "Full-featured, no-code, open-source game development software"
-date = "2026-11-04T15:25:19Z"
+date = "2026-12-02T15:22:53Z"
 authors = ["Florian Rival"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ bugtracker = "https://github.com/4ian/GDevelop/issues"
 translations = "https://crowdin.com/project/gdevelop"
 screenshots = "https://raw.githubusercontent.com/4ian/GDevelop/refs/heads/master/newIDE/GDevelop%20screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/gdevelop/index.md"
-install_x86_64 = "https://github.com/4ian/GDevelop/releases/download/v5.6.287/GDevelop-5-5.6.287-arm64.AppImage"
-install_arm64 = "https://github.com/4ian/GDevelop/releases/download/v5.6.287/GDevelop-5-5.6.287-arm64.AppImage"
+install_x86_64 = "https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-arm64.AppImage"
+install_arm64 = "https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-arm64.AppImage"
 +++

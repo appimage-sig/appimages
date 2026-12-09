@@ -1,7 +1,7 @@
 +++
 title = "Logseq"
 description = "A privacy-first, open-source platform for knowledge management and collaboration"
-date = "2026-10-07T14:16:15Z"
+date = "2026-12-04T14:50:27Z"
 authors = ["Logseq"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ translations = "https://github.com/logseq/logseq/blob/master/docs/contributing-t
 screenshots = "https://raw.githubusercontent.com/flathub/com.logseq.Logseq/7b794b7a3fab4ce6d6ec63657ca2334ff40b341e/screenshots/01-intro.png"
 bugtracker = "https://github.com/logseq/logseq/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/logseq/index.md"
-install_x86_64 = "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-x86_64-2.0.2.AppImage"
+install_x86_64 = "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.AppImage"
 +++

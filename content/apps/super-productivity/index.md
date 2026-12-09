@@ -1,7 +1,7 @@
 +++
 title = "superProductivity"
 description = "An advanced todo list app with timeboxing & time tracking capabilities that supports importing tasks from your calendar, Jira, GitHub and others"
-date = "2026-11-28T19:18:25Z"
+date = "2026-12-06T12:45:29Z"
 authors = ["Johannes Millan"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/johannesjo"
 translations = "https://fink.inlang.com/github.com/johannesjo/super-productivity"
 bugtracker = "https://github.com/johannesjo/super-productivity/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/super-productivity/index.md"
-install_x86_64 = "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x86_64.AppImage"
+install_x86_64 = "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x86_64.AppImage"
 +++

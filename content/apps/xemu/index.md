@@ -1,7 +1,7 @@
 +++
 title = "xemu"
 description = "Free and open-source original Xbox game console emulation"
-date = "2026-10-21T21:42:31Z"
+date = "2026-12-05T23:01:09Z"
 authors = ["xemu Project"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ repository = "https://github.com/xemu-project/xemu"
 donations = "https://www.patreon.com/mborgerson"
 bugtracker = "https://github.com/xemu-project/xemu/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/xemu/index.md"
-install_x86_64 = "https://github.com/xemu-project/xemu/releases/download/v0.8.139/xemu-0.8.139-x86_64.AppImage"
-install_arm64 = "https://github.com/xemu-project/xemu/releases/download/v0.8.139/xemu-0.8.139-aarch64.AppImage"
+install_x86_64 = "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-0.8.140-x86_64.AppImage"
+install_arm64 = "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-0.8.140-dbg-aarch64.AppImage"
 +++
