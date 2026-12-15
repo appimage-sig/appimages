@@ -6,7 +6,7 @@ authors = ["reakjra"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tool", "Game launcher", "Epic Games", "Steam", "Amazon", ""]
+tags = ["Gaming tool", "Game launcher", "Epic Games", "Steam", "Amazon"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]
 license = ["GPL-3.0"]
@@ -15,8 +15,7 @@ license = ["GPL-3.0"]
 homepage = "https://omikuji-launcher.github.io/omikuji"
 repository = "https://github.com/omikuji-launcher/omikuji"
 bugtracker = "https://github.com/omikuji-launcher/omikuji/issues"
-donations = ""
-translations = "https://hosted.weblate.org/projects/omikuji/omikuji/"
+translations = "https://hosted.weblate.org/projects/omikuji/omikuji"
 screenshots = "https://github.com/omikuji-launcher/omikuji/blob/master/docs/screenshots/main_library.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/omikuji/index.md"
 install_x86_64 = "https://github.com/omikuji-launcher/omikuji/releases/download/v0.23.0/Omikuji-v0.23.0-anylinux-x86_64.AppImage"

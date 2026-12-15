@@ -1,7 +1,7 @@
 +++
 title = "Sidra"
 description = "A minimal Apple Music desktop clien"
-date = "2026-12-15T112:52:00Z"
+date = "2026-12-15T12:52:00Z"
 authors = ["Martin Wimpress"]
 
 [taxonomies]
