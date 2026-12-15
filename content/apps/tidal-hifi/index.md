@@ -6,7 +6,7 @@ authors = ["Rick van Lieshout"]
 
 [taxonomies]
 categories = ["AudioVideo"]
-tags = ["Music streaming client", "Cross-platform software"]
+tags = ["Music streaming client", "Tidal Client"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["MIT"]
