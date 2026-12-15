@@ -65,7 +65,6 @@
   - [ ] [ScreenArc](https://github.com/tamnguyenvan/screenarc/)
   - [ ] [Seanime](https://github.com/5rahim/seanime)
   - [ ] [Shiru](https://github.com/RockinChaos/Shiru/releases/)
-  - [ ] [Sidra](https://github.com/wimpysworld/sidra)
   - [ ] [Siril](https://free-astro.org/download/Siril-1.2.6-x86_64.AppImage)
   - [ ] [Sklad](https://github.com/Rench321/sklad/)
   - [ ] [Sniffnet](https://github.com/GyulyVGC/sniffnet)
