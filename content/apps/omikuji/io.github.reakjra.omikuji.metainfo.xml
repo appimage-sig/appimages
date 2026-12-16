@@ -24,6 +24,37 @@
     </p>
   </description>
   <releases>
+    <release version="0.23.1" date="2026-12-13">
+      <description>
+        <ul>
+          <li>Added: --silent cli flag</li>
+          <li>Changed: Moved theme settings to theme.toml</li>
+          <li>Fixed: Epic repairs + dlc updates</li>
+          <li>Fixed: GOG updates</li>
+          <li>Fixed: App window opening when closing a game ran through a shortcut</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.23.0" date="2026-12-09">
+      <description>
+        <ul>
+          <li>Playtime editor in game settings</li>
+          <li>Manage found layers dialog in Settings &gt; Components</li>
+          <li>Clear logs button in Settings &gt; About</li>
+          <li>API keys section in Settings &gt; App (SteamGridDB, Steam Web API, GitHub token)</li>
+          <li>Wine-Staging built-in runner source</li>
+          <li>OMIKUJI_ROOT env var for root config files</li>
+          <li>First-run dialog qeustion to use XDG paths</li>
+          <li>Keep downloads queue order</li>
+          <li>Moved config files to ~/.config/omikuji by default</li>
+          <li>Overhauled console mode</li>
+          <li>use game's icon art for Discord RPC</li>
+          <li>Query base game sizes for Epic/GOG (also recalc on DLC selection)</li>
+          <li>Fixed fall back on store art when a game has none for updates</li>
+          <li>Fixed expand template literals for key-value tables on copy-for-steam</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.22.0" date="2026-12-01">
       <description>
         <ul>
@@ -610,36 +641,44 @@
   </branding>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/main_library.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/main_library.png</image>
       <caption>Library</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/edit_page.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/edit_page.png</image>
       <caption>Edit Game</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/epic_games_store.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/epic_games_store.png</image>
       <caption>Epic Games Store</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/epic_games_store_download.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/epic_games_store_download.png</image>
       <caption>Epic Install Dialog</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/gacha_store.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/gacha_store.png</image>
       <caption>Gacha Store</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/gacha_store_download.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/gacha_store_download.png</image>
       <caption>Gacha Install Dialog</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/settings_page_interface.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/settings_page_interface.png</image>
       <caption>Interface Settings</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/0953be35c5b747abb411cf1909999bf90896dca4/docs/screenshots/settings_page_components.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/settings_page_components.png</image>
       <caption>Components Settings</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/console_mode_1.png</image>
+      <caption>Console Mode (Carousel)</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/console_mode_2.png</image>
+      <caption>Console Mode (Store)</caption>
     </screenshot>
   </screenshots>
 

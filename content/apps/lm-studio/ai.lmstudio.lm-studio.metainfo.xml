@@ -43,8 +43,11 @@
     <category>Chat</category>
   </categories>
   <releases>
-    <release version="0.4.30-2" date="2026-12-05">
+    <release version="0.4.31-1" date="2026-12-10">
       <description></description>
+    </release>
+    <release version="0.4.30-2" date="2026-12-05">
+      <description/>
     </release>
     <release version="0.4.29-2" date="2026-11-25">
       <description/>
