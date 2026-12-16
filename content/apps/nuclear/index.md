@@ -1,7 +1,7 @@
 +++
 title = "Nuclear"
 description = "Streaming music player that finds free music for you"
-date = "2026-12-04T14:53:58Z"
+date = "2026-12-13T01:33:26Z"
 authors = ["nukeop"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/nukeop"
 translations = "https://crowdin.com/project/nuclear"
 bugtracker = "https://github.com/nukeop/nuclear/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/nuclear/index.md"
-install_x86_64 = "https://github.com/nukeop/nuclear/releases/download/player%401.58.0/Nuclear_1.58.0_amd64.AppImage"
+install_x86_64 = "https://github.com/nukeop/nuclear/releases/download/player%401.59.0/Nuclear_1.59.0_amd64.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Jitsi Meet"
 description = "Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application."
-date = "2026-10-21T17:12:25Z"
+date = "2026-12-13T18:04:35Z"
 authors = ["Jitsi team"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ repository = "https://github.com/jitsi/jitsi-meet-electron"
 bugtracker = "https://github.com/jitsi/jitsi-meet-electron/issues"
 screenshots = "https://raw.githubusercontent.com/jitsi/jitsi-meet-electron/refs/heads/master/screenshot_linux.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/jitsi-meet/index.md"
-install_x86_64 = "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet-x86_64.AppImage"
-install_arm64 = "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet-arm64.AppImage"
+install_x86_64 = "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-x86_64.AppImage"
+install_arm64 = "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-arm64.AppImage"
 +++

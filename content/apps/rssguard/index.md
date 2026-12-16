@@ -1,7 +1,7 @@
 +++
 title = "RSS Guard"
 description = "Simple RSS/ATOM feed reader"
-date = "2026-11-12T13:34:07Z"
+date = "2026-12-14T09:14:17Z"
 authors = ["Martin Rotter"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/martinrotter"
 translations = "https://crowdin.com/project/rssguard"
 bugtracker = "https://github.com/martinrotter/rssguard/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/rssguard/index.md"
-install_x86_64 = "https://github.com/martinrotter/rssguard/releases/download/5.3.0/rssguard-5.3.0-text-qt5-linux64.AppImage"
+install_x86_64 = "https://github.com/martinrotter/rssguard/releases/download/5.3.1/rssguard-5.3.1-text-qt5-linux64.AppImage"
 +++

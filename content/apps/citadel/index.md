@@ -1,7 +1,7 @@
 +++
 title = "Citadel"
 description = "Manage your ebook library without frustrations. Calibre compatible."
-date = "2026-12-07T07:23:24Z"
+date = "2026-12-16T04:04:33Z"
 authors = ["Phil Denhoff"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ bugtracker = "https://github.com/everydaythingssoftware/citadel/issues"
 donations = "https://github.com/sponsors/phildenhoff"
 screenshots = "https://citadel.page/screenshot-light-1200.webp"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/citadel/index.md"
-install_x86_64 = "https://github.com/everydaythingssoftware/citadel/releases/download/v0.8.3/Citadel_0.8.3_amd64.AppImage"
+install_x86_64 = "https://github.com/everydaythingssoftware/citadel/releases/download/v0.9.0/Citadel_0.9.0_amd64.AppImage"
 +++

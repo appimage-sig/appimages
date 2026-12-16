@@ -1,7 +1,7 @@
 +++
 title = "LibreCAD"
 description = "LibreCAD is a 2D Computer Aided Design (CAD) application for creating plans and designs on your computer"
-date = "2026-12-08T18:14:06Z"
+date = "2026-12-16T01:11:03Z"
 authors = ["LibreCAD Contributors"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/LibreCAD"
 translations = "https://translate.librecad.org"
 bugtracker = "https://github.com/LibreCAD/LibreCAD/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/librecad/index.md"
-install_x86_64 = "https://github.com/LibreCAD/LibreCAD/releases/download/continuous/LibreCAD-2.2.2_alpha1-920-g43311dd3d-x86_64.AppImage"
-install_arm64 = "https://github.com/LibreCAD/LibreCAD/releases/download/continuous/LibreCAD-2.2.2_alpha1-920-g43311dd3d-aarch64.AppImage"
+install_x86_64 = "https://github.com/LibreCAD/LibreCAD/releases/download/continuous/LibreCAD-2.2.2_alpha1-939-g6e53a7476-x86_64.AppImage"
+install_arm64 = "https://github.com/LibreCAD/LibreCAD/releases/download/continuous/LibreCAD-2.2.2_alpha1-939-g6e53a7476-aarch64.AppImage"
 +++
