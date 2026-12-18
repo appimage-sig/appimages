@@ -47,6 +47,7 @@ curl -sL https://raw.githubusercontent.com/stenzek/duckstation/refs/heads/master
 curl -sL https://raw.githubusercontent.com/ente-io/ente/refs/heads/main/mobile/apps/auth/linux/packaging/enteauth.appdata.xml -o ./content/apps/ente-auth/io.ente.auth.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/ente-io/ente/refs/heads/main/desktop/build/io.ente.photos.appdata.xml -o ./content/apps/ente-photos/io.ente.photos.metainfo.xml &
 curl -sL https://github.com/Equicord/Equibop/releases/latest/download/org.equicord.equibop.metainfo.xml -o ./content/apps/equibop/org.equicord.equibop.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/Faugus/faugus-launcher/refs/heads/main/data/io.github.Faugus.faugus-launcher.metainfo.xml -o ./content/apps/faugus-launcher/io.github.Faugus.faugus-launcher.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/feather-wallet/feather/refs/heads/master/src/assets/org.featherwallet.feather.metainfo.xml -o ./content/apps/feather/org.featherwallet.feather.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/jeffvli/feishin/refs/heads/development/org.jeffvli.feishin.metainfo.xml -o ./content/apps/feishin/org.jeffvli.feishin.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/org.ferdium.Ferdium/refs/heads/master/org.ferdium.Ferdium.metainfo.xml -o ./content/apps/ferdium/org.ferdium.Ferdium.metainfo.xml &
@@ -108,7 +109,9 @@ curl -sL https://raw.githubusercontent.com/flathub/io.lmms.LMMS/refs/heads/maste
 curl -sL https://raw.githubusercontent.com/flathub/ai.lmstudio.lm-studio/refs/heads/master/ai.lmstudio.lm-studio.metainfo.xml -o ./content/apps/lm-studio/ai.lmstudio.lm-studio.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/org.localsend.localsend_app/refs/heads/master/org.localsend.localsend_app.metainfo.xml -o ./content/apps/localsend/org.localsend.localsend_app.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/com.logseq.Logseq/refs/heads/master/com.logseq.Logseq.metainfo.xml -o ./content/apps/logseq/com.logseq.Logseq.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/radiolamp/mangojuice/refs/heads/main/data/io.github.radiolamp.mangojuice.metainfo.xml -o ./content/apps/mangojuice/io.github.radiolamp.mangojuice.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/mifi/lossless-cut/refs/heads/master/no.mifi.losslesscut.appdata.xml -o ./content/apps/losslesscut/no.mifi.losslesscut.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/innonova/mimiri-client-electron/refs/heads/main/io.mimiri.notes.metainfo.xml -o ./content/apps/mimiri-notes/io.mimiri.notes.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/com.lunarclient.LunarClient/refs/heads/master/com.lunarclient.LunarClient.appdata.xml -o ./content/apps/lunarclient/com.lunarclient.LunarClient.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/io.mango3d.LycheeSlicer/refs/heads/master/io.mango3d.LycheeSlicer.metainfo.xml -o ./content/apps/lycheeslicer/io.mango3d.LycheeSlicer.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/myst6re/makoureactor/refs/heads/master/deploy/linux/io.github.myst6re.makoureactor.metainfo.xml -o ./content/apps/makoureactor/io.github.myst6re.makoureactor.metainfo.xml &
@@ -132,6 +135,7 @@ curl -sL https://raw.githubusercontent.com/omikuji-launcher/omikuji/refs/heads/m
 curl -sL https://raw.githubusercontent.com/OneKeePass/desktop/refs/heads/main/linux/com.onekeepass.OneKeePass.metainfo.xml -o ./content/apps/onekeepass/com.onekeepass.OneKeePass.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/so.onekey.Wallet/refs/heads/master/so.onekey.Wallet.metainfo.xml -o ./content/apps/onekey/so.onekey.Wallet.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/refs/heads/master/org.onlyoffice.desktopeditors.metainfo.xml -o ./content/apps/onlyoffice/org.onlyoffice.desktopeditors.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/ollm/OpenComic/refs/heads/master/build/flatpak/app.opencomic.OpenComic.metainfo.xml -o ./content/apps/opencomic/app.opencomic.OpenComic.metainfo.xml &
 curl -sL https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/master/qt/org.openrgb.OpenRGB.metainfo.xml -o ./content/apps/openrgb/org.openrgb.OpenRGB.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/openscad/openscad/refs/heads/master/openscad.appdata.xml.in -o ./content/apps/openscad/org.openscad.OpenSCAD.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/OpenShot/openshot-qt/refs/heads/develop/xdg/org.openshot.OpenShot.appdata.xml -o ./content/apps/openshot/org.openshot.OpenShot.metainfo.xml &
@@ -192,5 +196,6 @@ curl -sL https://raw.githubusercontent.com/flathub/io.github.spacingbat3.webcord
 curl -sL https://raw.githubusercontent.com/wezterm/wezterm/refs/heads/main/assets/wezterm.appdata.xml -o ./content/apps/wezterm/org.wezfurlong.wezterm.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/xonsh/xonsh/refs/heads/main/appimage/xonsh.appdata.xml -o ./content/apps/xonsh/xonsh.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/xournalpp/xournalpp/refs/heads/master/resources-templates/com.github.xournalpp.xournalpp.appdata.xml.in -o ./content/apps/xournalpp/org.xournalpp.xournalpp.metainfo.xml &
+curl -sL https://raw.githubusercontent.com/rafatosta/zapzap/refs/heads/main/share/metainfo/com.rtosta.zapzap.appdata.xml -o ./content/apps/zapzap/com.rtosta.zapzap.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/zen-browser/flatpak/refs/heads/main/app.zen_browser.zen.metainfo.xml -o ./content/apps/zen-browser/app.zen_browser.zen.metainfo.xml &
 curl -sL https://raw.githubusercontent.com/flathub/com.zettlr.Zettlr/refs/heads/master/com.zettlr.Zettlr.metainfo.xml -o ./content/apps/zettlr/com.zettlr.Zettlr.metainfo.xml &

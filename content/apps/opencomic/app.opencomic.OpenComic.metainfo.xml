@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+    <id>app.opencomic.OpenComic</id>
+    <launchable type="desktop-id">app.opencomic.OpenComic.desktop</launchable>
+    <name>OpenComic</name>
+    <summary>Comic and Manga reader</summary>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>GPL-3.0-only</project_license>
+    <developer id="dev.ollm">
+        <name>Oleguer Llopart</name>
+    </developer>
+    <description>
+        <p>Comic and manga reader.</p>
+        <p><em>Features</em></p>
+        <ul>
+            <li>🌄 Support these image formats: <code>JPG</code>, <code>JP2</code>, <code>JXR</code>, <code>JXL</code>, <code>PNG</code>, <code>APNG</code>, <code>AVIF</code>, <code>WEBP</code>, <code>GIF</code>, <code>SVG</code>, <code>BMP</code>, <code>ICO</code></li>
+            <li>📦 Support these compressed formats: <code>RAR</code>, <code>ZIP</code>, <code>7Z</code>, <code>TAR</code>, <code>TAR.GZ</code>, <code>TAR.XZ</code>, <code>TAR.BZIP2</code>, <code>TAR.ZSTD</code>, <code>LZH</code>, <code>ACE</code>, <code>CBR</code>, <code>CBZ</code>, <code>CBA</code>, <code>CB7</code>, <code>CBT</code></li>
+            <li>📄 Support these document and ebook formats: <code>PDF</code>, <code>EPUB</code>, <code>MOBI</code>, <code>AZW</code>, <code>AZW3</code>, <code>FB2</code></li>
+            <li>🎵 Support background music from folders and specific page ranges, plus AudioManga sound effects: <code>MP3</code>, <code>M4A</code>, <code>WEBM</code>, <code>WEBA</code>, <code>OGG</code>, <code>OPUS</code>, <code>WAV</code>, <code>FLAC</code></li>
+            <li>☁️ Server connection support: <code>smb://</code>, <code>ftp://</code>, <code>ftps://</code>, <code>scp://</code>, <code>sftp://</code>, <code>ssh://</code>, <code>s3://</code>, <code>webdav://</code>, <code>webdavs://</code></li>
+            <li>🗂️ Tab support</li>
+            <li>🪟 Multi-window support</li>
+            <li>📁 Master folders support</li>
+            <li>📚 OPDS support</li>
+            <li>🤖 AI tools for upscaling, descreening, and artifact removal</li>
+            <li>❤️ Favorite labels</li>
+            <li>🏷️ Custom labels</li>
+            <li>🇯🇵 Manga read mode</li>
+            <li>🇰🇷 Webtoon read mode</li>
+            <li>📖 Double page view</li>
+            <li>🧭 Guided View</li>
+            <li>🔖 Bookmarks and continue reading</li>
+            <li>🔍 Floating magnifying glass</li>
+            <li>🖱️ Reading in scroll or slide</li>
+            <li>⚪ Adjust the brightness, saturation, contrast, sepia, negative and invert colors</li>
+            <li>🎨 Colorize black and white images</li>
+            <li>🔄 Tracking with sites (AniList, MyAnimeList, Mangabaka and Bangumi)</li>
+            <li>🎮 Gamepad navigation</li>
+            <li>⌨️ Custom shortcuts and tap zones</li>
+            <li>🔢 Multiple interpolation methods: <code>lanczos3</code>, <code>lanczos2</code>, <code>mitchell</code>, <code>cubic</code>, <code>linear</code>, <code>nearest</code> and others</li>
+        </ul>
+    </description>
+    <url type="homepage">https://opencomic.app</url>
+    <url type="bugtracker">https://github.com/ollm/OpenComic/issues</url>
+    <url type="help">https://github.com/ollm/OpenComic/issues</url>
+    <url type="translate">https://github.com/ollm/OpenComic/blob/master/TRANSLATE.md</url>
+    <url type="donation">https://opencomic.app/docs/donate</url>
+    <url type="vcs-browser">https://github.com/ollm/OpenComic</url>
+    <icon type="remote">https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/icon-border-transparent.png</icon>
+    <screenshots>
+        <screenshot type="default">
+            <caption>OpenComic</caption>
+            <image>https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/screenshots/main.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>Colorize</caption>
+            <image>https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/screenshots/colorize.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>Colorize menu</caption>
+            <image>https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/screenshots/colorize-menu.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>eBook</caption>
+            <image>https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/screenshots/ebook.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>eBook menu</caption>
+            <image>https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/screenshots/ebook-menu.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>Master folders</caption>
+            <image>https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/screenshots/master-folders.png</image>
+        </screenshot>
+        <screenshot>
+            <caption>Shortcuts (Keyboard and Gamepad)</caption>
+            <image>https://raw.githubusercontent.com/ollm/OpenComic/02a83882e0ce0390b6cbbffab8f5b4f70444c3c5/images/screenshots/shortcuts.png</image>
+        </screenshot>
+    </screenshots>
+    <content_rating type="oars-1.1"/>
+    <categories>
+        <category>Graphics</category>
+    </categories>
+    <branding>
+        <color type="primary" scheme_preference="light">#fde4e5</color>
+        <color type="primary" scheme_preference="dark">#fde4e5</color>
+    </branding>
+    <supports>
+        <control>pointing</control>
+        <control>keyboard</control>
+        <control>gamepad</control>
+    </supports>
+    <releases>
+        <release version="2.0.1" date="2026-12-07">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+
+                    <li>Added search functionality in the settings page</li>
+                    <li>Added shortcut for new/close/reopen tabs</li>
+                    <li>Added option to switch to a new tab immediately when opened</li>
+                    <li>Support region-based navigation in EPUB Guided View</li>
+                    <li>Add separated double page gap option</li>
+                    <li>Add margin limits based on view percentage and option to use percentage-based margins</li>
+                    <li>Added option to align to page bounds instead of margins in vertical reading and zoom</li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>UI layout breaks and overflows with long localized labels</li>
+                    <li>Handle unexpected child process exits (Linux only)</li>
+                    <li>Compatibility with minimatch 11</li>
+                    <li>Menu bar labels wrap onto multiple lines in Chinese, Japanese, and Korean</li>
+                    <li>Use custom Sharp build without static GLib on Linux</li>
+                    <li>Artifacts with v4 preview models</li>
+                    <li>Copy image to clipboard not working on Electron 44 and later</li>
+                    <li>Handle apostrophes in context menu</li>
+                    <li>Panels order in some cases</li>
+                    <li>Double spread pages move instead of resizing when changing different horizontal margins</li>
+                    <li>Periods in folder names cause TBN filename truncation and poster collisions</li>
+                    <li>Folder thumbnail cache ignores reading sort changes</li>
+                    <li>Improve rendering management</li>
+                    <li>Community themes fail to download on Windows</li>
+                    <li>Pasting into the search bar from the context menu closes the search</li>
+                    <li>Image clipping margins and zoom limits in vertical reading mode</li>
+                </ul>
+            </description>
+        </release>
+        <release version="2.0.0" date="2026-11-14">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+                    <li>Support for multiple instances (Open multiple OpenComic windows)</li>
+                    <li>Add option to open files from outside OpenComic in a new window</li>
+                    <li>Add setting to use a custom folder for cache and temporary files</li>
+                    <li>AI image upscaling tool</li>
+                    <li>AI image descreen tool</li>
+                    <li>AI image artifact removal tool</li>
+                    <li>Cache the folder's thumbnails/poster file lists to reduce disk I/O</li>
+                    <li>Hide file extension by default</li>
+                    <li>Support playing background music on a specific page</li>
+                    <li>Options in OPDS to auto-download files from the catalog</li>
+                    <li>Support for tabs</li>
+                    <li>Option to extract document images (PDF and EPUB)</li>
+                    <li>Support for fixed-layout EPUBs</li>
+                    <li>Support for right-to-left and vertical EPUBs</li>
+                    <li>Option to force left-to-right reading direction in EPUBs</li>
+                    <li>Cache rendered EPUB files</li>
+                    <li>Support for text selection and clickable links in EPUBs</li>
+                    <li>Option to disable thumbnails while reading and show filenames instead</li>
+                    <li>Show tooltip for filenames that are not fully displayed</li>
+                    <li>Drag tabs to open them in a new window or move them between windows</li>
+                    <li>Add support for <code>MetronInfo.xml</code></li>
+                    <li>Add and remove blank pages in double page view</li>
+                    <li>Retrieve image dimensions from compressed files when possible for better performance</li>
+                    <li>Add option to sort files by modification date</li>
+                    <li>Add option to shuffle sort files</li>
+                    <li>Setting to configure number of preloaded images</li>
+                    <li>Tab bar now uses traffic light area spacing</li>
+                    <li>Use custom <code>sharp</code> prebuilt binaries for native support of <code>JXL</code>, <code>JP2</code> and <code>HEIC</code></li>
+                    <li>Removed support for <code>HEIC</code> image format</li>
+                    <li>Joined the title/menu bar with the tab bar</li>
+                    <li>Remove need to load all image sizes before rendering the page for better performance</li>
+                    <li>Moved <code>Delay in changing comics</code> to settings page</li>
+                    <li>Middle click auto-scroll in center tap zone (Windows only)</li>
+                    <li>Implement <code>Guided View</code> support</li>
+                    <li>Open folder shortcut</li>
+                    <li>Support for shortcuts macros</li>
+                    <li>Improved loading of high resolution images</li>
+                    <li>Option to automatically detect Webtoons</li>
+                    <li>Support AudioManga SFX and OST effects</li>
+                    <li>Add support for MangaBaka tracking site integration</li>
+                    <li>Add support for Bangumi tracking site integration</li>
+                    <li>Option to keep big halftones</li>
+                    <li>Setting to use the first image as the poster for parent folders</li>
+                    <li>Migrate from <code>epubjs</code> to <code>foliatejs</code> and update related functionalities</li>
+                    <li>Support for <code>MOBI</code>, <code>AZW</code>, <code>AZW3</code> and <code>FB2</code> formats</li>
+                    <li>Added support for custom themes</li>
+                    <li>Option to set the delay and show bars on click</li>
+                    <li>Multi-select support for context menu actions</li>
+                    <li>Support custom user AI models</li>
+                    <li>Save and restore recent windows</li>
+                    <li>Added settings for starting with the previous zoom level and configuring the reset zoom button to restore the previous zoom level</li>
+                    <li>Setting to use and configure percentage-based scrolling in vertical reading mode</li>
+                    <li>Support community themes</li>
+                    <li>Context menu option to save all AI-processed images</li>
+                    <li>Option in context menu to preprocess images with AI</li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Adding or changing poster not working when the drive is different from the system drive</li>
+                    <li>Hiding cursor in fullscreen mode fails in some cases</li>
+                    <li>Save/Copy uses the image under the mouse cursor instead of the active page</li>
+                    <li>Error saving the progress of the final page in epub files</li>
+                    <li>Prevent crash when retrieving metadata with Sharp for many large images (Linux only)</li>
+                    <li>Extract files when the file in it starts with the '-' character</li>
+                    <li>Use reading sort for thumbnail/poster generation</li>
+                    <li>Improve drag scrolling (Ignore right-click and add activation dead zone)</li>
+                    <li>Thumbnails are still generated in list view</li>
+                    <li>Replace <code>electron-json-storage</code> with custom implementation to fix write hang issue</li>
+                    <li><code>Align with next horizontal</code> conflicts with <code>Blank page at the beginning</code></li>
+                    <li>Support searching for NSFW manga on MyAnimeList</li>
+                    <li>Some errors saving progress</li>
+                    <li>Zoom calculation on window resize</li>
+                    <li>Correctly detect symlinked directories in readDir</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.6.5" date="2025-10-31">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+                    <li>Go prev/next chapter with auto-scroll (Moving the cursor in the middle of the screen)</li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Cancelling prev/next chapter breaks the magnifier tool</li>
+                    <li>Downgrade Electron to 37.8.0 to fix font rendering issues on Linux</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.6.3" date="2025-10-07">
+            <description>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Add error handling for reading progress in comic context menu</li>
+                    <li>Error handling for corrupted JSON/ZSTD files in cache and remove them</li>
+                    <li>Header bar buttons don't register start/end of chapter if scrolled with scrollbar</li>
+                    <li>Asynchronous progress check in the context menu (Mark as read/unread)</li>
+                    <li>The application loops and freezes when opening files on the network (UNC paths)</li>
+                    <li>Prevent concurrent reads of the same file</li>
+                    <li>Memory leak in blob files when browsing extremely quickly while reading</li>
+                    <li>TypeError by ensuring countries is an array</li>
+                    <li>High memory usage on Linux due to a compatibility issue between Sharp and Electron</li>
+                    <li>Incorrect page is being set as a poster in manga mode</li>
+                    <li>Image breaks sometimes in PDF render</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.6.2" date="2025-09-08">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+                    <li>Option to change labels from app bar</li>
+                    <li>Context menu in continue reading bar</li>
+                    <li>Support multi-layer folder labeling in servers</li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Prevent app freeze when relative path receives undefined value</li>
+                    <li>Error on start directly in last reading</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.6.1" date="2025-08-26">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+                    <li>Extract tracking chapter/volume also from image names</li>
+                    <li>Tracking also by current page/image chapter/volume</li>
+                    <li>Pick at random button</li>
+                    <li>Separate order of browsing and reading</li>
+                    <li>Sort option to list compressed files first, separated from folders</li>
+                    <li>Auto-prompt to track</li>
+                    <li>Improve relative path support for folder portable</li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Show page number doesn't work properly on scroll reading</li>
+                    <li>Some tap zones events not working</li>
+                    <li>Thumbnails and progress missing when filtering current page</li>
+                    <li>Rare cases of blank images during reading</li>
+                    <li>Show magnifying glass instantaneous when enabled from shortcuts</li>
+                    <li>goBack not working if OpenComic starts directly on reading</li>
+                    <li>Error on migrating some config</li>
+                    <li>Server connections do not work in some cases on Windows</li>
+                    <li>Some compressed files wouldn't open from the servers</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.6.0" date="2025-07-27">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+                    <li>Allow disabling <code>Do not enlarge more than its original size</code> in Webtoon mode </li>
+                    <li>Improved rotation and support for rotating in PDF </li>
+                    <li>PDFs are rendered to a blob image instead of a canvas </li>
+                    <li>Optimized sidebar thumbnails </li>
+                    <li>Support Discord Rich Presence </li>
+                    <li>Get Calibre <code>series</code> and <code>series_index</code> metadata in PDF and ePub </li>
+                    <li>Increase and decrease horizontal margin shortcuts </li>
+                    <li>Use single thread in HDD extractions </li>
+                    <li>Auto-hide mouse cursor in fullscreen mode </li>
+                    <li>Show progress bar, pages and percentage in library/browsing </li>
+                    <li>Progressive thumbnail/progress generation based on scroll position </li>
+                    <li>Option to mark as read and unread </li>
+                    <li>Option to show page number in the top right-hand corner </li>
+                    <li>Add support for labels in master folders (auto config only) </li>
+                    <li>Option to show shadow effect between pages in double page mode </li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Error opening files from the system file explorer </li>
+                    <li>Invert tap zones in manga reading </li>
+                    <li>Error opening an OPDS Catalog </li>
+                    <li>Correct support Komga OPDS server </li>
+                    <li>Some mime types are not correct detected </li>
+                    <li>Update electron to fix white lines in Webtoon mode </li>
+                    <li>Navigation back not working with shortcuts and gamepad </li>
+                    <li>Correct invert some shortcuts in manga reading </li>
+                    <li>Optimized poster handling in file image retrieval </li>
+                    <li>Do not use the ignore pattern when searching for poster/images </li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.5.0" date="2025-06-19">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+                    <li>Improve chapter detection in tracking</li>
+                    <li>Support for <code>JP2</code> image format</li>
+                    <li>Support for <code>JXR</code> image format</li>
+                    <li>Support for <code>JXL</code> image format</li>
+                    <li>Thumbnail generation speed has been improved</li>
+                    <li>Support for <code>HEIF</code> image format</li>
+                    <li>Option to apply configuration profile based on folder/file label</li>
+                    <li>Option to disable <code>Align with next horizontal</code> when reading on double page</li>
+                    <li>Option in setting to adjust gamepad sensitivity</li>
+                    <li>Copy image to clipboard</li>
+                    <li>OPDS support</li>
+                    <li>Button to enable/disable full screen from the more options menu</li>
+                    <li>Show package versions in About OpenComic</li>
+                    <li>Custom mouse wheel shortcuts</li>
+                    <li>Option to configure mouse wheel sensitivity when zooming</li>
+                    <li>Option to ignore files and folders that match Regex or File pattern</li>
+                    <li>Authentication support for OPDS (Basic and Digest)</li>
+                    <li>Use safeStorage for passwords and tokens</li>
+                    <li>Change extraction of <code>RAR</code> and <code>TAR</code> to 7zip to improve performance</li>
+                    <li>Add suport for compressed <code>LZH</code>, <code>ACE</code>, <code>TAR.GZ</code>, <code>TAR.XZ</code>, <code>TAR.BZIP2</code> and <code>TAR.ZSTD</code></li>
+                    <li>Support compressed files with password</li>
+                    <li>Show release notes in new version dialog</li>
+                    <li>Improved extract performance of big files</li>
+                    <li>Support MyAnimeList tracking</li>
+                    <li>Multi-layer folder labeling/favoriting and header bar filter options</li>
+                    <li>Option to disable tap zones</li>
+                    <li>Refactored navigation history logic (<code>goBack</code>, <code>goForward</code>, etc.)</li>
+                    <li>Count images/pages in file info if they are not in the metadata</li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Hide toolbar in full screen</li>
+                    <li>Gamepad menus do not work correctly</li>
+                    <li>Sharp crashes on Arch Linux and other distributions</li>
+                    <li>Add cMap support for PDF.js</li>
+                    <li>Page jumps during zoom animation in vertical reading</li>
+                    <li>Stuttering when decode big images (From sync decode to async when possible)</li>
+                    <li>Move zoom using cursor after turning a pages not working property</li>
+                    <li>Turn page forward in manga mode (Only on non-arrow keys)</li>
+                    <li>Check if the file is written to disk when extracting using 7zip</li>
+                    <li>Wrong size detection for animated AVIF images</li>
+                    <li>Compressed files with unsupported chars in Windows are not correct displayed</li>
+                    <li>Error <code>Failed to retrieve track metadata</code> in some images</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.4.1" date="2025-02-08">
+            <description>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Error saving images with dialog</li>
+                    <li>Drag and Drop not working due an Electron breaking change</li>
+                    <li>Move to trash not working in Windows</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.4.0" date="2025-01-26">
+            <description>
+                <p><em>🚀 New Features</em></p>
+                <ul>
+                    <li>Turn pages with mouse wheel</li>
+                    <li>Custom name in image saving function</li>
+                    <li>Option to save bookmarked images</li>
+                    <li>Improved opening behavior options for files and folders</li>
+                    <li>Make the Ignore single folders option work for images too</li>
+                    <li>Scroll by screen percentage in webtoon mode</li>
+                    <li>Shortcuts for saving images</li>
+                    <li>Personalize save images template and save automatically to custom folder</li>
+                    <li>Multiple poster/folder sizes</li>
+                    <li>Implement header scrolling functionality</li>
+                    <li>Clear cache for individual files</li>
+                    <li>Add support in server settings for show in library the files in subfolders</li>
+                    <li>Option to show only one page at a time in Vertical Reader</li>
+                    <li>Show files that have lost access on macOS (Store)</li>
+                </ul>
+                <p><em>🐛 Bug Fixes</em></p>
+                <ul>
+                    <li>Save image not saving the correct page in manga mode</li>
+                    <li>Sometimes right click on reading fails</li>
+                    <li>Avoid generating thumbnails of images that are still being extracted (Extractions with 7-Zip)</li>
+                    <li>Error attempting to open the bookmarks menu after navigating to a bookmark</li>
+                    <li>Can't override font in some epub files</li>
+                </ul>
+            </description>
+        </release>
+        <release version="1.3.1" date="2024-10-05">
+            <description>
+                <p>Release to Flathub.</p>
+            </description>
+        </release>
+    </releases>
+</component>

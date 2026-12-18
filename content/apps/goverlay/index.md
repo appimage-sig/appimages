@@ -6,7 +6,7 @@ authors = ["Benjamin Gois"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tool"]
+tags = ["Gaming tool", "MangoHUD"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]
 license = ["GPL-3.0"]

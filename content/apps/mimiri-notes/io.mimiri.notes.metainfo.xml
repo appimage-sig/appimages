@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+  <id>io.mimiri.notes</id>
+  <name>Mimiri Notes</name>
+  <summary>Secure Device-Synchronized Notepad</summary>
+
+  <launchable type="desktop-id">io.mimiri.notes.desktop</launchable>
+
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>GPL-2.0-only</project_license>
+
+	<description>
+		<p>
+			A secure, open-source notepad for your confidential notes, credentials, and sensitive data with end-to-end encryption and real-time synchronization across all your devices.
+		</p>
+		<p>Key features:</p>
+		<ul>
+			<li>End-to-end encryption with AES-GCM-256 to protect your data before it leaves your device</li>
+			<li>Real-time synchronization across all platforms</li>
+			<li>Hierarchical organization with unlimited nesting of notes</li>
+			<li>Collaborative sharing of encrypted notes with trusted contacts</li>
+			<li>Complete version history to track and restore previous versions</li>
+			<li>Offline access with local encrypted cache</li>
+			<li>Password masking for sensitive text</li>
+			<li>No tracking - your data stays private</li>
+		</ul>
+		<p>
+			All data is encrypted client-side before transmission. The open-source codebase (GPLv2) ensures transparent security with features like automatic locking, secure password fields, and a recycle bin for accidental deletions.
+		</p>
+	</description>
+
+	<categories>
+		<category>Utility</category>
+		<category>Office</category>
+	</categories>
+
+	<keywords>
+		<keyword>notes</keyword>
+		<keyword>secure</keyword>
+		<keyword>encrypted</keyword>
+		<keyword>credentials</keyword>
+		<keyword>password</keyword>
+	</keywords>
+
+	<icon type="remote">https://mimiri.io/io.mimiri.notes.png</icon>
+
+	<branding>
+		<color type="primary" scheme_preference="light">#4381c1</color>
+		<color type="primary" scheme_preference="dark">#4381c1</color>
+	</branding>
+
+  <content_rating type="oars-1.1" />
+
+  <url type="bugtracker">https://github.com/innonova/mimiri-client/issues</url>
+  <url type="homepage">https://mimiri.io</url>
+	<url type="vcs-browser">https://github.com/innonova/mimiri-client-electron</url>
+
+	<recommends>
+		<control>keyboard</control>
+		<control>pointing</control>
+ 		<display_length compare="ge">768</display_length>
+	</recommends>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://mimiri.io/screenshots/linux/dark/front-page.png</image>
+      <caption>Dark mode</caption>
+    </screenshot>
+		<screenshot>
+      <image>https://mimiri.io/screenshots/linux/light/front-page.png</image>
+      <caption>Light mode</caption>
+    </screenshot>
+		<screenshot>
+      <image>https://mimiri.io/screenshots/linux/dark/history.png</image>
+      <caption>History</caption>
+    </screenshot>
+		<screenshot>
+      <image>https://mimiri.io/screenshots/linux/dark/cloud-account.png</image>
+      <caption>Account Creation</caption>
+    </screenshot>
+		<screenshot>
+      <image>https://mimiri.io/screenshots/linux/dark/share-dialog.png</image>
+      <caption>Sharing</caption>
+    </screenshot>
+		<screenshot>
+      <image>https://mimiri.io/screenshots/linux/dark/plan.png</image>
+      <caption>Support Mimiri</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="2.6.23" date="2026-08-29">
+      <description>
+        <p>Fix copy and paste in the login and other text fields on macOS</p>
+        <p>Add the standard macOS application menu entries and the Window menu</p>
+        <p>Add optional "Stay signed in with Touch ID" on macOS</p>
+        <p>Explain on the login screen that closing the window keeps you signed in while quitting signs you out</p>
+      </description>
+    </release>
+    <release version="2.6.20" date="2026-08-02">
+      <description>
+        <p>Added Markdown support (including visual editor)</p>
+				<p>Added Import and Export</p>
+				<p>Added Simplified Chinese Translation</p>
+				<p>Added Traditional Chinese Translation</p>
+				<p>Added German Translation</p>
+				<p>Added Danish Translation</p>
+      </description>
+    </release>
+    <release version="2.5.72" date="2025-10-08">
+      <description>
+        <p>Proper Wayland support</p>
+				<p>Make auto start on login work for flatpak</p>
+				<p>Make tray icon color match theme</p>
+      </description>
+    </release>
+    <release version="2.5.24" date="2025-09-22">
+      <description>
+        <p>Update store page</p>
+				<p>Minor fixes and improvements</p>
+      </description>
+    </release>
+    <release version="2.5.12" date="2025-08-25">
+      <description>
+        <p>Full offline support</p>
+				<p>UI enhancements</p>
+				<p>Minor fixes and improvements</p>
+      </description>
+    </release>
+    <release version="2.4.31" date="2025-06-17">
+      <description>
+        <p>Better sharing experience with new share dialog</p>
+        <p>Properties panel for notes</p>
+				<p>Clear history function</p>
+				<p>Fixes and minor improvements</p>
+      </description>
+    </release>
+    <release version="2.3.25" date="2025-05-22">
+      <description>
+        <p>No longer requires creating account</p>
+				<p>Fixes and minor improvements</p>
+      </description>
+    </release>
+    <release version="2.3.1" date="2025-05-19">
+      <description>
+        <p>Improved settings layout</p>
+				<p>Subscription support</p>
+				<p>More update options</p>
+      </description>
+    </release>
+    <release version="2.1.78" date="2025-01-31">
+      <description>
+        <p>Initial Release</p>
+      </description>
+    </release>
+  </releases>
+
+  <developer id="io.mimiri">
+		<name>innonova GmbH</name>
+	</developer>
+  <update_contact>innonova@innonova.ch</update_contact>
+</component>

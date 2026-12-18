@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.radiolamp.mangojuice</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Mango Juice</name>
+  <summary>Customizable performance display</summary>
+  <description>
+    <p>
+      MangoJuice is an application for easily editing MangoHUD settings, which in turn is an Overlay solution for tracking load and other parameters in games and other software.
+    </p>
+  </description>
+  <url type="homepage">https://github.com/radiolamp/mangojuice</url>
+  <url type="vcs-browser">https://github.com/radiolamp/mangojuice</url>
+  <url type="bugtracker">https://github.com/radiolamp/mangojuice/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://github.com/radiolamp/mangojuice-donate/blob/1.0.0/images/screen1.png?raw=true</image>
+      <caption>Main interface of MangoJuice</caption>
+    </screenshot>
+    <screenshot type="default">
+      <image>https://github.com/radiolamp/mangojuice-donate/blob/1.0.0/images/screen2.png?raw=true</image>
+      <caption>Extra</caption>
+    </screenshot>
+    <screenshot type="default">
+      <image>https://github.com/radiolamp/mangojuice-donate/blob/1.0.0/images/screen3.png?raw=true</image>
+      <caption>Metric</caption>
+    </screenshot>
+    <screenshot type="default">
+      <image>https://github.com/radiolamp/mangojuice-donate/blob/1.0.0/images/screen4.png?raw=true</image>
+      <caption>Visual</caption>
+    </screenshot>
+    <screenshot type="default">
+      <image>https://github.com/radiolamp/mangojuice-donate/blob/1.0.0/images/screen5.png?raw=true</image>
+      <caption>Your profiles</caption>
+    </screenshot>
+    <screenshot type="default">
+      <image>https://github.com/radiolamp/mangojuice-donate/blob/1.0.0/images/screen7.png?raw=true</image>
+      <caption>Change order</caption>
+    </screenshot>
+    <screenshot type="default">
+      <image>https://github.com/radiolamp/mangojuice-donate/blob/1.0.0/images/screen6.png?raw=true</image>
+      <caption>Visual</caption>
+    </screenshot>
+  </screenshots>
+  <developer id="io.github.radiolamp">
+    <name>Radiolamp</name>
+  </developer>
+  <custom>
+    <value key="Purism::form_factor">mobile</value>
+  </custom>
+  <update_contact>anton.osi@outlook.com</update_contact>
+  <releases>
+    <release version="1.0.0" date="2026-08-08">
+      <description>
+        <p>Stable release</p>
+        <ul>
+          <li>Major rework of save/load functionality.</li>
+          <li>Improved advanced mode with drag-and-drop support.</li>
+          <li>Added mobile layout and adaptive controls.</li>
+          <li>Fixed offset issue (closes #72).</li>
+          <li>Updated translations and documentation.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-04-05">
+      <description>
+        <p>New features and improvements</p>
+        <ul>
+          <li>Added smooth tab switching animations.</li>
+          <li>Added font_size_secondary option.</li>
+          <li>Added ram_temp switch with DDR5 temperature support (closes #64).</li>
+          <li>Added intel power fix functionality.</li>
+          <li>Added support for multiple fps_limit values.</li>
+          <li>Improved drag and drop in advanced dialog.</li>
+          <li>Fixed various bugs and translations.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.9" date="2025-12-22">
+      <description>
+        <p>Happy New Year!</p>
+        <ul>
+          <li>New settings from MangoHud 0.8.2.</li>
+          <li>Updated Fatpak runtime to 49.</li>
+          <li>Improved translation.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.8" date="2025-09-25">
+      <description>
+        <p>Interface improvements and bug fixes</p>
+        <ul>
+          <li>Update to Gnome 49</li>
+          <li>Added a donation bar when starting the program for the first time in the system (can be disabled by creating a file during installation: ~/.config/.mangojuice)</li>
+          <li>Improved graphical display of profiles</li>
+          <li>Improved interface style</li>
+          <li>Added the ability to add multiple variables using ","</li>
+          <li>An improvement in vkbasalt is available for AppImage and the native package: the ability to select reshaders has been added. Vaddum has currently prepared a selection of reshaders that can be downloaded from the release</li>
+          <li>Other improvements</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.7" date="2025-08-31">
+      <description>
+        <p>Interface improvements and bug fixes</p>
+        <ul>
+          <li>Update to GTK 4.19 and сorrection of bugs.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.6" date="2025-07-24">
+      <description>
+        <p>Minor update</p>
+        <ul>
+          <li>Update to GTK 4.19 and сorrection of bugs.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.5" date="2025-05-27">
+      <description>
+        <p>Profiles and sorting</p>
+        <ul>
+          <li>Full update information is available on GitHub.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.4" date="2025-04-30">
+      <description>
+        <p>Initial release of MangoJuice.</p>
+      </description>
+    </release>
+  </releases>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1">
+  </content_rating>
+  <launchable type="desktop-id">io.github.radiolamp.mangojuice.desktop</launchable>
+  <branding>
+    <color type="primary" scheme_preference="light">#fee372</color>
+    <color type="primary" scheme_preference="dark">#dd624b</color>
+  </branding>
+</component>
