@@ -5,7 +5,7 @@ date = "2026-09-15T08:25:39Z"
 authors = ["Jeff"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["OpenSubsonic", "Jellyfin", "Navidrome", "Self-hosted", "Music streaming client"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]

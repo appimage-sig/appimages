@@ -5,7 +5,7 @@ date = "2026-11-02T09:57:31Z"
 authors = ["Audacity Developer Team"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Audio recording", "DAW"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]

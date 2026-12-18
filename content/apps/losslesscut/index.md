@@ -5,7 +5,7 @@ date = "2026-10-28T05:43:07Z"
 authors = ["Mikael Finstad"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Video editor"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]

@@ -5,7 +5,7 @@ date = "2026-04-03 07:14:00"
 authors = ["Avidemux Authors"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Video editor"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]

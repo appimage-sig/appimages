@@ -5,7 +5,7 @@ date = "2026-12-16T01:03:58Z"
 authors = ["ossia.io Contributors"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Sequencer"]
 frameworks = ["Qt6"]
 architectures = ["x86_64", "arm64"]

@@ -5,7 +5,7 @@ date = "2026-08-30T07:22:34Z"
 authors = ["Ricardo Villalba"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Media player"]
 frameworks = ["Qt5"]
 architectures = ["x86_64"]

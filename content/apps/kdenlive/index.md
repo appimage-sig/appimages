@@ -5,7 +5,7 @@ date = "2026-11-06 16:51:00"
 authors = ["Kdenlive Team"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Video Editor"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]

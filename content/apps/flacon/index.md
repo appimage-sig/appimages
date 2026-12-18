@@ -5,7 +5,7 @@ date = "2026-07-26T14:08:50Z"
 authors = ["Flacon team"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["CD ripper"]
 frameworks = ["Qt5"]
 architectures = ["x86_64","arm64"]

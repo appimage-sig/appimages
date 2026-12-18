@@ -5,7 +5,7 @@ date = "2026-12-03T11:03:05Z"
 authors = ["MuseScore BVBA"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Audio editor"]
 frameworks = ["Qt6"]
 architectures = ["x86_64", "arm64"]

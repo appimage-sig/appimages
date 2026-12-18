@@ -5,7 +5,7 @@ date = "2026-12-12T09:56:35Z"
 authors = ["Nguyễn Đức Tuấn Minh"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Music Streaming client", "YouTube Music Client"]
 frameworks = ["Kotlin Multiplatform"]
 architectures = ["x86_64"]

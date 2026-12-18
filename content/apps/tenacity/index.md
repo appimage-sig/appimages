@@ -5,7 +5,7 @@ date = "2026-07-06 01:42:00"
 authors = ["Tenacity community"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 frameworks = ["wxWidgets"]
 tags = ["Audio editor", "DAW"]
 architectures = ["x86_64"]

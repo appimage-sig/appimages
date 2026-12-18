@@ -5,7 +5,7 @@ date = "2026-04-05 02:50:00"
 authors = ["LMMS"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["DAW", "Audio Editor"]
 frameworks = ["Qt5"]
 architectures = ["x86_64", "arm64"]

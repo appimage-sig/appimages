@@ -5,7 +5,7 @@ date = "2026-09-11 20:23:00"
 authors = ["Peter Rudenko and contributors"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Audio editor"]
 frameworks = ["JUCE"]
 architectures = ["x86_64"]

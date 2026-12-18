@@ -5,7 +5,7 @@ date = "2026-12-16T00:09:32Z"
 authors = ["Robert Kausch"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Audio Converter"]
 frameworks = ["GTK+3"]
 architectures = ["x86_64", "arm64", "x86", "armv7l", "riscv64", "ppc64el"]

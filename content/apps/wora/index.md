@@ -5,7 +5,7 @@ date = "2025-01-25T10:58:21Z"
 authors = ["Aaryan Kapoor"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Offline music player"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]

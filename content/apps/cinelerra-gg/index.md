@@ -5,7 +5,7 @@ date = "2026-10-31 17:35:00"
 authors = ["Cinelerra GG community"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Video Editor"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]

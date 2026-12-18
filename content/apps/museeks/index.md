@@ -5,7 +5,7 @@ date = "2026-02-19T11:37:01Z"
 authors = ["Pierre de la Martinière"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Offline music player"]
 frameworks = ["Tauri"]
 architectures = ["x86_64", "arm64"]

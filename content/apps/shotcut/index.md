@@ -5,7 +5,7 @@ date = "2026-11-16T20:03:52Z"
 authors = ["Meltytech"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Video Editor"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]

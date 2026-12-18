@@ -41,7 +41,7 @@ navigation = [
     { url = "$BASE_URL", title = "Home" },
     { url = "$BASE_URL/apps", title = "Apps" },
     { url = "", title = "Categories", submenu = [
-        { url = "$BASE_URL/categories/audiovideo", title = "Audio & Video" },
+        { url = "$BASE_URL/categories/audio-video", title = "Audio & Video" },
         { url = "$BASE_URL/categories/development", title = "Development" },
         { url = "$BASE_URL/categories/finance", title = "Finance" },
         { url = "$BASE_URL/categories/games", title = "Games" },
@@ -65,7 +65,7 @@ keywords = ["AppImage", "Linux", "Software Center", "Software Catalog"]
 [extra.footer]
 menu = [
     { url = "$BASE_URL", title = "Home" },
-        { url = "$BASE_URL/categories/audiovideo", title = "Audio & Video" },
+        { url = "$BASE_URL/categories/audio-video", title = "Audio & Video" },
         { url = "$BASE_URL/categories/development", title = "Development" },
         { url = "$BASE_URL/categories/finance", title = "Finance" },
         { url = "$BASE_URL/categories/games", title = "Games" },

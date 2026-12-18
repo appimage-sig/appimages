@@ -5,7 +5,7 @@ date = "2026-11-20T04:59:14Z"
 authors = ["Gyroflow Team"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Video stabilization", "Cross-platform software"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]

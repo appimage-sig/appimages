@@ -5,7 +5,7 @@ date = "2026-12-07T23:08:59Z"
 authors = ["OpenShot Studios"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Video Editor"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]

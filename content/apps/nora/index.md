@@ -5,7 +5,7 @@ date = "2025-03-29T11:33:45Z"
 authors = ["Sandakan Nipunajith"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Offline music player"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]

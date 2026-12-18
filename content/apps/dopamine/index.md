@@ -5,7 +5,7 @@ date = "2026-11-07T22:23:40Z"
 authors = ["Digimezzo"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Local Music Player"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]

@@ -5,7 +5,7 @@ date = "2026-12-04T14:29:44Z"
 authors = ["Aurélien Hamy"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Music streaming client", "Cross-platform software"]
 frameworks = ["Electron"]
 architectures = ["x86_64", "arm64"]

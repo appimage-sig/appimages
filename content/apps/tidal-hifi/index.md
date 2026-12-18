@@ -5,7 +5,7 @@ date = "2026-11-02T17:58:45Z"
 authors = ["Rick van Lieshout"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Music streaming client", "Tidal Client"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]

@@ -5,7 +5,7 @@ date = "2026-10-24T17:27:43Z"
 authors = ["Aleksey Shpakovsky"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Music streaming client", "SoundCloud client", "YouTube Music client", "YouTube Client"]
 frameworks = ["Electron"]
 architectures = ["x86_64", "arm64"]

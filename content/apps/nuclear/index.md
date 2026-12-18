@@ -5,7 +5,7 @@ date = "2026-12-13T01:33:26Z"
 authors = ["nukeop"]
 
 [taxonomies]
-categories = ["AudioVideo"]
+categories = ["Audio & Video"]
 tags = ["Music streaming client", "YouTube Music client", "Soundcloud client"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
