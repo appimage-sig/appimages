@@ -6,7 +6,7 @@ authors = ["Jim Kroon"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tool", "Streaming games"]
+tags = ["Gaming tool", "Streaming software"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["MIT"]

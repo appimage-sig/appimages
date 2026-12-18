@@ -6,7 +6,7 @@ authors = ["Faugus"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tool"]
+tags = ["Gaming tool", "Game Launcher"]
 frameworks = ["GTK4"]
 architectures = ["x86_64"]
 license = ["MIT"]

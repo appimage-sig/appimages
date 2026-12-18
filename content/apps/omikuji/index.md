@@ -6,7 +6,7 @@ authors = ["reakjra"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Gaming tool", "Game launcher", "Epic Games", "Steam", "Amazon"]
+tags = ["Gaming tool", "Game launcher", "Epic Games", "Steam", "Amazon", "Discord Rich Presence"]
 frameworks = ["Qt6"]
 architectures = ["x86_64"]
 license = ["GPL-3.0"]

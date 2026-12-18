@@ -6,7 +6,7 @@ authors = ["Sandakan Nipunajith"]
 
 [taxonomies]
 categories = ["Audio & Video"]
-tags = ["Offline music player"]
+tags = ["Offline music player", "Discord Rich Presence"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["MIT"]

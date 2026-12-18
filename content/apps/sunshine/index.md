@@ -6,7 +6,7 @@ authors = ["LizardByte"]
 
 [taxonomies]
 categories = ["Games"]
-tags = ["Streaming software"]
+tags = ["Gaming tool", "Streaming software"]
 architectures = ["x86_64"]
 license = ["GPL-3.0"]
 

@@ -6,7 +6,7 @@ authors = ["nukeop"]
 
 [taxonomies]
 categories = ["Audio & Video"]
-tags = ["Music streaming client", "YouTube Music client", "Soundcloud client"]
+tags = ["Music streaming client", "YouTube Music client", "Soundcloud client", "Discord Rich Presence"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["AGPL-3.0"]

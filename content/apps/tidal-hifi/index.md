@@ -6,7 +6,7 @@ authors = ["Rick van Lieshout"]
 
 [taxonomies]
 categories = ["Audio & Video"]
-tags = ["Music streaming client", "Tidal Client"]
+tags = ["Music streaming client", "Tidal Client", "Discord Rich Presence"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["MIT"]

@@ -6,7 +6,7 @@ authors = ["Digimezzo"]
 
 [taxonomies]
 categories = ["Audio & Video"]
-tags = ["Local Music Player"]
+tags = ["Local Music Player", "Discord Rich Presence"]
 frameworks = ["Electron"]
 architectures = ["x86_64"]
 license = ["GPL-3.0"]

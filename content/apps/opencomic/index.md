@@ -6,7 +6,7 @@ authors = ["Oleguer Llopart"]
 
 [taxonomies]
 categories = ["Productivity"]
-tags = ["eBook Reader"]
+tags = ["eBook Reader", "Comic Reader", "Discord Rich Presence"]
 frameworks = ["Electron"]
 architectures = ["x86_64", "arm64"]
 license = ["GPL-3.0"]
