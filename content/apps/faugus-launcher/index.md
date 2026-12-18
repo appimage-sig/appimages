@@ -1,7 +1,7 @@
 +++
 title = "Faugus Launcher"
 description = "A simple and lightweight app for running Windows games using UMU-Launcher"
-date = "YYYY-MM-DDThh:mm:ssZ"
+date = "2026-12-15T15:18:00Z"
 authors = ["Faugus"]
 
 [taxonomies]
