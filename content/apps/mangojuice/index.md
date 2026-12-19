@@ -1,7 +1,7 @@
 +++
 title = "MangoJuice"
 description = "MangoJuice is an application for easily editing MangoHUD settings, which in turn is an Overlay solution for tracking load and other parameters in games and other software"
-date = "2026-08-08T15:20:00Z"
+date = "2026-08-08T12:20:46Z"
 authors = ["Radiolamp"]
 
 [taxonomies]

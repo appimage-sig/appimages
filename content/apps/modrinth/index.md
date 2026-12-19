@@ -1,7 +1,7 @@
 +++
 title = "Modrinth"
 description = "Open-source mod platform, built by the community, for the community."
-date = "2026-12-11T20:23:32Z"
+date = "2026-12-18T19:18:25Z"
 authors = ["Rinth"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ translations = "https://crowdin.com/project/modrinth"
 screenshots = "https://cdn-raw.modrinth.com/app-landing/app-screenshot.webp"
 bugtracker = "https://github.com/modrinth/code/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/modrinth/index.md"
-install_x86_64 = "https://github.com/modrinth/code/releases/download/v0.24.2/Modrinth.App_0.24.2_amd64.AppImage"
-install_arm64 = "https://github.com/modrinth/code/releases/download/v0.24.2/Modrinth.App_0.24.2_aarch64.AppImage"
+install_x86_64 = "https://github.com/modrinth/code/releases/download/v0.25.0/Modrinth.App_0.25.0_amd64.AppImage"
+install_arm64 = "https://github.com/modrinth/code/releases/download/v0.25.0/Modrinth.App_0.25.0_aarch64.AppImage"
 +++

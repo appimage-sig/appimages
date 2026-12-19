@@ -1,7 +1,7 @@
 +++
 title = "Avogadro"
 description = "Advanced molecular editor designed for cross-platform use in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas"
-date = "2026-12-15T01:05:15Z"
+date = "2026-12-17T22:10:10Z"
 authors = ["Open Chemistry"]
 
 [taxonomies]

@@ -1,7 +1,7 @@
 +++
 title = "Session"
 description = "Session Desktop - A Decentralized, Onion Routed, Private Messenger"
-date = "2026-12-14T04:18:51Z"
+date = "2026-12-18T04:09:37Z"
 authors = ["The Oxen Project"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://donorbox.org/optf-donation"
 translations = "https://crowdin.com/project/session-crossplatform-strings"
 bugtracker = "https://github.com/session-foundation/session-desktop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/session/index.md"
-install_x86_64 = "https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-linux-x86_64-1.19.0.AppImage"
+install_x86_64 = "https://github.com/session-foundation/session-desktop/releases/download/v1.19.2/session-desktop-linux-x86_64-1.19.2.AppImage"
 +++

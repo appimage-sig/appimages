@@ -1,7 +1,7 @@
 +++
 title = "Faugus Launcher"
 description = "A simple and lightweight app for running Windows games using UMU-Launcher"
-date = "2026-12-15T15:18:00Z"
+date = "2026-12-18T15:19:41Z"
 authors = ["Faugus"]
 
 [taxonomies]
@@ -18,5 +18,5 @@ donations = "https://ko-fi.com/faugus"
 translations = "https://hosted.weblate.org/projects/faugus-launcher/faugus-launcher/"
 screenshots = "https://raw.githubusercontent.com/Faugus/faugus-launcher/49fa968b/screenshots/main-list.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/faugus-launcher/index.md"
-install_x86_64 = "https://github.com/Faugus/faugus-launcher/releases/download/2.6.5/Faugus-2.6.5-1-x86_64.AppImage"
+install_x86_64 = "https://github.com/Faugus/faugus-launcher/releases/download/2.6.6/Faugus-2.6.6-1-x86_64.AppImage"
 +++

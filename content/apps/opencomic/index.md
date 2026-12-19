@@ -1,7 +1,7 @@
 +++
 title = "OpenComic"
 description = "Comic and manga reader"
-date = "2026-12-07T18:43:00Z"
+date = "2026-12-07T15:54:33Z"
 authors = ["Oleguer Llopart"]
 
 [taxonomies]

@@ -1,7 +1,7 @@
 +++
 title = "SimpMusic"
 description = "A cross-platform music app using YouTube Music for backend"
-date = "2026-12-12T09:56:35Z"
+date = "2026-12-19T06:10:05Z"
 authors = ["Nguyễn Đức Tuấn Minh"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://www.simpmusic.org/donate"
 translations = "https://crowdin.com/project/simpmusic"
 screenshots = "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/refs/heads/dev/asset/screenshot/19.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/`$TITLE`/index.md"
-install_x86_64 = "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-x86_64.AppImage"
+install_x86_64 = "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-x86_64.AppImage"
 +++

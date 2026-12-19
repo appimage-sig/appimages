@@ -1,7 +1,7 @@
 +++
 title = "ZapZap"
 description = "Desktop client for WhatsApp"
-date = "2026-10-15T22:32:00Z"
+date = "2026-10-15T19:33:55Z"
 authors = ["Rafael Tosta"]
 
 [taxonomies]

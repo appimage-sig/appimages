@@ -1,7 +1,7 @@
 +++
 title = "ksnip"
 description = "ksnip the cross-platform screenshot and annotation tool"
-date = "2026-12-15T09:31:46Z"
+date = "2026-12-18T13:22:19Z"
 authors = ["Damir Porobić"]
 
 [taxonomies]

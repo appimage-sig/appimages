@@ -1,7 +1,7 @@
 +++
 title = "Zen Browser"
 description = "Performance-optimized and privacy-focused browser built atop Firefox"
-date = "2026-12-10T13:19:59Z"
+date = "2026-12-19T12:27:35Z"
 authors = ["Zen Browser Team"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ donations = "https://zen-browser.app/donate"
 translations = "https://crowdin.com/project/zen-browser"
 bugtracker = "https://github.com/zen-browser/desktop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/zen-browser/index.md"
-install_x86_64 = "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-x86_64.AppImage"
-install_arm64 = "https://github.com/zen-browser/desktop/releases/download/1.26b/zen-aarch64.AppImage"
+install_x86_64 = "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-x86_64.AppImage"
+install_arm64 = "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen-aarch64.AppImage"
 +++

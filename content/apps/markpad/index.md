@@ -1,7 +1,7 @@
 +++
 title = "Markpad"
 description = "The Notepad equivalent for Markdown"
-date = "2026-12-04T14:21:00Z"
+date = "2026-12-04T11:21:54Z"
 authors = ["Alec Ames"]
 
 [taxonomies]
