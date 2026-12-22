@@ -1,7 +1,7 @@
 +++
 title = "WebCord"
 description = "A Discord and SpaceBar :electron:-based client implemented without Discord API."
-date = "2026-07-12T21:29:24Z"
+date = "2026-12-21T22:30:05Z"
 authors = ["SpacingBat3"]
 
 [taxonomies]
@@ -18,7 +18,7 @@ translations = "https://hosted.weblate.org/projects/webcord"
 donations = "https://github.com/sponsors/SpacingBat3"
 bugtracker = "https://github.com/SpacingBat3/WebCord/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/webcord/index.md"
-install_x86_64 = "https://github.com/SpacingBat3/WebCord/releases/download/v4.14.0/WebCord-4.14.0-x64.AppImage"
-install_arm64 = "https://github.com/SpacingBat3/WebCord/releases/download/v4.14.0/WebCord-4.14.0-arm64.AppImage"
-install_armv7l = "https://github.com/SpacingBat3/WebCord/releases/download/v4.14.0/WebCord-4.14.0-arm64.AppImage"
+install_x86_64 = "https://github.com/SpacingBat3/WebCord/releases/download/v5.0.3/WebCord-5.0.3-x64.AppImage"
+install_arm64 = "https://github.com/SpacingBat3/WebCord/releases/download/v5.0.3/WebCord-5.0.3-arm64.AppImage"
+install_armv7l = "https://github.com/SpacingBat3/WebCord/releases/download/v5.0.3/WebCord-5.0.3-arm64.AppImage"
 +++

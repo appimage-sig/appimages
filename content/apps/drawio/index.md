@@ -1,7 +1,7 @@
 +++
 title = "draw.io"
 description = "Security-first diagramming for teams."
-date = "2026-12-14T23:14:08Z"
+date = "2026-12-20T20:03:19Z"
 authors = ["JGraph"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ repository = "https://github.com/jgraph/drawio-desktop"
 bugtracker = "https://github.com/jgraph/drawio-desktop/issues"
 screenshots = "https://raw.githubusercontent.com/jgraph/drawio-desktop/master/screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/drawio/index.md"
-install_x86_64 = "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-x86_64-32.8.8.AppImage"
-install_arm64 = "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-arm64-32.8.8.AppImage"
+install_x86_64 = "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-x86_64-33.0.6.AppImage"
+install_arm64 = "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-arm64-33.0.6.AppImage"
 +++

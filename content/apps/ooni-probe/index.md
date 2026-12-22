@@ -1,7 +1,7 @@
 +++
 title = "OONI Probe"
 description = " OONI Probe network measurement tool for detecting internet censorship "
-date = "2026-11-09T12:01:16Z"
+date = "2026-12-21T14:20:46Z"
 authors = ["Open Observatory of Network Interference (OONI)"]
 
 [taxonomies]
@@ -17,5 +17,5 @@ repository = "https://github.com/ooni/probe-multiplatform"
 translations = "https://localizationlab.weblate.cloud/engage/ooni/"
 bugtracker = "https://github.com/ooni/probe-multiplatform/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/ooni-probe/index.md"
-install_x86_64 = "https://github.com/ooni/probe-multiplatform/releases/download/v6.3.1/OONI-Probe-6.3.1-x86_64.AppImage"
+install_x86_64 = "https://github.com/ooni/probe-multiplatform/releases/download/v6.3.2/OONI-Probe-6.3.2-x86_64.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Butterfly"
 description = "Powerful, minimalistic, cross-platform, opensource note-taking app"
-date = "2026-12-11T20:22:18Z"
+date = "2026-12-22T14:44:10Z"
 authors = ["LinwoodDev"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ bugtracker = "https://github.com/LinwoodDev/Butterfly/issues"
 translations = "https://translate.linwood.dev/butterfly"
 screenshots = "https://raw.githubusercontent.com/LinwoodDev/Butterfly/9cfb9d1f8b1d5862f7ef0bbc45df909d8be82782/docs/src/assets/img/main.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/butterfly/index.md"
-install_x86_64 = "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4/linwood-butterfly-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4/linwood-butterfly-linux-arm64.AppImage"
+install_x86_64 = "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.5/linwood-butterfly-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.5/linwood-butterfly-linux-arm64.AppImage"
 +++

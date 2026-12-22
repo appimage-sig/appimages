@@ -1,7 +1,7 @@
 +++
 title = "DB Browser for SQLite"
 description = "High quality, visual, open source tool to create, design, and edit database files compatible with SQLite"
-date = "2026-12-18T10:02:22Z"
+date = "2026-12-21T10:11:18Z"
 authors = ["DB Browser for SQLite Team"]
 
 [taxonomies]
@@ -20,5 +20,5 @@ translations = "https://github.com/sqlitebrowser/sqlitebrowser/wiki/Translations
 bugtracker = "https://github.com/sqlitebrowser/sqlitebrowser/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/sqlitebrowser/index.md"
 install_x86_64 = "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLCipher-dev-2206215-x86.64.AppImage"
-install_arm64 = "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-b106233-aarch64.AppImage"
+install_arm64 = "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-fabe566-aarch64.AppImage"
 +++

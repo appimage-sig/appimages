@@ -1,7 +1,7 @@
 +++
 title = "Ossia Score"
 description = "ossia score is a sequencer for audio-visual artists, designed to create interactive shows."
-date = "2026-12-19T16:17:43Z"
+date = "2026-12-22T17:49:22Z"
 authors = ["ossia.io Contributors"]
 
 [taxonomies]

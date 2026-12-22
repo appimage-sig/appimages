@@ -1,7 +1,7 @@
 +++
 title = "QField"
 description = "Geodata collection app."
-date = "2026-12-12T10:35:10Z"
+date = "2026-12-21T07:54:39Z"
 authors = ["OPENGIS.ch"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = "https://github.com/sponsors/opengisch"
 translations = "https://explore.transifex.com/opengisch/qfield-for-qgis"
 bugtracker = "https://github.com/opengisch/QField/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/qfield/index.md"
-install_x86_64 = "https://github.com/opengisch/QField/releases/download/v4.4.1/qfield-v4.4.1-linux-x64.AppImage"
+install_x86_64 = "https://github.com/opengisch/QField/releases/download/v4.4.2/qfield-v4.4.2-linux-x64.AppImage"
 +++

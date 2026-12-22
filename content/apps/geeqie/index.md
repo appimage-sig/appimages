@@ -1,7 +1,7 @@
 +++
 title = "Geeqie"
 description = "Graphics file browser utility"
-date = "2026-12-16T19:14:26Z"
+date = "2026-12-21T17:08:38Z"
 authors = ["Geeqie developers"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ translations = "https://github.com/BestImageViewer/geeqie/blob/master/TRANSLATOR
 screenshots = "https://raw.githubusercontent.com/BestImageViewer/geeqie-test-images/main/screenshots/Screenshot_2017-08-13_12-02-32_rescaled.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/geeqie/index.md"
 install_x86_64 = "https://github.com/BestImageViewer/geeqie/releases/download/continuous/Geeqie-latest-x86_64.AppImage"
-install_arm64 = "https://github.com/BestImageViewer/geeqie/releases/download/continuous/Geeqie-minimal-latest-aarch64.AppImage"
+install_arm64 = "https://github.com/BestImageViewer/geeqie/releases/download/continuous/Geeqie-latest-aarch64.AppImage"
 +++

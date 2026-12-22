@@ -1,7 +1,7 @@
 +++
 title = "Obsidian"
 description = "Markdown-based knowledge base"
-date = "2026-11-12T15:11:49Z"
+date = "2026-12-22T16:13:32Z"
 authors = ["Obsidian Team"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ budgtracker = "https://forum.obsidian.md/c/bug-reports/7"
 translations = "https://github.com/obsidianmd/obsidian-translations"
 screenshots = "https://obsidian.md/images/screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/obsidian/index.md"
-install_x86_64 = "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1-arm64.AppImage"
-install_arm64 = "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1-arm64.AppImage"
+install_x86_64 = "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2-arm64.AppImage"
+install_arm64 = "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2-arm64.AppImage"
 +++

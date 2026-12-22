@@ -1,7 +1,7 @@
 +++
 title = "ZapZap"
 description = "Desktop client for WhatsApp"
-date = "2026-10-15T19:33:55Z"
+date = "2026-12-21T16:46:59Z"
 authors = ["Rafael Tosta"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://rtosta.com/zapzap/#donate"
 translations = ""
 screenshots = "https://raw.githubusercontent.com/rafatosta/zapzap/7.4.2/share/screenshots/zapzap-main-chat.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/zapzap/index.md"
-install_x86_64 = "https://github.com/rafatosta/zapzap/releases/download/7.5.1/ZapZap-7.5.1-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/rafatosta/zapzap/releases/download/7.5.1/ZapZap-7.5.1-linux-aarch64.AppImage"
+install_x86_64 = "https://github.com/rafatosta/zapzap/releases/download/7.5.3/ZapZap-7.5.3-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/rafatosta/zapzap/releases/download/7.5.3/ZapZap-7.5.3-linux-aarch64.AppImage"
 +++

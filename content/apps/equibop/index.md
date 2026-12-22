@@ -1,7 +1,7 @@
 +++
 title = "Equibop"
 description = "Equibop is a fork of Vesktop."
-date = "2026-12-19T20:59:37Z"
+date = "2026-12-20T19:48:29Z"
 authors = ["Equicord"]
 
 [taxonomies]
@@ -15,6 +15,6 @@ license = ["GPL-3.0"]
 repository = "https://github.com/Equicord/Equibop"
 bugtracker = "https://github.com/Equicord/Equibop/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/equibop/index.md"
-install_x86_64 = "https://github.com/Equicord/Equibop/releases/download/v3.3.7/Equibop-3.3.7-arm64.AppImage"
-install_arm64 = "https://github.com/Equicord/Equibop/releases/download/v3.3.7/Equibop-3.3.7-arm64.AppImage"
+install_x86_64 = "https://github.com/Equicord/Equibop/releases/download/v3.3.8/Equibop-3.3.8-arm64.AppImage"
+install_arm64 = "https://github.com/Equicord/Equibop/releases/download/v3.3.8/Equibop-3.3.8-arm64.AppImage"
 +++
