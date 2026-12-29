@@ -1,7 +1,7 @@
 +++
 title = "Sidra"
 description = "A minimal Apple Music desktop clien"
-date = "2026-12-15T09:52:45Z"
+date = "2026-12-25T17:50:12Z"
 authors = ["Martin Wimpress"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/flexiondotorg"
 translations = ""
 screenshots = "https://raw.githubusercontent.com/wimpysworld/sidra/refs/heads/main/assets/sidra-screenshot.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/sidra/index.md"
-install_x86_64 = "https://github.com/wimpysworld/sidra/releases/download/1.3.4/Sidra-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/wimpysworld/sidra/releases/download/1.3.4/Sidra-linux-arm64.AppImage"
+install_x86_64 = "https://github.com/wimpysworld/sidra/releases/download/1.3.5/Sidra-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/wimpysworld/sidra/releases/download/1.3.5/Sidra-linux-arm64.AppImage"
 +++

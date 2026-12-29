@@ -1,7 +1,7 @@
 +++
 title = "MangoJuice"
 description = "MangoJuice is an application for easily editing MangoHUD settings, which in turn is an Overlay solution for tracking load and other parameters in games and other software"
-date = "2026-08-08T12:20:46Z"
+date = "2026-12-27T22:36:53Z"
 authors = ["Radiolamp"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ donations = "https://www.donationalerts.com/r/radiolamp"
 translations = ""
 screenshots = "https://raw.githubusercontent.com/radiolamp/mangojuice-donate/refs/heads/main/images/screen1.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/`$TITLE`/index.md"
-install_x86_64 = "https://github.com/radiolamp/mangojuice/releases/download/1.0.0/MangoJuice-1.0.0-x86_64.AppImage"
-install_arm64 = "https://github.com/radiolamp/mangojuice/releases/download/1.0.0/MangoJuice-1.0.0-aarch64.AppImage"
+install_x86_64 = "https://github.com/radiolamp/mangojuice/releases/download/1.0.1/MangoJuice-1.0.1-anylinux-x86_64.AppImage"
+install_arm64 = "https://github.com/radiolamp/mangojuice/releases/download/1.0.1/MangoJuice-1.0.1-anylinux-aarch64.AppImage"
 +++

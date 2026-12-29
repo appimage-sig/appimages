@@ -1,7 +1,7 @@
 +++
 title = "Flow Browser"
 description = "A modern, tabbed web browser with Chrome extension support—built on Electron."
-date = "2026-04-15T12:35:00Z"
+date = "2026-12-23T15:49:51Z"
 authors = ["Evan"]
 
 [taxonomies]
@@ -17,6 +17,6 @@ repository = "https://github.com/multiboxlabs/flow-browser"
 bugtracker = "https://github.com/multiboxlabs/flow-browser/issues"
 screenshots = "https://raw.githubusercontent.com/MultiboxLabs/flow-browser/refs/heads/main/docs/assets/screenshots/beta-browser-1.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/flow-browser/index.md"
-install_x86_64 = "https://github.com/MultiboxLabs/flow-browser/releases/download/v0.12.0/flow-browser-0.12.0-x86_64.AppImage"
-install_arm64 = "https://github.com/MultiboxLabs/flow-browser/releases/download/v0.12.0/flow-browser-0.12.0-arm64.AppImage"
+install_x86_64 = "https://github.com/MultiboxLabs/flow-browser/releases/download/v0.13.0/flow-browser-0.13.0-x86_64.AppImage"
+install_arm64 = "https://github.com/MultiboxLabs/flow-browser/releases/download/v0.13.0/flow-browser-0.13.0-arm64.AppImage"
 +++

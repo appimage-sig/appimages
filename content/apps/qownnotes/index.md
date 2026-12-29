@@ -1,7 +1,7 @@
 +++
 title = "QOwnNotes"
 description = "Open source notepad with Markdown support and todo list manager for GNU/Linux"
-date = "2026-12-22T15:01:40Z"
+date = "2026-12-29T18:03:46Z"
 authors = ["Patrizio Bekerle"]
 
 [taxonomies]

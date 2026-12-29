@@ -1,7 +1,7 @@
 +++
 title = "qBittorrent-Enhanced-Edition"
 description = "qBittorrent is a bittorrent client programmed in C++ / Qt"
-date = "2026-11-28T18:56:19Z"
+date = "2026-12-27T16:42:28Z"
 authors = ["c0re100"]
 
 [taxonomies]
@@ -16,6 +16,6 @@ screenshots = "https://raw.githubusercontent.com/qbittorrent/qBittorrent-website
 repository = "https://github.com/c0re100/qBittorrent-Enhanced-Edition"
 bugtracker = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/issues"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/qBittorrent/index.md"
-install_x86_64 = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.3.1.10/qBittorrent-Enhanced-Edition-x86_64.AppImage"
-install_arm64 = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.3.1.10/qBittorrent-Enhanced-Edition-aarch64.AppImage"
+install_x86_64 = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.3.2.10/qBittorrent-Enhanced-Edition-x86_64.AppImage"
+install_arm64 = "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-5.3.2.10/qBittorrent-Enhanced-Edition-aarch64.AppImage"
 +++

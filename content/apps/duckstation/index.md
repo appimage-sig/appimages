@@ -1,7 +1,7 @@
 +++
 title = "DuckStation"
 description = "Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64"
-date = "2026-12-18T03:15:03Z"
+date = "2026-12-26T03:06:38Z"
 authors = ["Connor McLaughlin"]
 
 [taxonomies]

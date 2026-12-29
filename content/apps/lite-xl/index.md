@@ -1,7 +1,7 @@
 +++
 title = "Lite XL"
 description = "A lightweight text editor written in Lua"
-date = "2026-12-21T23:14:55Z"
+date = "2026-12-28T21:03:22Z"
 authors = ["Lite XL Team"]
 
 [taxonomies]

@@ -1,7 +1,7 @@
 +++
 title = "OpenComic"
 description = "Comic and manga reader"
-date = "2026-12-07T15:54:33Z"
+date = "2026-12-27T18:03:19Z"
 authors = ["Oleguer Llopart"]
 
 [taxonomies]
@@ -20,5 +20,5 @@ translations = "https://github.com/ollm/OpenComic/blob/master/TRANSLATE.md"
 screenshots = "https://raw.githubusercontent.com/ollm/OpenComic/master/images/screenshots/main.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/opencomic/index.md"
 install_x86_64 = "https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1.AppImage"
-install_arm64 = "https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-arm64.AppImage"
+install_arm64 = "https://github.com/ollm/OpenComic/releases/download/v2.0.2/OpenComic-2.0.2-arm64.AppImage"
 +++
