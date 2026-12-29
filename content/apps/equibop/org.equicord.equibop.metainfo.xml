@@ -30,11 +30,19 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="3.3.8" date="2026-12-20" type="stable">
+      <url>https://github.com/Equicord/Equibop/releases/tag/v3.3.8</url>
+      <description/>
+    </release>
+    <release version="3.3.7" date="2026-12-19" type="stable">
+      <url>https://github.com/Equicord/Equibop/releases/tag/v3.3.7</url>
+      <description/>
+    </release>
     <release version="3.3.6" date="2026-12-04" type="stable">
       <url>https://github.com/Equicord/Equibop/releases/tag/v3.3.6</url>
       <description/>
     </release>
-    <release version="v3.3.5" date="2026-12-04" type="stable">
+    <release version="3.3.5" date="2026-12-04" type="stable">
       <url>https://github.com/Equicord/Equibop/releases/tag/v3.3.5</url>
       <description>
         <p>What's Changed</p>
@@ -204,7 +212,7 @@
         </ul>
       </description>
     </release>
-    <release version="3.1.4" date="2025-12-7" type="stable">
+    <release version="3.1.4" date="2025-12-07" type="stable">
       <url>https://github.com/Equicord/Equibop/releases/tag/v3.1.4</url>
       <description>
         <p>What's Changed</p>

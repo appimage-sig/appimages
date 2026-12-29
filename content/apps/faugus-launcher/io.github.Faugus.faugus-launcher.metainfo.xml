@@ -56,38 +56,37 @@
   <launchable type="desktop-id">io.github.Faugus.faugus-launcher.desktop</launchable>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/49fa968b/screenshots/main-list.png</image>
-      <caption>Main window: List interface mode</caption>
+      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/e9bb531/screenshots/main-showcase.png</image>
+      <caption>Showcase interface mode</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/49fa968b/screenshots/main-grid.png</image>
-      <caption>Main window: Grid interface mode</caption>
+      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/e9bb531/screenshots/main-covers.png</image>
+      <caption>Covers interface mode</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/49fa968b/screenshots/main-covers.png</image>
-      <caption>Main window: Covers interface mode</caption>
+      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/e9bb531/screenshots/main-grid.png</image>
+      <caption>Grid interface mode</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/49fa968b/screenshots/main-carrousel.png</image>
-      <caption>Main window: Carousel interface mode</caption>
+      <image>https://raw.githubusercontent.com/Faugus/faugus-launcher/e9bb531/screenshots/main-list.png</image>
+      <caption>List interface mode</caption>
     </screenshot>
   </screenshots>
   <releases>
-    <release version="2.6.5" date="2026-12-14">
+    <release version="2.7.4" date="2026-12-29">
       <description>
         <ul>
-          <li>Added GOG support: sign in, library, install, update, repair and uninstall, in place of GOG Galaxy.</li>
-          <li>Added a Cloud Saves option for GOG and Epic games.</li>
-          <li>The install location of Epic and GOG games can now be changed.</li>
-          <li>Fixed Epic games that need prerequisites, such as Ubisoft games, by installing them in the prefix on first launch.</li>
-          <li>Fixed Rockstar games from Epic by launching them through a fake EpicGamesLauncher.exe.</li>
-          <li>The launcher list is now split into games and launchers, with section headers.</li>
-          <li>Removed the Run button and reorganized the Add/Edit Game tools.</li>
-          <li>Now shows the Flow Scale value in the Lossless Scaling settings.</li>
-          <li>Now shows the icon chosen for the game on the taskbar.</li>
-          <li>Unified and smoothed the window animations.</li>
-          <li>Fixed gamepad navigation inside pages, including comboboxes and the sidebar.</li>
-          <li>Fixed the List mode window size when opening pages on Hyprland.</li>
+          <li>Separated the store options from Tools.</li>
+          <li>Added update options for Steam, GOG, Epic Games and Battle.net games.</li>
+          <li>Added a DLCs option for Steam, GOG and Epic Games.</li>
+          <li>Added an OptiScaler option.</li>
+          <li>Added an Update button for the Latest Protons in Proton Manager.</li>
+          <li>Now the Power Menu uses logind to shut down and reboot and works with Flatpak as well.</li>
+          <li>Faster Battle.net (Experimental) login on launch.</li>
+          <li>Playtime is now counted only after the game starts.</li>
+          <li>Fixed the splash window reopening over running games.</li>
+          <li>Fixed GOG games imported from Heroic being downloaded again.</li>
+          <li>Fixed thin lines around covers and kept them at an exact 2:3 ratio at every zoom level.</li>
           <li>Updated translations.</li>
         </ul>
       </description>

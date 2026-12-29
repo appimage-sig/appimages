@@ -24,6 +24,109 @@
     </p>
   </description>
   <releases>
+    <release version="0.27.1" date="2026-12-26">
+      <description>
+        <ul>
+          <li>Added: Inline template literals (Settings -> Interface)</li>
+          <li>Added: Notice about Omikuji renaming to Mitsuki</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.27.0" date="2026-12-26">
+      <description>
+        <ul>
+          <li>Added: Search bar in the settings</li>
+          <li>Added: Playtime sync for Epic and GOG</li>
+          <li>Added: Cloud saves for GOG</li>
+          <li>Added: Dialog to pick between local and cloud saves when they don't match (Epic and GOG)</li>
+          <li>Added: Epic games' prerequisites installation on launch</li>
+          <li>Added: Showcase mode: games alignment, news toggle, frost strength and quality, add button on top toggle (Settings -> Interface)</li>
+          <li>Added: Drag to reorder queued downloads</li>
+          <li>Added: Gacha actions manifest fields in the game context menu</li>
+          <li>Added: Exclude tags field for library categories</li>
+          <li>Added: cli: omikuji endpoints</li>
+          <li>Added: auto chmod gachas companions</li>
+          <li>Changed: Gacha manifests overhaul</li>
+          <li>Changed: Auto fetch unedited gachas icons</li>
+          <li>Changed: Keycap lip for buttons, fields, etc.</li>
+          <li>Changed: Restyled queued downloads</li>
+          <li>Removed: fill_fields theme key (who even used this)</li>
+          <li>Fixed: Clicks not clicking because Qt thought the view was still gliding (literally annoying as hell)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.26.0" date="2026-12-24">
+      <description>
+        <ul>
+          <li>Added: Docked layout for showcase mode (Settings -&gt; Interface -&gt; Layout)</li>
+          <li>Added: News size setting for showcase mode</li>
+          <li>Added: Batch selection with keyboard and controller in showcase mode</li>
+          <li>Added: Switchable edition when importing a gacha already in the library</li>
+          <li>Added: cli: omikuji pad-test</li>
+          <li>Added: Desktop and showcase separate zooms</li>
+          <li>Changed: Enhanced showcase mode a little (shadows, play button, store cards, etc.)</li>
+          <li>Changed: Moved some of the game context menu's entries into a 'Manage' submenu</li>
+          <li>Changed: Check Epic and GOG games for updates on launch by default setting</li>
+          <li>Changed: Fetch Steam games' arts from Steam's store and SGDB</li>
+          <li>Changed: Updated JP, KO, ZH, PL translations</li>
+          <li>Fixed: Gachas downloads failing when the connection drops for a moment (lovely)</li>
+          <li>Fixed: Context menus, display options, dropdowns and logs getting cut off in small windows or with a big biggie zoom</li>
+          <li>Fixed: Store tabs losing focus with kb/controller navigation in showcase mode</li>
+          <li>Fixed: Minor UI fixes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.25.0" date="2026-12-23">
+      <description>
+        <ul>
+          <li>Added: Showcase mode interface (Settings -&gt; Interface -&gt; Interface... huh)</li>
+          <li>Added: Showcase's background art field in game settings</li>
+          <li>Added: Pull history section for Gacha games (Settings -&gt; Gacha tab (Only for some rn until the others get updated~))</li>
+          <li>Added: Merge function for library games (Read the docs) + app tour steps</li>
+          <li>Added: Interface picker in the welcome dialog</li>
+          <li>Changed: cli: omikuji console stays locked in console mode!</li>
+          <li>Changed: Library categories' tags are now case insensitive</li>
+          <li>Removed: Migrations from 0.20.2 and older (update to 0.24.0 first and open it once)</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.24.0" date="2026-12-22">
+      <description>
+        <ul>
+          <li>Added: Azur Promilia (Japan, China, TW/HK/MO, Bilibili)</li>
+          <li>Added: Silver Palace</li>
+          <li>Added: Bilibili editions for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero and Petit Planet</li>
+          <li>Added: Yes i added those in the changelog because im that proud of it</li>
+          <li>Added: Simplified Chinese translation</li>
+          <li>Added: Prefix preparation dialog in Run with Omikuji</li>
+          <li>Changed: Moved gacha logic into WASM modules</li>
+          <li>Changed: Append edition to gacha install folders</li>
+          <li>Changed: Cache gacha posters</li>
+          <li>Changed: Restyled downloads page sections</li>
+          <li>Changed: Updated Japanese, Korean and Polish translations</li>
+          <li>Fixed: Crash when closing the app when qt logs (hopefully)</li>
+          <li>Fixed: Kill Wineserver getting stuck behind a hung game</li>
+          <li>Fixed: Honkai: Star Rail updates failing on tiny patch files (fuck you)</li>
+          <li>Fixed: Retrying a gacha update deleting its pre-download files</li>
+          <li>Fixed: Minor ui fixes</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.23.2" date="2026-12-20">
+      <description>
+        <ul>
+          <li>Added: Log files for apps launched with Run with Exe dialog + show logs toggle</li>
+          <li>Added: .zsync file for AppImage</li>
+          <li>Added: Read layers' x32/x64 folders under /build</li>
+          <li>Added: Polish translation (thanks kahntrazt)</li>
+          <li>Added: Japanese translation</li>
+          <li>Added: Korean translation</li>
+          <li>Changed: Restyled disk space indicator in the install dialogs</li>
+          <li>Changed: Bigger dialogs' text and widgets in console mode</li>
+          <li>Fixed: Hide GOG packs with nothing to install</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.23.1" date="2026-12-13">
       <description>
         <ul>
@@ -641,43 +744,51 @@
   </branding>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/main_library.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/main_library.png</image>
       <caption>Library</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/edit_page.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/showcase_docked.png</image>
+      <caption>Showcase Mode (Docked)</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/site/src/user/ss/showcase.png</image>
+      <caption>Showcase Mode (Floating)</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/edit_page.png</image>
       <caption>Edit Game</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/epic_games_store.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/epic_games_store.png</image>
       <caption>Epic Games Store</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/epic_games_store_download.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/epic_games_store_download.png</image>
       <caption>Epic Install Dialog</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/gacha_store.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/gacha_store.png</image>
       <caption>Gacha Store</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/gacha_store_download.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/gacha_store_download.png</image>
       <caption>Gacha Install Dialog</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/settings_page_interface.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/settings_page_interface.png</image>
       <caption>Interface Settings</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/settings_page_components.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/settings_page_components.png</image>
       <caption>Components Settings</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/console_mode_1.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/console_mode_1.png</image>
       <caption>Console Mode (Carousel)</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/b65ffb70e7cae523272c3b0b74e3467dd009fd3e/docs/screenshots/console_mode_2.png</image>
+      <image>https://raw.githubusercontent.com/omikuji-launcher/omikuji/d7685255a741c6a67b681d04de4f25cdb25fa7d5/docs/screenshots/console_mode_2.png</image>
       <caption>Console Mode (Store)</caption>
     </screenshot>
   </screenshots>

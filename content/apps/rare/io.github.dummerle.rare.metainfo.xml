@@ -46,6 +46,18 @@
     <url type="contribute">https://github.com/RareDevs/Rare</url>
     <url type="vcs-browser">https://github.com/RareDevs/Rare</url>
     <releases>
+        <release version="1.12.0.247" date="2026-12-28">
+            <description>
+                <p>Cobia Cormorant (dev 247)</p>
+            </description>
+            <url>https://github.com/RareDevs/Rare/releases/tag/1.12.0.247</url>
+        </release>
+        <release version="1.12.0.221" date="2026-08-16">
+            <description>
+                <p>Cobia Cormorant (dev 221)</p>
+            </description>
+            <url>https://github.com/RareDevs/Rare/releases/tag/1.12.0.221</url>
+        </release>
         <release version="1.12.0.178" date="2026-06-10">
             <description>
                 <p>Cobia Cormorant (dev 178)</p>
