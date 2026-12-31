@@ -58,7 +58,7 @@
     <p>What you can do:</p>
     <ul>
       <li>Browse history with a paginated commit log, search, and an integrated branch graph</li>
-      <li>Stage and unstage by file, by hunk, or by individual line — with drag and drop</li>
+      <li>Stage and unstage by file, by hunk, or by individual line</li>
       <li>Commit with conventional commit prefixes (feat, fix, docs…) and one-click Co-Authored-By trailers</li>
       <li>Undo and redo staging operations and even file discards</li>
       <li>Resolve merge conflicts in a three-panel visual editor</li>
@@ -72,7 +72,7 @@
       <li>Browse the reflog to recover from accidental reset, rebase, or branch operations</li>
       <li>Manage stashes, submodules, and worktrees from the sidebar</li>
       <li>Edit .gitignore inside the app</li>
-      <li>Use the full keyboard — shortcuts for every common action and Tab-cycling across panels</li>
+      <li>Use the full keyboard — shortcuts for every common action and F6 to move between panels</li>
     </ul>
   </description>
 
@@ -101,6 +101,33 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="1.6.1" date="2026-12-30">
+      <description>
+        <p>Worktrees can now be added and removed from the window, and several problems on narrow screens and with unfinished merges are fixed.</p>
+        <ul>
+          <li>Add a worktree for a new or an existing branch, and remove one without losing changes that are only there</li>
+          <li>Finishing a merge keeps lines of the message that begin with #</li>
+          <li>Git hooks no longer block continuing or aborting a merge or rebase</li>
+          <li>Ctrl+Q works while a dialog is open, and asks before typed text is lost</li>
+          <li>Everything fits a phone, also with text of twice the size</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.6.0" date="2026-12-30">
+      <description>
+        <p>An important update: it fixes several cases in which discarding, unstaging, stashing, switching branches or rebasing could change or lose work it should not have touched. Updating is recommended.</p>
+        <ul>
+          <li>Large repositories open and switch about ten times faster, and use a third of the memory</li>
+          <li>Diffs of any size open, and are loaded only when needed</li>
+          <li>Discarding a new file moves it to the trash</li>
+          <li>Fetch, pull, push and clone show their progress and can be cancelled</li>
+          <li>Files with conflicts are listed in Changes, and a cherry-pick or revert can be continued or aborted</li>
+          <li>Reword in the interactive rebase has a field for the new message</li>
+          <li>Git LFS and git-crypt filters are applied when staging</li>
+          <li>Readable colours in diffs, and all commit options on narrow screens</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.5.0" date="2026-11-02">
       <description>
         <p>Blame and file history are now fast on large repositories (git's own history with 83,000 commits: blame 115 s to under a second, file history 48 s to 0.3 s), and file history no longer lists unrelated merge commits. The sidebar search now finds branches and tags hidden behind "Show all", and "Load more" no longer adds the same commits twice. Adds a Support Development link (Ko-fi) in About and the store listing, and fixes the repository URL in About and the guides.</p>

@@ -14,8 +14,8 @@
   <launchable type="desktop-id">com.super_productivity.SuperProductivity.desktop</launchable>
   <icon type="stock">com.super_productivity.SuperProductivity</icon>
   <branding>
-    <color type="primary" scheme_preference="light">#99c1f1</color>
-    <color type="primary" scheme_preference="dark">#0d47a1</color>
+    <color type="primary" scheme_preference="light">#ffd9a0</color>
+    <color type="primary" scheme_preference="dark">#3b2417</color>
   </branding>
   <categories>
     <category>Office</category>
@@ -56,7 +56,7 @@
       <li>Deadlines: sort, group, and filter tasks by deadline</li>
       <li>Procrastination helper with CBT techniques and a structured end-of-day review</li>
       <li>Plugin system with community plugins for Obsidian, Google Calendar, and more</li>
-      <li>Onboarding presets at first launch: Simple Todo, Time Tracker, or full Productivity Suite</li>
+      <li>Import tasks from Microsoft To Do, Todoist, and TickTick</li>
       <li>Privacy by default: no sign-up, no tracking, no telemetry; MIT-licensed</li>
     </ul>
 
@@ -99,17 +99,59 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="v21.0.0" date="2026-12-30">
+      <description>
+        <ul>
+          <li>Nest subtasks up to three levels deep.</li>
+          <li>Switch to a calendar-style week view in Schedule. Drag to set the length of a new time block.</li>
+          <li>If a timer is running on another device, choose Continue here to pick it up on this one.</li>
+          <li>Log tracked work sessions to Google Calendar. You can also add tasks with a planned date but no time as all-day events.</li>
+        </ul>
+      </description>
+    </release>
     <release version="v20.4.0" date="2026-12-18">
-      <description></description>
+      <description>
+        <ul>
+          <li>Pause recurring tasks until a date you choose</li>
+          <li>Search opens in a panel over your current view</li>
+          <li>Microsoft To Do import now brings upcoming reminders</li>
+          <li>Hebrew translation with a right-to-left layout</li>
+          <li>Faster start, and fixes for sync and overnight calendar events</li>
+        </ul>
+      </description>
     </release>
     <release version="v20.3.2" date="2026-12-06">
-      <description/>
+      <description>
+        <ul>
+          <li>New Task Dependencies and Gantt plugin</li>
+          <li>Group tasks by priority, and set priority from the context menu</li>
+          <li>Paste images as attachments when creating tasks</li>
+          <li>Turn tags on and off from the task context menu</li>
+          <li>Refreshed schedule, and fixes for sync, reminders and repeating tasks</li>
+        </ul>
+      </description>
     </release>
     <release version="v20.2.0" date="2026-11-28">
-      <description/>
+      <description>
+        <ul>
+          <li>Restore an archived task from its details</li>
+          <li>Search tells you when only completed tasks match</li>
+          <li>Start an import from the first onboarding tip</li>
+          <li>New first-week guide with example setups</li>
+          <li>Fixes for repeating tasks and sync</li>
+        </ul>
+      </description>
     </release>
     <release version="v20.1.0" date="2026-11-21">
-      <description/>
+      <description>
+        <ul>
+          <li>Import your lists from Microsoft To Do</li>
+          <li>Set recurring deadlines and see deadlines on board cards</li>
+          <li>Drag several selected tasks at once in Today, tags and the planner</li>
+          <li>Schedule tray for tasks without a time</li>
+          <li>Fixes for time tracking around sleep and for lost edits during sync</li>
+        </ul>
+      </description>
     </release>
     <release version="v20.0.0" date="2026-11-06">
       <description>
