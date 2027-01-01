@@ -1,7 +1,7 @@
 +++
 title = "ZenNotes"
 description = "Keyboard-first local Markdown notes with Vim motions, diagrams, and MCP integration"
-date = "2026-12-29T17:05:57Z"
+date = "2026-12-31T17:18:05Z"
 authors = ["Adib Hanna"]
 
 [taxonomies]
@@ -19,6 +19,6 @@ donations = "https://github.com/sponsors/adibhanna"
 translations = ""
 screenshots = ""
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/ZenNotes/index.md"
-install_x86_64 = "https://github.com/ZenNotes/zennotes/releases/download/v2.103.0/ZenNotes-2.103.0-linux-x86_64.AppImage"
-install_arm64 = "https://github.com/ZenNotes/zennotes/releases/download/v2.103.0/ZenNotes-2.103.0-linux-arm64.AppImage"
+install_x86_64 = "https://github.com/ZenNotes/zennotes/releases/download/v2.105.0/ZenNotes-2.105.0-linux-x86_64.AppImage"
+install_arm64 = "https://github.com/ZenNotes/zennotes/releases/download/v2.105.0/ZenNotes-2.105.0-linux-arm64.AppImage"
 +++

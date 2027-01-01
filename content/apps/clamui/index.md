@@ -1,7 +1,7 @@
 +++
 title = "ClamUI"
 description = "A modern Linux desktop application for ClamAV antivirus"
-date = "2026-12-05T15:19:53Z"
+date = "2026-12-30T15:06:16Z"
 authors = ["ClamUI contributors"]
 
 [taxonomies]

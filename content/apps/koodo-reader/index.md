@@ -1,7 +1,7 @@
 +++
 title = "Koodo Reader"
 description = "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux and Web"
-date = "2026-12-23T01:32:22Z"
+date = "2026-12-31T22:59:06Z"
 authors = ["App by Troye"]
 
 [taxonomies]
@@ -18,6 +18,6 @@ translations = "https://github.com/koodo-reader/koodo-reader?tab=readme-ov-file#
 bugtracker = "https://github.com/koodo-reader/koodo-reader/issues"
 screenshots = "https://koodoreader.com/demo1.png"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/koodo-reader/index.md"
-install_x86_64 = "https://github.com/koodo-reader/koodo-reader/releases/download/v2.5.1/Koodo-Reader-2.5.1-x86_64.AppImage"
-install_arm64 = "https://github.com/koodo-reader/koodo-reader/releases/download/v2.5.1/Koodo-Reader-2.5.1-arm64.AppImage"
+install_x86_64 = "https://github.com/koodo-reader/koodo-reader/releases/download/v2.5.2/Koodo-Reader-2.5.2-x86_64.AppImage"
+install_arm64 = "https://github.com/koodo-reader/koodo-reader/releases/download/v2.5.2/Koodo-Reader-2.5.2-arm64.AppImage"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Hydra"
 description = "Hydra Launcher is an open-source gaming platform created to be the single tool that you need"
-date = "2026-12-03T00:29:00Z"
+date = "2026-12-23T19:58:29Z"
 authors = ["Los Broxas"]
 
 [taxonomies]
@@ -19,5 +19,5 @@ donations = ""
 translations = ""
 screenshots = "https://hydralauncher.gg/images/Hydra.avif"
 metadata = "https://github.com/appimage-sig/appimages/blob/main/content/apps/hydra/index.md"
-install_x86_64 = "https://github.com/hydralauncher/hydra/releases/download/v4.4.3/hydralauncher-4.4.3.AppImage"
+install_x86_64 = "https://github.com/hydralauncher/hydra/releases/download/v5.0.4/Hydra-Neo-5.0.4-b6b6f07-x86_64.AppImage"
 +++
